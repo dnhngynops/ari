@@ -1,0 +1,33 @@
+# Core dependencies
+selenium==4.15.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+lxml==4.9.3
+webdriver-manager==4.0.1
+
+# Spotify API
+spotipy==2.25.1
+
+# Environment management
+python-dotenv==1.1.0
+
+# Text processing & matching
+fuzzywuzzy==0.18.0
+python-levenshtein==0.27.1
+
+# Database - sqlite3 is built into Python
+
+# Data processing
+pandas==2.2.3
+numpy==2.0.2
+
+# Web scraping utilities
+selenium-stealth==1.0.6
+undetected-chromedriver==3.5.4
+
+# Logging and monitoring - logging is built into Python
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0 

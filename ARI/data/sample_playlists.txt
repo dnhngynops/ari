@@ -1,0 +1,25 @@
+# Your Spotify Playlist URLs for Batch Processing
+# Add one playlist URL per line
+# Lines starting with # are ignored
+
+# Replace these with your actual playlist URLs:
+https://open.spotify.com/playlist/5qq8EzDcTjomKYvcxyY2bI
+https://open.spotify.com/playlist/47SxWTQvIzlxSsr0PWyYBR
+https://open.spotify.com/playlist/1vKyneFOmvbWiB229jiPd0
+https://open.spotify.com/playlist/0LcdYl5suJyMcsuBtearEn
+https://open.spotify.com/playlist/7BSMZt3wQyox87JmmFCbBF
+https://open.spotify.com/playlist/6jbQmcdJpor6H1VnuDPsvN
+https://open.spotify.com/playlist/71AG9IidPT5ncH772RJlF1
+https://open.spotify.com/playlist/68q0MvEM2hTAfeIWTM1l6t
+https://open.spotify.com/playlist/3cS7jw5qz9kNc2Bs0q4MAD
+https://open.spotify.com/playlist/78aOOjpZRzZb8Mm6Jdp0Er
+
+
+# Instructions:
+# 1. Go to Spotify, open a playlist
+# 2. Click the three dots (⋯) menu
+# 3. Click "Share" → "Copy link to playlist"
+# 4. Paste the URL below (remove the # at the start of the line)
+
+# Example of what your URLs should look like:
+# https://open.spotify.com/playlist/4rOoJ6Ffppi7wEeNhsp276 

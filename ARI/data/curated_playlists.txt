@@ -1,0 +1,62 @@
+# ===================================================================
+# SPOTIFY PLAYLIST COLLECTION - THREE MAIN FOLDERS
+# ===================================================================
+# Format: One URL per line, organized by folder structure
+# Use # for comments, remove # to activate URLs for scraping
+# 
+# CURRENT STATUS: 10 playlists processed, 584 songs, 1,609 songwriters
+# FOCUS: Weekly scraping across Rap + Charts + New Music
+# ===================================================================
+
+# ===================================================================
+# 🎤 RAP FOLDER
+# ===================================================================
+https://open.spotify.com/playlist/1vKyneFOmvbWiB229jiPd0  # Rap Caviar 5/30/25 ✅
+
+# ADD YOUR RAP PLAYLIST URLs BELOW:
+ https://open.spotify.com/playlist/1JUjFKVBMjhbfZpuXAoFwu  # Hot Rhythmic
+ https://open.spotify.com/playlist/3PVsc7WP1ozJ2KQvUrLdIa # Get Turnt
+ https://open.spotify.com/playlist/4We7okMGvw2NSjDT3BO53v  # Signed XOXO
+ https://open.spotify.com/playlist/76IqZnwA1RSzyixJijkCG3 # Most Necessary
+ https://open.spotify.com/playlist/12mUuo8IbZqW7mFejZoBtb # Out the Mud
+ https://open.spotify.com/playlist/4fp4zxNEiygwrcjO9b7TML # No Cap
+
+# ===================================================================
+# 📊 CHARTS FOLDER
+# ===================================================================
+https://open.spotify.com/playlist/7BSMZt3wQyox87JmmFCbBF  # Billboard Hot 100 5/30/25 ✅
+https://open.spotify.com/playlist/6jbQmcdJpor6H1VnuDPsvN  # Todays Top Hits 5/30/25 ✅
+https://open.spotify.com/playlist/68q0MvEM2hTAfeIWTM1l6t  # Viral Hits 5/30/25 ✅
+https://open.spotify.com/playlist/71AG9IidPT5ncH772RJlF1  # Top 50 - Global ✅
+https://open.spotify.com/playlist/3z3bkxGyNnHfM5446446V6 # Top 50 - USA
+https://open.spotify.com/playlist/3RzGOPp7JZB5IJow8OPBBC  # Viral 50 - Global
+https://open.spotify.com/playlist/7fDTy5aeR5qxokuDtCJLZR # Viral 50 - USA
+
+# ===================================================================
+# 🌟 NEW MUSIC FRIDAY & MORE FOLDER
+# ===================================================================
+https://open.spotify.com/playlist/5qq8EzDcTjomKYvcxyY2bI  # New Music Friday
+https://open.spotify.com/playlist/6jbQmcdJpor6H1VnuDPsvN  # New Noise
+https://open.spotify.com/playlist/71AG9IidPT5ncH772RJlF1  # Pop Rising
+
+# ===================================================================
+# 🎵 OTHER GENRES (KEEPING FOR REFERENCE)
+# ===================================================================
+# 🤠 COUNTRY (from previous scraping)
+https://open.spotify.com/playlist/0LcdYl5suJyMcsuBtearEn  # Hot Country 5/30/25 ✅
+https://open.spotify.com/playlist/3cS7jw5qz9kNc2Bs0q4MAD  # New Boots 5/30/25 ✅
+
+# 🎵 POP (removed duplicate Pop Rising - now in New Music section above)
+
+# ===================================================================
+# 📊 SCRAPING STRATEGY
+# ===================================================================
+# PHASE 1: Rap focus (test all systems) = ~7 playlists
+# PHASE 2: Add Charts playlists = ~10 playlists total  
+# PHASE 3: Add New Music Friday & more = ~13 playlists total
+#
+# Expected data growth per phase:
+# - Phase 1: 350+ songs, 700+ songwriters (rap focus)
+# - Phase 2: 500+ songs, 1000+ songwriters (+ charts)
+# - Phase 3: 650+ songs, 1300+ songwriters (+ emerging)
+# =================================================================== 
