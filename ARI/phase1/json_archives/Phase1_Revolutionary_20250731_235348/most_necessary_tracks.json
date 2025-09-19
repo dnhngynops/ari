@@ -1,0 +1,720 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250731_235348",
+    "extraction_timestamp": "2025-07-31T23:58:50.610630",
+    "category": "RAP FOLDER - EDITORIAL URLS",
+    "source_comment": "Most Necessary (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Most Necessary",
+    "spotify_playlist_id": "37i9dQZF1DX2RxBh64BHjQ",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX2RxBh64BHjQ",
+    "category": "RAP FOLDER - EDITORIAL URLS",
+    "total_tracks": 100,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Accessories (feat. Peso Peso)",
+      "artist": "That Mexican OT",
+      "spotify_id": "2rW9H7P0Nsq2K5AtNsNtam",
+      "spotify_uri": "spotify:track:2rW9H7P0Nsq2K5AtNsNtam"
+    },
+    {
+      "position": 2,
+      "name": "Tree On The Hill (Lunch Break Freestyle)",
+      "artist": "Lyrical Lemonade",
+      "spotify_id": "6FPZlhHqrtCi3C4IBCHAy6",
+      "spotify_uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6"
+    },
+    {
+      "position": 3,
+      "name": "VICE CITY",
+      "artist": "Homixide Gang",
+      "spotify_id": "0AUoWq5xvZL6vW7u4dZmJO",
+      "spotify_uri": "spotify:track:0AUoWq5xvZL6vW7u4dZmJO"
+    },
+    {
+      "position": 4,
+      "name": "Wonder",
+      "artist": "Kaygo Gotti",
+      "spotify_id": "12uSBGnjyndDbEVPnIYbjn",
+      "spotify_uri": "spotify:track:12uSBGnjyndDbEVPnIYbjn"
+    },
+    {
+      "position": 5,
+      "name": "3x",
+      "artist": "Jim Legxacy",
+      "spotify_id": "3cfQ8cCFhqekaqSsuhKXAj",
+      "spotify_uri": "spotify:track:3cfQ8cCFhqekaqSsuhKXAj"
+    },
+    {
+      "position": 6,
+      "name": "I Do Too (feat. STAR BANDZ)",
+      "artist": "Rockout Danny",
+      "spotify_id": "0YLBrU5gVaDnrS3d2i7Ltl",
+      "spotify_uri": "spotify:track:0YLBrU5gVaDnrS3d2i7Ltl"
+    },
+    {
+      "position": 7,
+      "name": "Don’t Blink Or Stare (feat. Bloodhound Lil Jeff & CEO Trayle)",
+      "artist": "BloodHound Q50",
+      "spotify_id": "5e2f1XLGX2Onj05lxiPfWJ",
+      "spotify_uri": "spotify:track:5e2f1XLGX2Onj05lxiPfWJ"
+    },
+    {
+      "position": 8,
+      "name": "Blow My High",
+      "artist": "Dee Mula",
+      "spotify_id": "65wJpouyr3pA2Bua9c6WJ7",
+      "spotify_uri": "spotify:track:65wJpouyr3pA2Bua9c6WJ7"
+    },
+    {
+      "position": 9,
+      "name": "WENT WEST",
+      "artist": "BabyChiefDoit",
+      "spotify_id": "4QBxmb7GTU73cz9asr88Hj",
+      "spotify_uri": "spotify:track:4QBxmb7GTU73cz9asr88Hj"
+    },
+    {
+      "position": 10,
+      "name": "Fine Shyt",
+      "artist": "BunnaB",
+      "spotify_id": "3vKwu0KC7H6c571CAOpjo3",
+      "spotify_uri": "spotify:track:3vKwu0KC7H6c571CAOpjo3"
+    },
+    {
+      "position": 11,
+      "name": "WHIM WHAMIEE",
+      "artist": "PLUTO",
+      "spotify_id": "4eULTkHVLAhn5J5DOSNbdP",
+      "spotify_uri": "spotify:track:4eULTkHVLAhn5J5DOSNbdP"
+    },
+    {
+      "position": 12,
+      "name": "Stick Up",
+      "artist": "Raq baby",
+      "spotify_id": "0PNR8Ckjga06INhVnhB7nd",
+      "spotify_uri": "spotify:track:0PNR8Ckjga06INhVnhB7nd"
+    },
+    {
+      "position": 13,
+      "name": "My World",
+      "artist": "Chuckyy",
+      "spotify_id": "5PCn4ysnzhILLhQY0u4Ans",
+      "spotify_uri": "spotify:track:5PCn4ysnzhILLhQY0u4Ans"
+    },
+    {
+      "position": 14,
+      "name": "I THINK",
+      "artist": "Cochise",
+      "spotify_id": "2fBtXmhDF9JDCMmHS2a8Zc",
+      "spotify_uri": "spotify:track:2fBtXmhDF9JDCMmHS2a8Zc"
+    },
+    {
+      "position": 15,
+      "name": "Tap Tap",
+      "artist": "Dee Billz",
+      "spotify_id": "221t5fIjkJOcuTNRXc8Wso",
+      "spotify_uri": "spotify:track:221t5fIjkJOcuTNRXc8Wso"
+    },
+    {
+      "position": 16,
+      "name": "Cannonball (feat. Don Toliver)",
+      "artist": "Lithe",
+      "spotify_id": "57yu1WujridphAAkPgpkhC",
+      "spotify_uri": "spotify:track:57yu1WujridphAAkPgpkhC"
+    },
+    {
+      "position": 17,
+      "name": "Big Ben",
+      "artist": "Rio Da Yung Og",
+      "spotify_id": "6gOxuZ0GL3iCl0ocIWJMdt",
+      "spotify_uri": "spotify:track:6gOxuZ0GL3iCl0ocIWJMdt"
+    },
+    {
+      "position": 18,
+      "name": "Professional",
+      "artist": "RNB.FOEMOB",
+      "spotify_id": "3Dej8Rv9CKH3UoAMIebG9k",
+      "spotify_uri": "spotify:track:3Dej8Rv9CKH3UoAMIebG9k"
+    },
+    {
+      "position": 19,
+      "name": "Calm 3",
+      "artist": "Sleepy Hallow",
+      "spotify_id": "7KtysXZ01Msd5W0k1BtLQl",
+      "spotify_uri": "spotify:track:7KtysXZ01Msd5W0k1BtLQl"
+    },
+    {
+      "position": 20,
+      "name": "3.5",
+      "artist": "ian",
+      "spotify_id": "6YvCWIlMBJgQEm6i0POVbZ",
+      "spotify_uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ"
+    },
+    {
+      "position": 21,
+      "name": "What I Seen",
+      "artist": "Lil Poppa",
+      "spotify_id": "4S3moilpKCk0YWFyRp18kP",
+      "spotify_uri": "spotify:track:4S3moilpKCk0YWFyRp18kP"
+    },
+    {
+      "position": 22,
+      "name": "Feeeeeeeeel",
+      "artist": "Cash Cobain",
+      "spotify_id": "5eSSmNIgjgzru9ONPvNNYf",
+      "spotify_uri": "spotify:track:5eSSmNIgjgzru9ONPvNNYf"
+    },
+    {
+      "position": 23,
+      "name": "Pucci (feat. Zeddy Will)",
+      "artist": "41",
+      "spotify_id": "0R8PunCMerQPUwBxzD2sUs",
+      "spotify_uri": "spotify:track:0R8PunCMerQPUwBxzD2sUs"
+    },
+    {
+      "position": 24,
+      "name": "Back Of My Mind (feat. Nino Paid)",
+      "artist": "Rockout Danny",
+      "spotify_id": "4YXPLCOzpEhrLbveYod0k8",
+      "spotify_uri": "spotify:track:4YXPLCOzpEhrLbveYod0k8"
+    },
+    {
+      "position": 25,
+      "name": "Riley N Lamilton (Lunch Break Freestyle)",
+      "artist": "Lyrical Lemonade",
+      "spotify_id": "26j5KruhbUBKNb7uN2Pyd3",
+      "spotify_uri": "spotify:track:26j5KruhbUBKNb7uN2Pyd3"
+    },
+    {
+      "position": 26,
+      "name": "2 Sides To Every Story",
+      "artist": "Lil Tony Official",
+      "spotify_id": "41zfQ7zCfewpZqAtcGlfEa",
+      "spotify_uri": "spotify:track:41zfQ7zCfewpZqAtcGlfEa"
+    },
+    {
+      "position": 27,
+      "name": "Lil Jasmine",
+      "artist": "Bay Swag",
+      "spotify_id": "4psYtIODW6X37bhZHniSuL",
+      "spotify_uri": "spotify:track:4psYtIODW6X37bhZHniSuL"
+    },
+    {
+      "position": 28,
+      "name": "Bunna Summa",
+      "artist": "BunnaB",
+      "spotify_id": "4OGAwFoXdtYTNitXb40ZVV",
+      "spotify_uri": "spotify:track:4OGAwFoXdtYTNitXb40ZVV"
+    },
+    {
+      "position": 29,
+      "name": "Paranoid",
+      "artist": "Rich Amiri",
+      "spotify_id": "33R3zsVLFNzisGMM6A7BzH",
+      "spotify_uri": "spotify:track:33R3zsVLFNzisGMM6A7BzH"
+    },
+    {
+      "position": 30,
+      "name": "Somebody",
+      "artist": "Latto",
+      "spotify_id": "1GpslorH7Gi64x8uodyvfO",
+      "spotify_uri": "spotify:track:1GpslorH7Gi64x8uodyvfO"
+    },
+    {
+      "position": 31,
+      "name": "WYA (feat. Sexyy Red)",
+      "artist": "4batz",
+      "spotify_id": "3WLhxGa2HGPcXbmK3NYmm8",
+      "spotify_uri": "spotify:track:3WLhxGa2HGPcXbmK3NYmm8"
+    },
+    {
+      "position": 32,
+      "name": "Young Black & Rich",
+      "artist": "Melly Mike",
+      "spotify_id": "2QWin1zM9hxG9zsApuIvso",
+      "spotify_uri": "spotify:track:2QWin1zM9hxG9zsApuIvso"
+    },
+    {
+      "position": 33,
+      "name": "The Largest",
+      "artist": "BigXthaPlug",
+      "spotify_id": "3neOwym9kfYsM1QWaR77C1",
+      "spotify_uri": "spotify:track:3neOwym9kfYsM1QWaR77C1"
+    },
+    {
+      "position": 34,
+      "name": "Rat K",
+      "artist": "BAK Jay",
+      "spotify_id": "5dllhhh2yLVgITRx5Sr9KY",
+      "spotify_uri": "spotify:track:5dllhhh2yLVgITRx5Sr9KY"
+    },
+    {
+      "position": 35,
+      "name": "MM3",
+      "artist": "SoFaygo",
+      "spotify_id": "2D8i2yY8z3kB5gRaUJ5weK",
+      "spotify_uri": "spotify:track:2D8i2yY8z3kB5gRaUJ5weK"
+    },
+    {
+      "position": 36,
+      "name": "Soldier",
+      "artist": "Lelo",
+      "spotify_id": "2ZBnLZv3Z37ahECNROx9ZN",
+      "spotify_uri": "spotify:track:2ZBnLZv3Z37ahECNROx9ZN"
+    },
+    {
+      "position": 37,
+      "name": "Mo Chicken (feat. French Montana)",
+      "artist": "BossMan Dlow",
+      "spotify_id": "5pSpNlqyYsSjdVKdrxvgHn",
+      "spotify_uri": "spotify:track:5pSpNlqyYsSjdVKdrxvgHn"
+    },
+    {
+      "position": 38,
+      "name": "Reckless (feat. Denzel Curry)",
+      "artist": "Hanumankind",
+      "spotify_id": "3LrAGrfCLRDhQoDxS5Nz3B",
+      "spotify_uri": "spotify:track:3LrAGrfCLRDhQoDxS5Nz3B"
+    },
+    {
+      "position": 39,
+      "name": "Kentucky Love",
+      "artist": "Bfb Da Packman",
+      "spotify_id": "7v21UEJI0U8v99dggzZjQm",
+      "spotify_uri": "spotify:track:7v21UEJI0U8v99dggzZjQm"
+    },
+    {
+      "position": 40,
+      "name": "IM YEAT",
+      "artist": "Yeat",
+      "spotify_id": "5mEsgjX62uA42G3ooMubCC",
+      "spotify_uri": "spotify:track:5mEsgjX62uA42G3ooMubCC"
+    },
+    {
+      "position": 41,
+      "name": "Glitchin",
+      "artist": "Skrilla",
+      "spotify_id": "5kSqOSeMcZEtQrww00gaxH",
+      "spotify_uri": "spotify:track:5kSqOSeMcZEtQrww00gaxH"
+    },
+    {
+      "position": 42,
+      "name": "So Fine (feat. Tink)",
+      "artist": "Anycia",
+      "spotify_id": "69on3Xiwv2k4s0hZUGpukQ",
+      "spotify_uri": "spotify:track:69on3Xiwv2k4s0hZUGpukQ"
+    },
+    {
+      "position": 43,
+      "name": "Drama",
+      "artist": "Jordan Adetunji",
+      "spotify_id": "40ROAtBj7soL5rbqXQjU4k",
+      "spotify_uri": "spotify:track:40ROAtBj7soL5rbqXQjU4k"
+    },
+    {
+      "position": 44,
+      "name": "3am",
+      "artist": "Loe Shimmy",
+      "spotify_id": "43oBNdp6W1Z9YDu1svX1hl",
+      "spotify_uri": "spotify:track:43oBNdp6W1Z9YDu1svX1hl"
+    },
+    {
+      "position": 45,
+      "name": "BRINGBLICK",
+      "artist": "Peysoh",
+      "spotify_id": "07bvF0AgjZQQdmQvJAYu4r",
+      "spotify_uri": "spotify:track:07bvF0AgjZQQdmQvJAYu4r"
+    },
+    {
+      "position": 46,
+      "name": "POLLASEEDS",
+      "artist": "GELO",
+      "spotify_id": "6Agp42sciqRgkOFQU7ywm2",
+      "spotify_uri": "spotify:track:6Agp42sciqRgkOFQU7ywm2"
+    },
+    {
+      "position": 47,
+      "name": "Typa",
+      "artist": "GloRilla",
+      "spotify_id": "08L2vgqPpiLt7PpwMHbbk1",
+      "spotify_uri": "spotify:track:08L2vgqPpiLt7PpwMHbbk1"
+    },
+    {
+      "position": 48,
+      "name": "Top Of Cars",
+      "artist": "Lil M.U.",
+      "spotify_id": "6KhAY6HMsbKbv68VT4c35p",
+      "spotify_uri": "spotify:track:6KhAY6HMsbKbv68VT4c35p"
+    },
+    {
+      "position": 49,
+      "name": "Cant Go Broke - Remix",
+      "artist": "ZEDDY WILL",
+      "spotify_id": "7AoojPsB5RqnlgmAbBTelz",
+      "spotify_uri": "spotify:track:7AoojPsB5RqnlgmAbBTelz"
+    },
+    {
+      "position": 50,
+      "name": "No Free Sauce",
+      "artist": "B Jack$",
+      "spotify_id": "4TMNofYa2J5bLwHFEtU2Rs",
+      "spotify_uri": "spotify:track:4TMNofYa2J5bLwHFEtU2Rs"
+    },
+    {
+      "position": 51,
+      "name": "MANNEQUIN",
+      "artist": "Che",
+      "spotify_id": "4BOZwlrJLGTPmePx9mM9pu",
+      "spotify_uri": "spotify:track:4BOZwlrJLGTPmePx9mM9pu"
+    },
+    {
+      "position": 52,
+      "name": "WTHELLY",
+      "artist": "Rob49",
+      "spotify_id": "03gyVoP8A8A3mdcGMxcHqD",
+      "spotify_uri": "spotify:track:03gyVoP8A8A3mdcGMxcHqD"
+    },
+    {
+      "position": 53,
+      "name": "Take Her Down",
+      "artist": "Big Boogie",
+      "spotify_id": "6VKn4n4FoI0Ktx7M6eIh99",
+      "spotify_uri": "spotify:track:6VKn4n4FoI0Ktx7M6eIh99"
+    },
+    {
+      "position": 54,
+      "name": "ART (feat. Latto)",
+      "artist": "Nemzzz",
+      "spotify_id": "24fWOmkqeWMdAxiOiuXt0k",
+      "spotify_uri": "spotify:track:24fWOmkqeWMdAxiOiuXt0k"
+    },
+    {
+      "position": 55,
+      "name": "Cowhide Boots",
+      "artist": "King Hendrick$",
+      "spotify_id": "7uXq8InkgUyfZ4nMrXPPx4",
+      "spotify_uri": "spotify:track:7uXq8InkgUyfZ4nMrXPPx4"
+    },
+    {
+      "position": 56,
+      "name": "Innit",
+      "artist": "BunnaB",
+      "spotify_id": "5MfuImDGMP0PnjREYTIIfm",
+      "spotify_uri": "spotify:track:5MfuImDGMP0PnjREYTIIfm"
+    },
+    {
+      "position": 57,
+      "name": "Dark Thoughts",
+      "artist": "Lil Tecca",
+      "spotify_id": "7EW7Yivb93qKAtp5qEm5of",
+      "spotify_uri": "spotify:track:7EW7Yivb93qKAtp5qEm5of"
+    },
+    {
+      "position": 58,
+      "name": "YUP AND I DO",
+      "artist": "ZEDDY WILL",
+      "spotify_id": "6cA7DVYZYEYFKop72MRRRB",
+      "spotify_uri": "spotify:track:6cA7DVYZYEYFKop72MRRRB"
+    },
+    {
+      "position": 59,
+      "name": "BUMBAA - Remix",
+      "artist": "Ohthatsmizz",
+      "spotify_id": "1COqNxZoDMbrA5qLi3xmfY",
+      "spotify_uri": "spotify:track:1COqNxZoDMbrA5qLi3xmfY"
+    },
+    {
+      "position": 60,
+      "name": "Play This At My Funeral (feat. Polo G)",
+      "artist": "Nino Paid",
+      "spotify_id": "18DirfOJqccIkUhpM7xGei",
+      "spotify_uri": "spotify:track:18DirfOJqccIkUhpM7xGei"
+    },
+    {
+      "position": 61,
+      "name": "bad brain",
+      "artist": "Samara Cyn",
+      "spotify_id": "4KOYcFVPQ6VKlTj3YCBzaq",
+      "spotify_uri": "spotify:track:4KOYcFVPQ6VKlTj3YCBzaq"
+    },
+    {
+      "position": 62,
+      "name": "don’t panic",
+      "artist": "sosocamo",
+      "spotify_id": "5mWlHXCzDzMd1plGzBqPVT",
+      "spotify_uri": "spotify:track:5mWlHXCzDzMd1plGzBqPVT"
+    },
+    {
+      "position": 63,
+      "name": "GBP (feat. 21 Savage)",
+      "artist": "Central Cee",
+      "spotify_id": "4pftaoQbbheCXSdleWIeDK",
+      "spotify_uri": "spotify:track:4pftaoQbbheCXSdleWIeDK"
+    },
+    {
+      "position": 64,
+      "name": "ROCKIN",
+      "artist": "Shoreline Mafia",
+      "spotify_id": "6m5cyVx8qLqu69MFiBVnMI",
+      "spotify_uri": "spotify:track:6m5cyVx8qLqu69MFiBVnMI"
+    },
+    {
+      "position": 65,
+      "name": "Opp Stopper",
+      "artist": "PayGotti",
+      "spotify_id": "6A1aAR1Yr4xYRcJ2VIdoE4",
+      "spotify_uri": "spotify:track:6A1aAR1Yr4xYRcJ2VIdoE4"
+    },
+    {
+      "position": 66,
+      "name": "I'm Him (feat. Moneybagg Yo)",
+      "artist": "YTB Fatt",
+      "spotify_id": "3JGjIeUQlPemqBqBZ1e59r",
+      "spotify_uri": "spotify:track:3JGjIeUQlPemqBqBZ1e59r"
+    },
+    {
+      "position": 67,
+      "name": "Potluck",
+      "artist": "MAVI",
+      "spotify_id": "7zf6vJVebBtQYoC34zw9C5",
+      "spotify_uri": "spotify:track:7zf6vJVebBtQYoC34zw9C5"
+    },
+    {
+      "position": 68,
+      "name": "Help Me",
+      "artist": "Real Boston Richey",
+      "spotify_id": "4A8goAjfi9HJKjR2ORVXTJ",
+      "spotify_uri": "spotify:track:4A8goAjfi9HJKjR2ORVXTJ"
+    },
+    {
+      "position": 69,
+      "name": "Plenty Motion",
+      "artist": "BossMan Dlow",
+      "spotify_id": "4UVZFD5h5RPoTjl1ExmxSe",
+      "spotify_uri": "spotify:track:4UVZFD5h5RPoTjl1ExmxSe"
+    },
+    {
+      "position": 70,
+      "name": "New Year Same Me (feat. Rob49)",
+      "artist": "Luh Tyler",
+      "spotify_id": "5pr2QExCqZcuwgge72Yj5h",
+      "spotify_uri": "spotify:track:5pr2QExCqZcuwgge72Yj5h"
+    },
+    {
+      "position": 71,
+      "name": "Look Like",
+      "artist": "Chicken P",
+      "spotify_id": "2YaVsHYloaock33KqIeaEB",
+      "spotify_uri": "spotify:track:2YaVsHYloaock33KqIeaEB"
+    },
+    {
+      "position": 72,
+      "name": "No Date",
+      "artist": "MexikoDro",
+      "spotify_id": "6UuG4xWBi4Qw74LwUzlhj1",
+      "spotify_uri": "spotify:track:6UuG4xWBi4Qw74LwUzlhj1"
+    },
+    {
+      "position": 73,
+      "name": "PABLO FINAL GOTTI version (feat. Yo Gotti)",
+      "artist": "EST Gee",
+      "spotify_id": "1FD9lN6jrnQ5Rp8yuft8fU",
+      "spotify_uri": "spotify:track:1FD9lN6jrnQ5Rp8yuft8fU"
+    },
+    {
+      "position": 74,
+      "name": "Im So ATL",
+      "artist": "Bankroll Ni",
+      "spotify_id": "5jZxV3cIOVac9NObhBWfVX",
+      "spotify_uri": "spotify:track:5jZxV3cIOVac9NObhBWfVX"
+    },
+    {
+      "position": 75,
+      "name": "Morgan",
+      "artist": "Benji Blue Bills",
+      "spotify_id": "6ippwBq8wypdrSqqvn56Wg",
+      "spotify_uri": "spotify:track:6ippwBq8wypdrSqqvn56Wg"
+    },
+    {
+      "position": 76,
+      "name": "sound like (feat. Ty Dolla $ign)",
+      "artist": "310babii",
+      "spotify_id": "1Ql7KFG7eJPORSppQT8rC2",
+      "spotify_uri": "spotify:track:1Ql7KFG7eJPORSppQT8rC2"
+    },
+    {
+      "position": 77,
+      "name": "Jagger",
+      "artist": "Lil 6",
+      "spotify_id": "1Xo1xMK0kBA7W8KpoizQwf",
+      "spotify_uri": "spotify:track:1Xo1xMK0kBA7W8KpoizQwf"
+    },
+    {
+      "position": 78,
+      "name": "30 Deep (feat. 21 Savage)",
+      "artist": "BabyDrill",
+      "spotify_id": "3d9VvVyziuFiLIIUJD0KkU",
+      "spotify_uri": "spotify:track:3d9VvVyziuFiLIIUJD0KkU"
+    },
+    {
+      "position": 79,
+      "name": "WE NOT DONE",
+      "artist": "42 Dugg",
+      "spotify_id": "5ggfaK0dKWFrEr6PDO1knB",
+      "spotify_uri": "spotify:track:5ggfaK0dKWFrEr6PDO1knB"
+    },
+    {
+      "position": 80,
+      "name": "GET NAKED",
+      "artist": "DC The Don",
+      "spotify_id": "69TzPRfWMOoGywNFxNLCRJ",
+      "spotify_uri": "spotify:track:69TzPRfWMOoGywNFxNLCRJ"
+    },
+    {
+      "position": 81,
+      "name": "Sevan",
+      "artist": "PlaqueBoyMax",
+      "spotify_id": "4W4hhnxvRE0rRUK1vaGlsk",
+      "spotify_uri": "spotify:track:4W4hhnxvRE0rRUK1vaGlsk"
+    },
+    {
+      "position": 82,
+      "name": "Stand Over Music",
+      "artist": "EBK Jaaybo",
+      "spotify_id": "1ezBNl54V0EWpAL7h9rpal",
+      "spotify_uri": "spotify:track:1ezBNl54V0EWpAL7h9rpal"
+    },
+    {
+      "position": 83,
+      "name": "Game Time",
+      "artist": "AZ Chike",
+      "spotify_id": "575IfhxdIBpiEsjVWzmuyN",
+      "spotify_uri": "spotify:track:575IfhxdIBpiEsjVWzmuyN"
+    },
+    {
+      "position": 84,
+      "name": "Dirty Diana",
+      "artist": "Younginsosleaze",
+      "spotify_id": "4olniuiymbl0yZkCi10MXT",
+      "spotify_uri": "spotify:track:4olniuiymbl0yZkCi10MXT"
+    },
+    {
+      "position": 85,
+      "name": "Affirmations",
+      "artist": "Flippa T",
+      "spotify_id": "7HN4SqrMZ30m4RWYm29gJv",
+      "spotify_uri": "spotify:track:7HN4SqrMZ30m4RWYm29gJv"
+    },
+    {
+      "position": 86,
+      "name": "Bout My Money (feat. Bossman Dlow)",
+      "artist": "OT7 Quanny",
+      "spotify_id": "4HzMo8F6xAYOZGYy72CUjX",
+      "spotify_uri": "spotify:track:4HzMo8F6xAYOZGYy72CUjX"
+    },
+    {
+      "position": 87,
+      "name": "Make It Look Sexy",
+      "artist": "Stunna Sandy",
+      "spotify_id": "2lqHDG4oecllOc2GyeKOZh",
+      "spotify_uri": "spotify:track:2lqHDG4oecllOc2GyeKOZh"
+    },
+    {
+      "position": 88,
+      "name": "Microwave",
+      "artist": "Ro$ama",
+      "spotify_id": "6EZ6hE4t5rUGbmyRQGexAF",
+      "spotify_uri": "spotify:track:6EZ6hE4t5rUGbmyRQGexAF"
+    },
+    {
+      "position": 89,
+      "name": "Come Home",
+      "artist": "YFG FATSO",
+      "spotify_id": "0OUJusExWi6PM06g3cpwbV",
+      "spotify_uri": "spotify:track:0OUJusExWi6PM06g3cpwbV"
+    },
+    {
+      "position": 90,
+      "name": "speed (feat. Ty Dolla $ign & Rich The Kid)",
+      "artist": "DDG",
+      "spotify_id": "6R9ur6yrjsP3xnJ0la11uX",
+      "spotify_uri": "spotify:track:6R9ur6yrjsP3xnJ0la11uX"
+    },
+    {
+      "position": 91,
+      "name": "Drugs Callin",
+      "artist": "Hurricane Wisdom",
+      "spotify_id": "1WnvTJMxPIoXT7PV9mdNHk",
+      "spotify_uri": "spotify:track:1WnvTJMxPIoXT7PV9mdNHk"
+    },
+    {
+      "position": 92,
+      "name": "Texas",
+      "artist": "RNB.FOEMOB",
+      "spotify_id": "6eKNwVDSwoZlVNYBlqxWiC",
+      "spotify_uri": "spotify:track:6eKNwVDSwoZlVNYBlqxWiC"
+    },
+    {
+      "position": 93,
+      "name": "Trap Jump",
+      "artist": "Ken Carson",
+      "spotify_id": "56BtPjjWiRc0ch7DH8DNu9",
+      "spotify_uri": "spotify:track:56BtPjjWiRc0ch7DH8DNu9"
+    },
+    {
+      "position": 94,
+      "name": "LOOK @ GOD (feat. LaRussell)",
+      "artist": "Ray Vaughn",
+      "spotify_id": "1tclbtBB8h9RnsrrHTAdgy",
+      "spotify_uri": "spotify:track:1tclbtBB8h9RnsrrHTAdgy"
+    },
+    {
+      "position": 95,
+      "name": "F*cked A Fan",
+      "artist": "Veeze",
+      "spotify_id": "5VMivzA6e7YD4HrZZEpclj",
+      "spotify_uri": "spotify:track:5VMivzA6e7YD4HrZZEpclj"
+    },
+    {
+      "position": 96,
+      "name": "No Love (feat. BigXthaPlug)",
+      "artist": "Trap Dickey",
+      "spotify_id": "4bA0warBsmbGTkVRFDTviU",
+      "spotify_uri": "spotify:track:4bA0warBsmbGTkVRFDTviU"
+    },
+    {
+      "position": 97,
+      "name": "40 Mo' Reasons",
+      "artist": "MudBaby Ru",
+      "spotify_id": "61siK7W8gG1ixD974Ethya",
+      "spotify_uri": "spotify:track:61siK7W8gG1ixD974Ethya"
+    },
+    {
+      "position": 98,
+      "name": "HBK (feat. 21 Savage)",
+      "artist": "Nardo Wick",
+      "spotify_id": "2DiA1CTRZM7HJ1SOpKyieA",
+      "spotify_uri": "spotify:track:2DiA1CTRZM7HJ1SOpKyieA"
+    },
+    {
+      "position": 99,
+      "name": "Proud Of Me (feat. Meek Mill)",
+      "artist": "Fridayy",
+      "spotify_id": "1c3q6ie3uWznQ8hgcQrtYb",
+      "spotify_uri": "spotify:track:1c3q6ie3uWznQ8hgcQrtYb"
+    },
+    {
+      "position": 100,
+      "name": "Hannah Montana (with NLE Choppa & DaBaby)",
+      "artist": "Ice Spice",
+      "spotify_id": "11KgBg77VfJjv0oifmE7M7",
+      "spotify_uri": "spotify:track:11KgBg77VfJjv0oifmE7M7"
+    }
+  ]
+}

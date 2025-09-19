@@ -1,0 +1,720 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250801_013753",
+    "extraction_timestamp": "2025-08-01T01:39:03.719831",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "source_comment": "Billboard Hot 100 (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Billboard Hot 100",
+    "spotify_playlist_id": "6UeSakyzhiEt4NB3UAd6NQ",
+    "url": "https://open.spotify.com/playlist/6UeSakyzhiEt4NB3UAd6NQ",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "total_tracks": 100,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Ordinary",
+      "artist": "Alex Warren",
+      "spotify_id": "6qqrTXSdwiJaq8SO0X2lSe",
+      "spotify_uri": "spotify:track:6qqrTXSdwiJaq8SO0X2lSe"
+    },
+    {
+      "position": 2,
+      "name": "DAISIES",
+      "artist": "Justin Bieber",
+      "spotify_id": "5BZsQlgw21vDOAjoqkNgKb",
+      "spotify_uri": "spotify:track:5BZsQlgw21vDOAjoqkNgKb"
+    },
+    {
+      "position": 3,
+      "name": "What I Want (feat. Tate McRae)",
+      "artist": "Morgan Wallen",
+      "spotify_id": "48NthgcgfoRrWT8LtgW28A",
+      "spotify_uri": "spotify:track:48NthgcgfoRrWT8LtgW28A"
+    },
+    {
+      "position": 4,
+      "name": "Golden",
+      "artist": "HUNTR/X",
+      "spotify_id": "1CPZ5BxNNd0n0nF4Orb9JS",
+      "spotify_uri": "spotify:track:1CPZ5BxNNd0n0nF4Orb9JS"
+    },
+    {
+      "position": 5,
+      "name": "Just In Case",
+      "artist": "Morgan Wallen",
+      "spotify_id": "02Ya2Q08bBKFqUJvjmyRXK",
+      "spotify_uri": "spotify:track:02Ya2Q08bBKFqUJvjmyRXK"
+    },
+    {
+      "position": 6,
+      "name": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "spotify_id": "2FQrifJ1N335Ljm3TjTVVf",
+      "spotify_uri": "spotify:track:2FQrifJ1N335Ljm3TjTVVf"
+    },
+    {
+      "position": 7,
+      "name": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "spotify_id": "1UNEuG9DYOWiikf00ayr52",
+      "spotify_uri": "spotify:track:1UNEuG9DYOWiikf00ayr52"
+    },
+    {
+      "position": 8,
+      "name": "What Did I Miss?",
+      "artist": "Drake",
+      "spotify_id": "57GsLpRtEtrzcPGPop20rS",
+      "spotify_uri": "spotify:track:57GsLpRtEtrzcPGPop20rS"
+    },
+    {
+      "position": 9,
+      "name": "Lose Control",
+      "artist": "Teddy Swims",
+      "spotify_id": "6usohdchdzW9oML7VC4Uhk",
+      "spotify_uri": "spotify:track:6usohdchdzW9oML7VC4Uhk"
+    },
+    {
+      "position": 10,
+      "name": "Die With A Smile",
+      "artist": "Lady Gaga",
+      "spotify_id": "2plbrEY59IikOBgBGLjaoe",
+      "spotify_uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+    },
+    {
+      "position": 11,
+      "name": "luther (with sza)",
+      "artist": "Kendrick Lamar",
+      "spotify_id": "45J4avUb9Ni0bnETYaYFVJ",
+      "spotify_uri": "spotify:track:45J4avUb9Ni0bnETYaYFVJ"
+    },
+    {
+      "position": 12,
+      "name": "I'm The Problem",
+      "artist": "Morgan Wallen",
+      "spotify_id": "3HlWVKwU0JqJXqJK9DWHnZ",
+      "spotify_uri": "spotify:track:3HlWVKwU0JqJXqJK9DWHnZ"
+    },
+    {
+      "position": 13,
+      "name": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "spotify_id": "42UBPzRMh5yyz0EDPr6fr1",
+      "spotify_uri": "spotify:track:42UBPzRMh5yyz0EDPr6fr1"
+    },
+    {
+      "position": 14,
+      "name": "Your Idol",
+      "artist": "Saja Boys",
+      "spotify_id": "1I37Zz2g3hk9eWxaNkj031",
+      "spotify_uri": "spotify:track:1I37Zz2g3hk9eWxaNkj031"
+    },
+    {
+      "position": 15,
+      "name": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "spotify_id": "1k2pQc5i348DCHwbn5KTdc",
+      "spotify_uri": "spotify:track:1k2pQc5i348DCHwbn5KTdc"
+    },
+    {
+      "position": 16,
+      "name": "Beautiful Things",
+      "artist": "Benson Boone",
+      "spotify_id": "6tNQ70jh4OwmPGpYy6R2o9",
+      "spotify_uri": "spotify:track:6tNQ70jh4OwmPGpYy6R2o9"
+    },
+    {
+      "position": 17,
+      "name": "YUKON",
+      "artist": "Justin Bieber",
+      "spotify_id": "29iva9idM6rFCPUlu7Rhxl",
+      "spotify_uri": "spotify:track:29iva9idM6rFCPUlu7Rhxl"
+    },
+    {
+      "position": 18,
+      "name": "GO BABY",
+      "artist": "Justin Bieber",
+      "spotify_id": "01p5urrGw5fuFCcfT7PBgc",
+      "spotify_uri": "spotify:track:01p5urrGw5fuFCcfT7PBgc"
+    },
+    {
+      "position": 19,
+      "name": "I Had Some Help (Feat. Morgan Wallen)",
+      "artist": "Post Malone",
+      "spotify_id": "7221xIgOnuakPdLqT0F3nP",
+      "spotify_uri": "spotify:track:7221xIgOnuakPdLqT0F3nP"
+    },
+    {
+      "position": 20,
+      "name": "MUTT",
+      "artist": "Leon Thomas",
+      "spotify_id": "1mh9eHVRdNhzryG43PXdW1",
+      "spotify_uri": "spotify:track:1mh9eHVRdNhzryG43PXdW1"
+    },
+    {
+      "position": 21,
+      "name": "ALL I CAN TAKE",
+      "artist": "Justin Bieber",
+      "spotify_id": "72PVbRKkUimweUPV0nKAPs",
+      "spotify_uri": "spotify:track:72PVbRKkUimweUPV0nKAPs"
+    },
+    {
+      "position": 22,
+      "name": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "spotify_id": "6dOtVTDdiauQNBQEDOtlAB",
+      "spotify_uri": "spotify:track:6dOtVTDdiauQNBQEDOtlAB"
+    },
+    {
+      "position": 23,
+      "name": "How It’s Done",
+      "artist": "HUNTR/X",
+      "spotify_id": "3RXUgPNIbUgFxsDWuBQEt6",
+      "spotify_uri": "spotify:track:3RXUgPNIbUgFxsDWuBQEt6"
+    },
+    {
+      "position": 24,
+      "name": "Good News",
+      "artist": "Shaboozey",
+      "spotify_id": "54p6vNJwGkt4FTaM8SCsxt",
+      "spotify_uri": "spotify:track:54p6vNJwGkt4FTaM8SCsxt"
+    },
+    {
+      "position": 25,
+      "name": "Soda Pop",
+      "artist": "Saja Boys",
+      "spotify_id": "02sy7FAs8dkDNYsHp4Ul3f",
+      "spotify_uri": "spotify:track:02sy7FAs8dkDNYsHp4Ul3f"
+    },
+    {
+      "position": 26,
+      "name": "Mystical Magical",
+      "artist": "Benson Boone",
+      "spotify_id": "221eHga9f9Ne4f8D7WVgPT",
+      "spotify_uri": "spotify:track:221eHga9f9Ne4f8D7WVgPT"
+    },
+    {
+      "position": 27,
+      "name": "I Got Better",
+      "artist": "Morgan Wallen",
+      "spotify_id": "4GBNnoGf1FgsPtsgghZ381",
+      "spotify_uri": "spotify:track:4GBNnoGf1FgsPtsgghZ381"
+    },
+    {
+      "position": 28,
+      "name": "JUMP",
+      "artist": "BLACKPINK",
+      "spotify_id": "5H1sKFMzDeMtXwND3V6hRY",
+      "spotify_uri": "spotify:track:5H1sKFMzDeMtXwND3V6hRY"
+    },
+    {
+      "position": 29,
+      "name": "All The Way (feat. Bailey Zimmerman)",
+      "artist": "BigXthaPlug",
+      "spotify_id": "73kIKvg65QWieOKXIwyLJP",
+      "spotify_uri": "spotify:track:73kIKvg65QWieOKXIwyLJP"
+    },
+    {
+      "position": 30,
+      "name": "Sorry I'm Here For Someone Else",
+      "artist": "Benson Boone",
+      "spotify_id": "3x3K1RP3Zfi2qeMR8kyrNO",
+      "spotify_uri": "spotify:track:3x3K1RP3Zfi2qeMR8kyrNO"
+    },
+    {
+      "position": 31,
+      "name": "NOKIA",
+      "artist": "Drake",
+      "spotify_id": "2u9S9JJ6hTZS3Vf22HOZKg",
+      "spotify_uri": "spotify:track:2u9S9JJ6hTZS3Vf22HOZKg"
+    },
+    {
+      "position": 32,
+      "name": "Blue Strips",
+      "artist": "Jessie Murph",
+      "spotify_id": "7u7IqryLFAygWFz6bsEB7y",
+      "spotify_uri": "spotify:track:7u7IqryLFAygWFz6bsEB7y"
+    },
+    {
+      "position": 33,
+      "name": "WAY IT IS",
+      "artist": "Justin Bieber",
+      "spotify_id": "1r3uOHPoiIv89Xb6K9bDH4",
+      "spotify_uri": "spotify:track:1r3uOHPoiIv89Xb6K9bDH4"
+    },
+    {
+      "position": 34,
+      "name": "undressed",
+      "artist": "sombr",
+      "spotify_id": "4AajxCEwGEsmHmT4H1TwjY",
+      "spotify_uri": "spotify:track:4AajxCEwGEsmHmT4H1TwjY"
+    },
+    {
+      "position": 35,
+      "name": "THINGS YOU DO",
+      "artist": "Justin Bieber",
+      "spotify_id": "1j8TmNa6vaFAEAws43kP0Q",
+      "spotify_uri": "spotify:track:1j8TmNa6vaFAEAws43kP0Q"
+    },
+    {
+      "position": 36,
+      "name": "Worst Way",
+      "artist": "Riley Green",
+      "spotify_id": "4u2pk0zATUkEeMtuuMtu46",
+      "spotify_uri": "spotify:track:4u2pk0zATUkEeMtuuMtu46"
+    },
+    {
+      "position": 37,
+      "name": "WALKING AWAY",
+      "artist": "Justin Bieber",
+      "spotify_id": "0LutvoC2HqCfnaRSjrhtzo",
+      "spotify_uri": "spotify:track:0LutvoC2HqCfnaRSjrhtzo"
+    },
+    {
+      "position": 38,
+      "name": "back to friends",
+      "artist": "sombr",
+      "spotify_id": "0FTmksd2dxiE5e3rWyJXs6",
+      "spotify_uri": "spotify:track:0FTmksd2dxiE5e3rWyJXs6"
+    },
+    {
+      "position": 39,
+      "name": "Anxiety",
+      "artist": "Doechii",
+      "spotify_id": "1musbempyJAw5gfSKZHXP9",
+      "spotify_uri": "spotify:track:1musbempyJAw5gfSKZHXP9"
+    },
+    {
+      "position": 40,
+      "name": "APT.",
+      "artist": "ROSÉ",
+      "spotify_id": "5vNRhkKd0yEAg8suGBpjeY",
+      "spotify_uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+    },
+    {
+      "position": 41,
+      "name": "Free",
+      "artist": "Rumi",
+      "spotify_id": "5DxDLsW6PsLz5gkwC7Mk5S",
+      "spotify_uri": "spotify:track:5DxDLsW6PsLz5gkwC7Mk5S"
+    },
+    {
+      "position": 42,
+      "name": "Chains & Whips",
+      "artist": "Clipse",
+      "spotify_id": "3znSvEwBq09We4cxxmwlZM",
+      "spotify_uri": "spotify:track:3znSvEwBq09We4cxxmwlZM"
+    },
+    {
+      "position": 43,
+      "name": "What It Sounds Like",
+      "artist": "HUNTR/X",
+      "spotify_id": "5sBDrrtLGbV64QJnEqfjer",
+      "spotify_uri": "spotify:track:5sBDrrtLGbV64QJnEqfjer"
+    },
+    {
+      "position": 44,
+      "name": "Backup Plan (feat. Luke Combs)",
+      "artist": "Bailey Zimmerman",
+      "spotify_id": "58is1MxJ0mafkdwalyYanU",
+      "spotify_uri": "spotify:track:58is1MxJ0mafkdwalyYanU"
+    },
+    {
+      "position": 45,
+      "name": "weren't for the wind",
+      "artist": "Ella Langley",
+      "spotify_id": "4v9alNvEjLjvqo4LNWwswl",
+      "spotify_uri": "spotify:track:4v9alNvEjLjvqo4LNWwswl"
+    },
+    {
+      "position": 46,
+      "name": "30 For 30 (with Kendrick Lamar)",
+      "artist": "SZA",
+      "spotify_id": "3aSWXU6owkZeVhh94XxEWO",
+      "spotify_uri": "spotify:track:3aSWXU6owkZeVhh94XxEWO"
+    },
+    {
+      "position": 47,
+      "name": "Burning Blue",
+      "artist": "Mariah the Scientist",
+      "spotify_id": "0aWHb6ujnlXkmmOI1ltStc",
+      "spotify_uri": "spotify:track:0aWHb6ujnlXkmmOI1ltStc"
+    },
+    {
+      "position": 48,
+      "name": "Love Somebody",
+      "artist": "Morgan Wallen",
+      "spotify_id": "7hR22TOX3RorxJPcsz5Wbo",
+      "spotify_uri": "spotify:track:7hR22TOX3RorxJPcsz5Wbo"
+    },
+    {
+      "position": 49,
+      "name": "BUTTERFLIES",
+      "artist": "Justin Bieber",
+      "spotify_id": "5cfsQZEFf1IpQr8F9vI9le",
+      "spotify_uri": "spotify:track:5cfsQZEFf1IpQr8F9vI9le"
+    },
+    {
+      "position": 50,
+      "name": "KICK OUT",
+      "artist": "Travis Scott",
+      "spotify_id": "5P03xImM2uFukzoty7NDw7",
+      "spotify_uri": "spotify:track:5P03xImM2uFukzoty7NDw7"
+    },
+    {
+      "position": 51,
+      "name": "Takedown",
+      "artist": "HUNTR/X",
+      "spotify_id": "0MHStU0muAIEMbwdnebYu2",
+      "spotify_uri": "spotify:track:0MHStU0muAIEMbwdnebYu2"
+    },
+    {
+      "position": 52,
+      "name": "After All The Bars Are Closed",
+      "artist": "Thomas Rhett",
+      "spotify_id": "0oBbkZuDLkT8DY9DK67kfr",
+      "spotify_uri": "spotify:track:0oBbkZuDLkT8DY9DK67kfr"
+    },
+    {
+      "position": 53,
+      "name": "CHAMPAIN & VACAY",
+      "artist": "Travis Scott",
+      "spotify_id": "5wNIHa6wvCCKP6fWgo3UAh",
+      "spotify_uri": "spotify:track:5wNIHa6wvCCKP6fWgo3UAh"
+    },
+    {
+      "position": 54,
+      "name": "DUMBO",
+      "artist": "Travis Scott",
+      "spotify_id": "1rQEgtQNsj63xIUzEmKbML",
+      "spotify_uri": "spotify:track:1rQEgtQNsj63xIUzEmKbML"
+    },
+    {
+      "position": 55,
+      "name": "Shake It To The Max (FLY) - Remix",
+      "artist": "MOLIY",
+      "spotify_id": "0QCIpQV3twfqo9kh0t8Zza",
+      "spotify_uri": "spotify:track:0QCIpQV3twfqo9kh0t8Zza"
+    },
+    {
+      "position": 56,
+      "name": "DEVOTION",
+      "artist": "Justin Bieber",
+      "spotify_id": "4uyBm26e7ElRigCH6vRbpc",
+      "spotify_uri": "spotify:track:4uyBm26e7ElRigCH6vRbpc"
+    },
+    {
+      "position": 57,
+      "name": "SWEET SPOT",
+      "artist": "Justin Bieber",
+      "spotify_id": "6AX3i1TluzbvpJpKrY7NoD",
+      "spotify_uri": "spotify:track:6AX3i1TluzbvpJpKrY7NoD"
+    },
+    {
+      "position": 58,
+      "name": "6 Months Later",
+      "artist": "Megan Moroney",
+      "spotify_id": "4Km9FSF9iaQiTLnFPdbPom",
+      "spotify_uri": "spotify:track:4Km9FSF9iaQiTLnFPdbPom"
+    },
+    {
+      "position": 59,
+      "name": "FIRST PLACE",
+      "artist": "Justin Bieber",
+      "spotify_id": "4ZZJ7S4Z1pEIvTUgN1oRzS",
+      "spotify_uri": "spotify:track:4ZZJ7S4Z1pEIvTUgN1oRzS"
+    },
+    {
+      "position": 60,
+      "name": "20 Cigarettes",
+      "artist": "Morgan Wallen",
+      "spotify_id": "2fKPqAXWZmXcWiEVxqIuFD",
+      "spotify_uri": "spotify:track:2fKPqAXWZmXcWiEVxqIuFD"
+    },
+    {
+      "position": 61,
+      "name": "Outside",
+      "artist": "Cardi B",
+      "spotify_id": "139nLHDFZNr3anx8CpUy7u",
+      "spotify_uri": "spotify:track:139nLHDFZNr3anx8CpUy7u"
+    },
+    {
+      "position": 62,
+      "name": "So Be It",
+      "artist": "Clipse",
+      "spotify_id": "0xaQ86cGRgcF8wwP1SkXsb",
+      "spotify_uri": "spotify:track:0xaQ86cGRgcF8wwP1SkXsb"
+    },
+    {
+      "position": 63,
+      "name": "Just Keep Watching (From F1® The Movie)",
+      "artist": "Tate McRae",
+      "spotify_id": "2yWlGEgEfPot0lv3OAjuG3",
+      "spotify_uri": "spotify:track:2yWlGEgEfPot0lv3OAjuG3"
+    },
+    {
+      "position": 64,
+      "name": "Happen To Me",
+      "artist": "Russell Dickerson",
+      "spotify_id": "64KV9vjChfN2w9vA4j7A2K",
+      "spotify_uri": "spotify:track:64KV9vjChfN2w9vA4j7A2K"
+    },
+    {
+      "position": 65,
+      "name": "P.O.V.",
+      "artist": "Clipse",
+      "spotify_id": "0mwlZQjUxspUTpAzLwexw7",
+      "spotify_uri": "spotify:track:0mwlZQjUxspUTpAzLwexw7"
+    },
+    {
+      "position": 66,
+      "name": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "spotify_id": "3QaPy1KgI7nu9FJEQUgn6h",
+      "spotify_uri": "spotify:track:3QaPy1KgI7nu9FJEQUgn6h"
+    },
+    {
+      "position": 67,
+      "name": "I Ain't Comin' Back (feat. Post Malone)",
+      "artist": "Morgan Wallen",
+      "spotify_id": "5ceKWhT3J34xxw5uzIzgU9",
+      "spotify_uri": "spotify:track:5ceKWhT3J34xxw5uzIzgU9"
+    },
+    {
+      "position": 68,
+      "name": "In Your Fantasy",
+      "artist": "ATEEZ",
+      "spotify_id": "3Z4BxvgOJ8KupcDIV3OV2f",
+      "spotify_uri": "spotify:track:3Z4BxvgOJ8KupcDIV3OV2f"
+    },
+    {
+      "position": 69,
+      "name": "Amen",
+      "artist": "Shaboozey",
+      "spotify_id": "2iSfSJrho5XkU2NmAnZ9ZV",
+      "spotify_uri": "spotify:track:2iSfSJrho5XkU2NmAnZ9ZV"
+    },
+    {
+      "position": 70,
+      "name": "SWAG",
+      "artist": "Justin Bieber",
+      "spotify_id": "3WQ5w7ruC3c861lHXF9Gs2",
+      "spotify_uri": "spotify:track:3WQ5w7ruC3c861lHXF9Gs2"
+    },
+    {
+      "position": 71,
+      "name": "Superman",
+      "artist": "Morgan Wallen",
+      "spotify_id": "3JlQPeTJDdxR6yYfus8trX",
+      "spotify_uri": "spotify:track:3JlQPeTJDdxR6yYfus8trX"
+    },
+    {
+      "position": 72,
+      "name": "2000 EXCURSION",
+      "artist": "Travis Scott",
+      "spotify_id": "6Gp3pYkydEOkl8EHHJxa9s",
+      "spotify_uri": "spotify:track:6Gp3pYkydEOkl8EHHJxa9s"
+    },
+    {
+      "position": 73,
+      "name": "Indigo (feat. Avery Anna)",
+      "artist": "Sam Barber",
+      "spotify_id": "1KZG1H1OCugGqIRmk1wF9m",
+      "spotify_uri": "spotify:track:1KZG1H1OCugGqIRmk1wF9m"
+    },
+    {
+      "position": 74,
+      "name": "WHERE WAS YOU",
+      "artist": "Travis Scott",
+      "spotify_id": "26N5kAVhlqFOWAkuMQ5Kwe",
+      "spotify_uri": "spotify:track:26N5kAVhlqFOWAkuMQ5Kwe"
+    },
+    {
+      "position": 75,
+      "name": "River Washed Hair",
+      "artist": "Zach Bryan",
+      "spotify_id": "76O7oz3bvW0WCBqXs9Tkuf",
+      "spotify_uri": "spotify:track:76O7oz3bvW0WCBqXs9Tkuf"
+    },
+    {
+      "position": 76,
+      "name": "Bloodline (with Jelly Roll)",
+      "artist": "Alex Warren",
+      "spotify_id": "0qmhTHMVxnXRmT5N92wTD9",
+      "spotify_uri": "spotify:track:0qmhTHMVxnXRmT5N92wTD9"
+    },
+    {
+      "position": 77,
+      "name": "Bottle Rockets (feat. Hootie & The Blowfish)",
+      "artist": "Scotty McCreery",
+      "spotify_id": "5Xl87hTgoBbSnEXKNse77Q",
+      "spotify_uri": "spotify:track:5Xl87hTgoBbSnEXKNse77Q"
+    },
+    {
+      "position": 78,
+      "name": "Ace Trumpets",
+      "artist": "Clipse",
+      "spotify_id": "1JvQhXD5FxkK2GjHCyFmZa",
+      "spotify_uri": "spotify:track:1JvQhXD5FxkK2GjHCyFmZa"
+    },
+    {
+      "position": 79,
+      "name": "TOO LONG",
+      "artist": "Justin Bieber",
+      "spotify_id": "422PeUrBywndaCCxL6bDBj",
+      "spotify_uri": "spotify:track:422PeUrBywndaCCxL6bDBj"
+    },
+    {
+      "position": 80,
+      "name": "Fix What You Didn't Break",
+      "artist": "Nate Smith",
+      "spotify_id": "0GJ8peTqHq9pu5Yf2vHjjX",
+      "spotify_uri": "spotify:track:0GJ8peTqHq9pu5Yf2vHjjX"
+    },
+    {
+      "position": 81,
+      "name": "Single Again",
+      "artist": "Josh Ross",
+      "spotify_id": "2fKAG7MnnFDrQERDAzSztc",
+      "spotify_uri": "spotify:track:2fKAG7MnnFDrQERDAzSztc"
+    },
+    {
+      "position": 82,
+      "name": "House Again",
+      "artist": "Hudson Westbrook",
+      "spotify_id": "16MeIVoFWTq2E0r6DwIek5",
+      "spotify_uri": "spotify:track:16MeIVoFWTq2E0r6DwIek5"
+    },
+    {
+      "position": 83,
+      "name": "GLORY VOICE MEMO",
+      "artist": "Justin Bieber",
+      "spotify_id": "7H6hs7WkNG48fS3agm63MR",
+      "spotify_uri": "spotify:track:7H6hs7WkNG48fS3agm63MR"
+    },
+    {
+      "position": 84,
+      "name": "DADZ LOVE",
+      "artist": "Justin Bieber",
+      "spotify_id": "2qqylaMQ54zfveakMkDULI",
+      "spotify_uri": "spotify:track:2qqylaMQ54zfveakMkDULI"
+    },
+    {
+      "position": 85,
+      "name": "Folded",
+      "artist": "Kehlani",
+      "spotify_id": "0bxPRWprUVpQK0UFcddkrA",
+      "spotify_uri": "spotify:track:0bxPRWprUVpQK0UFcddkrA"
+    },
+    {
+      "position": 86,
+      "name": "405",
+      "artist": "Justin Bieber",
+      "spotify_id": "7gCautqfD7CCdrN33GrRd8",
+      "spotify_uri": "spotify:track:7gCautqfD7CCdrN33GrRd8"
+    },
+    {
+      "position": 87,
+      "name": "YOUR WAY'S BETTER",
+      "artist": "Forrest Frank",
+      "spotify_id": "4qrbjoNP9NZwe79Rg9IlFU",
+      "spotify_uri": "spotify:track:4qrbjoNP9NZwe79Rg9IlFU"
+    },
+    {
+      "position": 88,
+      "name": "Hard Fought Hallelujah (with Jelly Roll)",
+      "artist": "Brandon Lake",
+      "spotify_id": "4cLC8gydI0O78g8chZugS4",
+      "spotify_uri": "spotify:track:4cLC8gydI0O78g8chZugS4"
+    },
+    {
+      "position": 89,
+      "name": "WHIM WHAMIEE",
+      "artist": "PLUTO",
+      "spotify_id": "4eULTkHVLAhn5J5DOSNbdP",
+      "spotify_uri": "spotify:track:4eULTkHVLAhn5J5DOSNbdP"
+    },
+    {
+      "position": 90,
+      "name": "TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG)",
+      "artist": "TWICE",
+      "spotify_id": "1rKQjUhF9zFJmuUotr3VkV",
+      "spotify_uri": "spotify:track:1rKQjUhF9zFJmuUotr3VkV"
+    },
+    {
+      "position": 91,
+      "name": "TN",
+      "artist": "Morgan Wallen",
+      "spotify_id": "5wrvpATTwLAdxI9xNtezNM",
+      "spotify_uri": "spotify:track:5wrvpATTwLAdxI9xNtezNM"
+    },
+    {
+      "position": 92,
+      "name": "The Birds Don't Sing",
+      "artist": "Clipse",
+      "spotify_id": "6L3i4jdNnk0a9kMT3qIqTG",
+      "spotify_uri": "spotify:track:6L3i4jdNnk0a9kMT3qIqTG"
+    },
+    {
+      "position": 93,
+      "name": "SHYNE",
+      "artist": "Travis Scott",
+      "spotify_id": "4lUAlhQOVzhitQKjxrHVny",
+      "spotify_uri": "spotify:track:4lUAlhQOVzhitQKjxrHVny"
+    },
+    {
+      "position": 94,
+      "name": "party 4 u",
+      "artist": "Charli xcx",
+      "spotify_id": "2RdEC8Ff83WkX7kDVCHseE",
+      "spotify_uri": "spotify:track:2RdEC8Ff83WkX7kDVCHseE"
+    },
+    {
+      "position": 95,
+      "name": "M.T.B.T.T.F.",
+      "artist": "Clipse",
+      "spotify_id": "3fZd2UtWZMntClCSnJ7PDY",
+      "spotify_uri": "spotify:track:3fZd2UtWZMntClCSnJ7PDY"
+    },
+    {
+      "position": 96,
+      "name": "NUEVAYoL",
+      "artist": "Bad Bunny",
+      "spotify_id": "5TFD2bmFKGhoCRbX61nXY5",
+      "spotify_uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5"
+    },
+    {
+      "position": 97,
+      "name": "EoO",
+      "artist": "Bad Bunny",
+      "spotify_id": "6J5kc12BW5HuP3d7C3vvx8",
+      "spotify_uri": "spotify:track:6J5kc12BW5HuP3d7C3vvx8"
+    },
+    {
+      "position": 98,
+      "name": "twilight zone",
+      "artist": "Ariana Grande",
+      "spotify_id": "1UrwJzlNC2oaTlxj1OZmcu",
+      "spotify_uri": "spotify:track:1UrwJzlNC2oaTlxj1OZmcu"
+    },
+    {
+      "position": 99,
+      "name": "RATHER LIE (with The Weeknd)",
+      "artist": "Playboi Carti",
+      "spotify_id": "68qeaZhtMZ6abrJCYt6nQn",
+      "spotify_uri": "spotify:track:68qeaZhtMZ6abrJCYt6nQn"
+    },
+    {
+      "position": 100,
+      "name": "Marlboro Rojo",
+      "artist": "Fuerza Regida",
+      "spotify_id": "3hpm0fTeSqlhJbnqAgaLZs",
+      "spotify_uri": "spotify:track:3hpm0fTeSqlhJbnqAgaLZs"
+    }
+  ]
+}

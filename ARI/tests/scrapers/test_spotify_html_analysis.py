@@ -27,7 +27,7 @@ def analyze_spotify_credits_html():
     print("🧪 Analyzing Spotify Credits HTML Structure...")
     
     try:
-        from src.credit_extraction.fixed_production_credit_aggregator import ImprovedSpotifySearcher
+        from phase2.extractors.fixed_production_credit_aggregator import ImprovedSpotifySearcher
         from selenium.webdriver.common.by import By
         
         searcher = ImprovedSpotifySearcher()

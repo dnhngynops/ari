@@ -398,6 +398,112 @@ def get_trends():
     finally:
         conn.close()
 
+@app.route('/api/admin-data', methods=['GET'])
+def get_admin_data():
+    """Get data for admin table view from music_industry.db"""
+    
+    # Use the same database path as the main DB_PATH
+    MUSIC_DB_PATH = os.path.join(os.path.dirname(__file__), '../../data/music_industry.db')
+    
+    try:
+        conn = sqlite3.connect(MUSIC_DB_PATH)
+        conn.row_factory = sqlite3.Row  # Enable column access by name
+        cursor = conn.cursor()
+        
+        # Complex query to get all the data we need
+        query = """
+        SELECT 
+            sw.name as songwriter_name,
+            s.title as song_title,
+            s.artist_name as artist_name,
+            sc.credit_type as credit_type,
+            p.name as playlist_name,
+            ps.position as playlist_position,
+            s.popularity as popularity,
+            s.spotify_id as spotify_id,
+            sc.confirmed as confirmed,
+            sc.source as credit_source
+        FROM songs s
+        JOIN song_credits sc ON s.id = sc.song_id
+        JOIN songwriters sw ON sc.songwriter_id = sw.id
+        JOIN playlist_songs ps ON s.id = ps.song_id
+        JOIN playlists p ON ps.playlist_id = p.id
+        ORDER BY p.name ASC, ps.position ASC
+        """
+        
+        cursor.execute(query)
+        rows = cursor.fetchall()
+        
+        # Convert rows to dictionaries
+        data = []
+        for row in rows:
+            data.append({
+                'songwriter_name': row['songwriter_name'],
+                'song_title': row['song_title'],
+                'artist_name': row['artist_name'],
+                'credit_type': row['credit_type'],
+                'playlist_name': row['playlist_name'],
+                'playlist_position': row['playlist_position'],
+                'popularity': row['popularity'] or 0,
+                'spotify_id': row['spotify_id'],
+                'confirmed': bool(row['confirmed']),
+                'credit_source': row['credit_source']
+            })
+        
+        return jsonify(data)
+        
+    except Exception as e:
+        print(f"Database error: {e}")
+        return jsonify({'error': str(e)}), 500
+    finally:
+        if conn:
+            conn.close()
+
+@app.route('/api/admin-data/summary', methods=['GET'])
+def get_admin_summary():
+    """Get summary statistics for the admin view"""
+    
+    MUSIC_DB_PATH = os.path.join(os.path.dirname(__file__), '../../data/music_industry.db')
+    
+    try:
+        conn = sqlite3.connect(MUSIC_DB_PATH)
+        conn.row_factory = sqlite3.Row
+        cursor = conn.cursor()
+        
+        summary = {}
+        
+        # Get total counts
+        cursor.execute("SELECT COUNT(*) FROM songs")
+        summary['total_songs'] = cursor.fetchone()[0]
+        
+        cursor.execute("SELECT COUNT(*) FROM songwriters")
+        summary['total_songwriters'] = cursor.fetchone()[0]
+        
+        cursor.execute("SELECT COUNT(*) FROM playlists")
+        summary['total_playlists'] = cursor.fetchone()[0]
+        
+        # Get credit type breakdown
+        cursor.execute("""
+            SELECT credit_type, COUNT(*) as count
+            FROM song_credits
+            GROUP BY credit_type
+            ORDER BY count DESC
+        """)
+        summary['credit_types'] = [serialize_row(row) for row in cursor.fetchall()]
+        
+        # Get unique playlist names
+        cursor.execute("SELECT DISTINCT name FROM playlists ORDER BY name")
+        summary['playlist_names'] = [row[0] for row in cursor.fetchall()]
+        
+        return jsonify(summary)
+        
+    except Exception as e:
+        print(f"Database error: {e}")
+        return jsonify({'error': str(e)}), 500
+    finally:
+        if conn:
+            conn.close()
+
 if __name__ == '__main__':
     print(f"🎵 Music Industry API starting...")
     print(f"📊 Database: {DB_PATH}")

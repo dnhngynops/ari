@@ -1,0 +1,60 @@
+# ===================================================================
+# SPOTIFY EDITORIAL PLAYLISTS - REVOLUTIONARY PHASE 1 SYSTEM
+# ===================================================================
+# PERFECTLY ALIGNED with curated_playlists.txt structure
+# METHOD: Direct editorial playlist extraction (no personal saves needed!)
+# FREQUENCY: Weekly extraction (Fridays) 
+# OUTPUT: JSON files → Database integration
+# 
+# 🎯 CRITICAL: Same playlists as curated_playlists.txt but EDITORIAL URLs
+# ===================================================================
+
+# ===================================================================
+# 🎤 RAP FOLDER - EDITORIAL URLS
+# ===================================================================
+https://open.spotify.com/playlist/37i9dQZF1DX0XUsuxWHRQd   # Rap Caviar (MAIN EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DWYs83FtTMQFw   # Hot Rhythmic (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DWY4xHQp97fN6   # Get Turnt (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DX2A29LI7xHn1   # Signed XOXO (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DX2RxBh64BHjQ   # Most Necessary (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DXaxIqwkEGFEh   # Out the Mud (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DX0Tkc6ltcBfU   # No Cap (EDITORIAL - need to verify)
+
+# ===================================================================
+# 📊 CHARTS FOLDER - EDITORIAL URLS  
+# ===================================================================
+https://open.spotify.com/playlist/6UeSakyzhiEt4NB3UAd6NQ   # Billboard Hot 100 (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M   # Today's Top Hits (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DX2L0iB23Enbq   # Viral Hits (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZEVXbMDoHDwVN2tF   # Top 50 - Global (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZEVXbLRQDuF5jeBp   # Top 50 - USA (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZEVXbLiRSasKsNU9   # Viral 50 - Global (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZEVXbKuaTI1Z1Afx   # Viral 50 - USA (EDITORIAL)
+
+# ===================================================================
+# 🌟 NEW MUSIC FRIDAY & MORE FOLDER - EDITORIAL URLS
+# ===================================================================
+https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk   # New Music Friday (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DWT2jS7NwYPVI   # New Noise (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DWUa8ZRTfalHk   # Pop Rising (EDITORIAL) 
+
+# ===================================================================
+# 🎵 OTHER GENRES - EDITORIAL URLS
+# ===================================================================
+# 🤠 COUNTRY (matching your curated structure)
+https://open.spotify.com/playlist/37i9dQZF1DX1lVhptIYRda   # Hot Country (EDITORIAL)
+https://open.spotify.com/playlist/37i9dQZF1DX8S0uQvJ4gaa   # New Boots (EDITORIAL)
+
+# ===================================================================
+# 📊 EXTRACTION STRATEGY & PRIORITIES
+# ===================================================================
+# PHASE 1 PRIORITY ORDER (matching your proven curated system):
+# 1. 🎤 RAP FOLDER (7 playlists) - Core hip-hop content
+# 2. 📊 CHARTS FOLDER (7 playlists) - Mainstream hits & viral content  
+# 3. 🌟 NEW MUSIC FRIDAY (3 playlists) - Fresh releases & discovery
+# 4. 🎵 OTHER GENRES (2 playlists) - Country expansion
+#
+# TOTAL: 19 playlists (exactly matching curated_playlists.txt)
+# TARGET: ~800-1500 songs per weekly extraction
+# METHOD: Progressive Virtual Window Capture → JSON → Database
+# =================================================================== 

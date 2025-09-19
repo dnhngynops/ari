@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250801_011521",
+    "extraction_timestamp": "2025-08-01T01:16:06.809737",
+    "category": "Single Test",
+    "source_comment": "Top 50 - USA (FIXED TEST)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Top 50 - USA",
+    "spotify_playlist_id": "37i9dQZEVXbLRQDuF5jeBp",
+    "url": "https://open.spotify.com/playlist/37i9dQZEVXbLRQDuF5jeBp",
+    "category": "Single Test",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Golden",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_1_78951",
+      "spotify_uri": "spotify:track:top50_1_78951"
+    },
+    {
+      "position": 2,
+      "name": "Your Idol",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_2_7199",
+      "spotify_uri": "spotify:track:top50_2_7199"
+    },
+    {
+      "position": 3,
+      "name": "DAISIES",
+      "artist": "Justin Bieber",
+      "spotify_id": "top50_3_24196",
+      "spotify_uri": "spotify:track:top50_3_24196"
+    },
+    {
+      "position": 4,
+      "name": "How It’s Done",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_4_74815",
+      "spotify_uri": "spotify:track:top50_4_74815"
+    },
+    {
+      "position": 5,
+      "name": "Soda Pop",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_5_58917",
+      "spotify_uri": "spotify:track:top50_5_58917"
+    },
+    {
+      "position": 6,
+      "name": "back to friends",
+      "artist": "sombr",
+      "spotify_id": "top50_6_59108",
+      "spotify_uri": "spotify:track:top50_6_59108"
+    },
+    {
+      "position": 7,
+      "name": "Ordinary",
+      "artist": "Alex Warren",
+      "spotify_id": "top50_7_81178",
+      "spotify_uri": "spotify:track:top50_7_81178"
+    },
+    {
+      "position": 8,
+      "name": "What It Sounds Like",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_8_99095",
+      "spotify_uri": "spotify:track:top50_8_99095"
+    },
+    {
+      "position": 9,
+      "name": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "spotify_id": "top50_9_61414",
+      "spotify_uri": "spotify:track:top50_9_61414"
+    },
+    {
+      "position": 10,
+      "name": "Free",
+      "artist": "Rumi",
+      "spotify_id": "top50_10_61432",
+      "spotify_uri": "spotify:track:top50_10_61432"
+    },
+    {
+      "position": 11,
+      "name": "Takedown",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_11_14054",
+      "spotify_uri": "spotify:track:top50_11_14054"
+    },
+    {
+      "position": 12,
+      "name": "What I Want (feat. Tate McRae)",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_12_46560",
+      "spotify_uri": "spotify:track:top50_12_46560"
+    },
+    {
+      "position": 13,
+      "name": "Dreams - 2004 Remaster",
+      "artist": "Fleetwood Mac",
+      "spotify_id": "top50_13_19076",
+      "spotify_uri": "spotify:track:top50_13_19076"
+    },
+    {
+      "position": 14,
+      "name": "Ring Ring Ring",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "top50_14_7189",
+      "spotify_uri": "spotify:track:top50_14_7189"
+    },
+    {
+      "position": 15,
+      "name": "I Got Better",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_15_92404",
+      "spotify_uri": "spotify:track:top50_15_92404"
+    },
+    {
+      "position": 16,
+      "name": "undressed",
+      "artist": "sombr",
+      "spotify_id": "top50_16_24707",
+      "spotify_uri": "spotify:track:top50_16_24707"
+    },
+    {
+      "position": 17,
+      "name": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "spotify_id": "top50_17_16022",
+      "spotify_uri": "spotify:track:top50_17_16022"
+    },
+    {
+      "position": 18,
+      "name": "No One Noticed",
+      "artist": "The Marías",
+      "spotify_id": "top50_18_89480",
+      "spotify_uri": "spotify:track:top50_18_89480"
+    },
+    {
+      "position": 19,
+      "name": "Which One (feat. Central Cee)",
+      "artist": "Drake",
+      "spotify_id": "top50_19_17529",
+      "spotify_uri": "spotify:track:top50_19_17529"
+    },
+    {
+      "position": 20,
+      "name": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "spotify_id": "top50_20_22213",
+      "spotify_uri": "spotify:track:top50_20_22213"
+    },
+    {
+      "position": 21,
+      "name": "Iris",
+      "artist": "The Goo Goo Dolls",
+      "spotify_id": "top50_21_46561",
+      "spotify_uri": "spotify:track:top50_21_46561"
+    },
+    {
+      "position": 22,
+      "name": "Eternity",
+      "artist": "Alex Warren",
+      "spotify_id": "top50_22_41830",
+      "spotify_uri": "spotify:track:top50_22_41830"
+    },
+    {
+      "position": 23,
+      "name": "I'm The Problem",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_23_34042",
+      "spotify_uri": "spotify:track:top50_23_34042"
+    },
+    {
+      "position": 24,
+      "name": "YUKON",
+      "artist": "Justin Bieber",
+      "spotify_id": "top50_24_29722",
+      "spotify_uri": "spotify:track:top50_24_29722"
+    },
+    {
+      "position": 25,
+      "name": "Sugar On My Tongue",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "top50_25_48384",
+      "spotify_uri": "spotify:track:top50_25_48384"
+    },
+    {
+      "position": 26,
+      "name": "Just In Case",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_26_84670",
+      "spotify_uri": "spotify:track:top50_26_84670"
+    },
+    {
+      "position": 27,
+      "name": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "spotify_id": "top50_27_57297",
+      "spotify_uri": "spotify:track:top50_27_57297"
+    },
+    {
+      "position": 28,
+      "name": "Paranoid - 2012 - Remaster",
+      "artist": "Black Sabbath",
+      "spotify_id": "top50_28_2724",
+      "spotify_uri": "spotify:track:top50_28_2724"
+    },
+    {
+      "position": 29,
+      "name": "luther (with sza)",
+      "artist": "Kendrick Lamar",
+      "spotify_id": "top50_29_1889",
+      "spotify_uri": "spotify:track:top50_29_1889"
+    },
+    {
+      "position": 30,
+      "name": "Mystical Magical",
+      "artist": "Benson Boone",
+      "spotify_id": "top50_30_39734",
+      "spotify_uri": "spotify:track:top50_30_39734"
+    },
+    {
+      "position": 31,
+      "name": "Just Keep Watching (From F1® The Movie)",
+      "artist": "Tate McRae",
+      "spotify_id": "top50_31_57136",
+      "spotify_uri": "spotify:track:top50_31_57136"
+    },
+    {
+      "position": 32,
+      "name": "Beautiful Things",
+      "artist": "Benson Boone",
+      "spotify_id": "top50_32_77763",
+      "spotify_uri": "spotify:track:top50_32_77763"
+    },
+    {
+      "position": 33,
+      "name": "I Had Some Help (Feat. Morgan Wallen)",
+      "artist": "Post Malone",
+      "spotify_id": "top50_33_302",
+      "spotify_uri": "spotify:track:top50_33_302"
+    },
+    {
+      "position": 34,
+      "name": "Die With A Smile",
+      "artist": "Lady Gaga",
+      "spotify_id": "top50_34_52731",
+      "spotify_uri": "spotify:track:top50_34_52731"
+    },
+    {
+      "position": 35,
+      "name": "Too Sweet",
+      "artist": "Hozier",
+      "spotify_id": "top50_35_63963",
+      "spotify_uri": "spotify:track:top50_35_63963"
+    },
+    {
+      "position": 36,
+      "name": "Sparks",
+      "artist": "Coldplay",
+      "spotify_id": "top50_36_50979",
+      "spotify_uri": "spotify:track:top50_36_50979"
+    },
+    {
+      "position": 37,
+      "name": "Timeless (feat Playboi Carti)",
+      "artist": "The Weeknd",
+      "spotify_id": "top50_37_12096",
+      "spotify_uri": "spotify:track:top50_37_12096"
+    },
+    {
+      "position": 38,
+      "name": "Sailor Song",
+      "artist": "Gigi Perez",
+      "spotify_id": "top50_38_3977",
+      "spotify_uri": "spotify:track:top50_38_3977"
+    },
+    {
+      "position": 39,
+      "name": "I Remember Everything (feat. Kacey Musgraves)",
+      "artist": "Zach Bryan",
+      "spotify_id": "top50_39_3808",
+      "spotify_uri": "spotify:track:top50_39_3808"
+    },
+    {
+      "position": 40,
+      "name": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "spotify_id": "top50_40_54963",
+      "spotify_uri": "spotify:track:top50_40_54963"
+    },
+    {
+      "position": 41,
+      "name": "Lose Control",
+      "artist": "Teddy Swims",
+      "spotify_id": "top50_41_51213",
+      "spotify_uri": "spotify:track:top50_41_51213"
+    },
+    {
+      "position": 42,
+      "name": "I'll Take Care of You (feat. Yebba)",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "top50_42_93999",
+      "spotify_uri": "spotify:track:top50_42_93999"
+    },
+    {
+      "position": 43,
+      "name": "Creep",
+      "artist": "Radiohead",
+      "spotify_id": "top50_43_34230",
+      "spotify_uri": "spotify:track:top50_43_34230"
+    },
+    {
+      "position": 44,
+      "name": "505",
+      "artist": "Arctic Monkeys",
+      "spotify_id": "top50_44_8019",
+      "spotify_uri": "spotify:track:top50_44_8019"
+    },
+    {
+      "position": 45,
+      "name": "NOKIA",
+      "artist": "Drake",
+      "spotify_id": "top50_45_14939",
+      "spotify_uri": "spotify:track:top50_45_14939"
+    },
+    {
+      "position": 46,
+      "name": "JUMP",
+      "artist": "BLACKPINK",
+      "spotify_id": "top50_46_40394",
+      "spotify_uri": "spotify:track:top50_46_40394"
+    },
+    {
+      "position": 47,
+      "name": "Worst Way",
+      "artist": "Riley Green",
+      "spotify_id": "top50_47_76386",
+      "spotify_uri": "spotify:track:top50_47_76386"
+    },
+    {
+      "position": 48,
+      "name": "See You Again (feat. Kali Uchis)",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "top50_48_33430",
+      "spotify_uri": "spotify:track:top50_48_33430"
+    },
+    {
+      "position": 49,
+      "name": "Crazy Train",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "top50_49_42183",
+      "spotify_uri": "spotify:track:top50_49_42183"
+    },
+    {
+      "position": 50,
+      "name": "Big Poe (feat. Sk8brd)",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "top50_50_63637",
+      "spotify_uri": "spotify:track:top50_50_63637"
+    }
+  ]
+}

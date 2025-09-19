@@ -1,0 +1,7 @@
+{
+  "timestamp": "20250701_222750",
+  "investigation_type": "podcast_listening_history",
+  "episodes_data_found": true,
+  "episodes_count": 20,
+  "conclusion": "Podcast listening history may not be available via Spotify API"
+}

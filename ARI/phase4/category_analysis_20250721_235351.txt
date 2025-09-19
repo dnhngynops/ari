@@ -1,0 +1,69 @@
+🎯 ADVANCED CLASSIFICATION ANALYSIS
+============================================================
+Generated: 2025-07-21 23:53:51
+
+🎵 DSP CLASSIFICATION INTELLIGENCE:
+----------------------------------------
+Artist Page:
+   Spotify: 42
+   Soundcloud: 38
+
+Producer Playlist:
+   Apple_Music: 34
+
+Generic:
+   Apple_Music: 27
+
+Artist Page:
+   Apple_Music: 25
+
+Track:
+   Soundcloud: 9
+
+Generic:
+   Spotify: 5
+
+Producer Playlist:
+   Spotify: 5
+
+Playlist:
+   Apple_Music: 4
+   Spotify: 4
+
+Album:
+   Apple_Music: 1
+
+Producer Playlist:
+   Soundcloud: 1
+
+Track:
+   Spotify: 1
+
+🏢 MUSIC INDUSTRY INTELLIGENCE:
+----------------------------------------
+Music Companies: 18
+Agencies: 6
+Roster Pages: 118
+
+📰 TOP DISCOVERED PUBLICATIONS:
+----------------------------------------
+billboard.com: 15 mentions (confidence: 0.90)
+rollingstone.com: 12 mentions (confidence: 0.90)
+musicbusinessworldwide.com: 10 mentions (confidence: 0.90)
+variety.com: 8 mentions (confidence: 0.90)
+digitalmusicnews.com: 6 mentions (confidence: 0.80)
+hollywoodreporter.com: 5 mentions (confidence: 0.80)
+hitsdailydouble.com: 4 mentions (confidence: 0.80)
+musicrow.com: 3 mentions (confidence: 0.70)
+hiphopwired.com: 1 mentions (confidence: 0.90)
+music.apple.com: 1 mentions (confidence: 0.60)
+socanmagazine.ca: 1 mentions (confidence: 0.75)
+musicweek.com: 1 mentions (confidence: 0.60)
+recordoftheday.com: 1 mentions (confidence: 0.60)
+rowfax.com: 1 mentions (confidence: 0.60)
+sonymusicpub.com: 1 mentions (confidence: 0.75)
+hq.rostr.cc: 1 mentions (confidence: 0.60)
+mwamusic.com: 1 mentions (confidence: 0.60)
+bigfamily.music: 1 mentions (confidence: 0.60)
+instagram.com: 1 mentions (confidence: 0.60)
+musicbrainz.org: 1 mentions (confidence: 0.60)

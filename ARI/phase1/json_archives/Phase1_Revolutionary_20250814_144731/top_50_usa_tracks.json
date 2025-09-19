@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250814_144731",
+    "extraction_timestamp": "2025-08-14T14:58:39.373506",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "source_comment": "Top 50 - USA (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Top 50 - USA",
+    "spotify_playlist_id": "37i9dQZEVXbLRQDuF5jeBp",
+    "url": "https://open.spotify.com/playlist/37i9dQZEVXbLRQDuF5jeBp",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Golden",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_1_12305",
+      "spotify_uri": "spotify:track:top50_1_12305"
+    },
+    {
+      "position": 2,
+      "name": "Your Idol",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_2_27043",
+      "spotify_uri": "spotify:track:top50_2_27043"
+    },
+    {
+      "position": 3,
+      "name": "The Subway",
+      "artist": "Chappell Roan",
+      "spotify_id": "top50_3_18958",
+      "spotify_uri": "spotify:track:top50_3_18958"
+    },
+    {
+      "position": 4,
+      "name": "Soda Pop",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_4_309",
+      "spotify_uri": "spotify:track:top50_4_309"
+    },
+    {
+      "position": 5,
+      "name": "How It’s Done",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_5_89814",
+      "spotify_uri": "spotify:track:top50_5_89814"
+    },
+    {
+      "position": 6,
+      "name": "back to friends",
+      "artist": "sombr",
+      "spotify_id": "top50_6_98637",
+      "spotify_uri": "spotify:track:top50_6_98637"
+    },
+    {
+      "position": 7,
+      "name": "What It Sounds Like",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_7_63655",
+      "spotify_uri": "spotify:track:top50_7_63655"
+    },
+    {
+      "position": 8,
+      "name": "Ordinary",
+      "artist": "Alex Warren",
+      "spotify_id": "top50_8_1133",
+      "spotify_uri": "spotify:track:top50_8_1133"
+    },
+    {
+      "position": 9,
+      "name": "Takedown",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_9_34958",
+      "spotify_uri": "spotify:track:top50_9_34958"
+    },
+    {
+      "position": 10,
+      "name": "Free",
+      "artist": "Rumi",
+      "spotify_id": "top50_10_12842",
+      "spotify_uri": "spotify:track:top50_10_12842"
+    },
+    {
+      "position": 11,
+      "name": "DAISIES",
+      "artist": "Justin Bieber",
+      "spotify_id": "top50_11_44999",
+      "spotify_uri": "spotify:track:top50_11_44999"
+    },
+    {
+      "position": 12,
+      "name": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "spotify_id": "top50_12_89668",
+      "spotify_uri": "spotify:track:top50_12_89668"
+    },
+    {
+      "position": 13,
+      "name": "What I Want (feat. Tate McRae)",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_13_84291",
+      "spotify_uri": "spotify:track:top50_13_84291"
+    },
+    {
+      "position": 14,
+      "name": "undressed",
+      "artist": "sombr",
+      "spotify_id": "top50_14_89041",
+      "spotify_uri": "spotify:track:top50_14_89041"
+    },
+    {
+      "position": 15,
+      "name": "Dreams - 2004 Remaster",
+      "artist": "Fleetwood Mac",
+      "spotify_id": "top50_15_61892",
+      "spotify_uri": "spotify:track:top50_15_61892"
+    },
+    {
+      "position": 16,
+      "name": "Sugar On My Tongue",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "top50_16_46411",
+      "spotify_uri": "spotify:track:top50_16_46411"
+    },
+    {
+      "position": 17,
+      "name": "YUKON",
+      "artist": "Justin Bieber",
+      "spotify_id": "top50_17_74117",
+      "spotify_uri": "spotify:track:top50_17_74117"
+    },
+    {
+      "position": 18,
+      "name": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "spotify_id": "top50_18_47506",
+      "spotify_uri": "spotify:track:top50_18_47506"
+    },
+    {
+      "position": 19,
+      "name": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "spotify_id": "top50_19_66732",
+      "spotify_uri": "spotify:track:top50_19_66732"
+    },
+    {
+      "position": 20,
+      "name": "I Got Better",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_20_29015",
+      "spotify_uri": "spotify:track:top50_20_29015"
+    },
+    {
+      "position": 21,
+      "name": "No Broke Boys",
+      "artist": "Disco Lines",
+      "spotify_id": "top50_21_20427",
+      "spotify_uri": "spotify:track:top50_21_20427"
+    },
+    {
+      "position": 22,
+      "name": "No One Noticed",
+      "artist": "The Marías",
+      "spotify_id": "top50_22_59071",
+      "spotify_uri": "spotify:track:top50_22_59071"
+    },
+    {
+      "position": 23,
+      "name": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "spotify_id": "top50_23_58672",
+      "spotify_uri": "spotify:track:top50_23_58672"
+    },
+    {
+      "position": 24,
+      "name": "Iris",
+      "artist": "The Goo Goo Dolls",
+      "spotify_id": "top50_24_7096",
+      "spotify_uri": "spotify:track:top50_24_7096"
+    },
+    {
+      "position": 25,
+      "name": "I'm The Problem",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_25_60451",
+      "spotify_uri": "spotify:track:top50_25_60451"
+    },
+    {
+      "position": 26,
+      "name": "Mystical Magical",
+      "artist": "Benson Boone",
+      "spotify_id": "top50_26_31554",
+      "spotify_uri": "spotify:track:top50_26_31554"
+    },
+    {
+      "position": 27,
+      "name": "Just In Case",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_27_47922",
+      "spotify_uri": "spotify:track:top50_27_47922"
+    },
+    {
+      "position": 28,
+      "name": "Beautiful Things",
+      "artist": "Benson Boone",
+      "spotify_id": "top50_28_17766",
+      "spotify_uri": "spotify:track:top50_28_17766"
+    },
+    {
+      "position": 29,
+      "name": "luther (with sza)",
+      "artist": "Kendrick Lamar",
+      "spotify_id": "top50_29_99",
+      "spotify_uri": "spotify:track:top50_29_99"
+    },
+    {
+      "position": 30,
+      "name": "Timeless (feat Playboi Carti)",
+      "artist": "The Weeknd",
+      "spotify_id": "top50_30_25217",
+      "spotify_uri": "spotify:track:top50_30_25217"
+    },
+    {
+      "position": 31,
+      "name": "Die With A Smile",
+      "artist": "Lady Gaga",
+      "spotify_id": "top50_31_44995",
+      "spotify_uri": "spotify:track:top50_31_44995"
+    },
+    {
+      "position": 32,
+      "name": "Sparks",
+      "artist": "Coldplay",
+      "spotify_id": "top50_32_70639",
+      "spotify_uri": "spotify:track:top50_32_70639"
+    },
+    {
+      "position": 33,
+      "name": "Good Luck, Babe!",
+      "artist": "Chappell Roan",
+      "spotify_id": "top50_33_41067",
+      "spotify_uri": "spotify:track:top50_33_41067"
+    },
+    {
+      "position": 34,
+      "name": "Creep",
+      "artist": "Radiohead",
+      "spotify_id": "top50_34_84435",
+      "spotify_uri": "spotify:track:top50_34_84435"
+    },
+    {
+      "position": 35,
+      "name": "I Had Some Help (Feat. Morgan Wallen)",
+      "artist": "Post Malone",
+      "spotify_id": "top50_35_26822",
+      "spotify_uri": "spotify:track:top50_35_26822"
+    },
+    {
+      "position": 36,
+      "name": "Sailor Song",
+      "artist": "Gigi Perez",
+      "spotify_id": "top50_36_31001",
+      "spotify_uri": "spotify:track:top50_36_31001"
+    },
+    {
+      "position": 37,
+      "name": "I Remember Everything (feat. Kacey Musgraves)",
+      "artist": "Zach Bryan",
+      "spotify_id": "top50_37_18005",
+      "spotify_uri": "spotify:track:top50_37_18005"
+    },
+    {
+      "position": 38,
+      "name": "TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG) (from the Netflix film KPop Demon Hunters)",
+      "artist": "TWICE",
+      "spotify_id": "top50_38_82479",
+      "spotify_uri": "spotify:track:top50_38_82479"
+    },
+    {
+      "position": 39,
+      "name": "505",
+      "artist": "Arctic Monkeys",
+      "spotify_id": "top50_39_30002",
+      "spotify_uri": "spotify:track:top50_39_30002"
+    },
+    {
+      "position": 40,
+      "name": "Lose Control",
+      "artist": "Teddy Swims",
+      "spotify_id": "top50_40_92154",
+      "spotify_uri": "spotify:track:top50_40_92154"
+    },
+    {
+      "position": 41,
+      "name": "Eternity",
+      "artist": "Alex Warren",
+      "spotify_id": "top50_41_69371",
+      "spotify_uri": "spotify:track:top50_41_69371"
+    },
+    {
+      "position": 42,
+      "name": "Just Keep Watching (From F1® The Movie)",
+      "artist": "Tate McRae",
+      "spotify_id": "top50_42_18065",
+      "spotify_uri": "spotify:track:top50_42_18065"
+    },
+    {
+      "position": 43,
+      "name": "Strategy (from the Netflix film KPop Demon Hunters)",
+      "artist": "TWICE",
+      "spotify_id": "top50_43_10309",
+      "spotify_uri": "spotify:track:top50_43_10309"
+    },
+    {
+      "position": 44,
+      "name": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "spotify_id": "top50_44_3479",
+      "spotify_uri": "spotify:track:top50_44_3479"
+    },
+    {
+      "position": 45,
+      "name": "NOKIA",
+      "artist": "Drake",
+      "spotify_id": "top50_45_25617",
+      "spotify_uri": "spotify:track:top50_45_25617"
+    },
+    {
+      "position": 46,
+      "name": "So Far So Fake",
+      "artist": "Pierce The Veil",
+      "spotify_id": "top50_46_61123",
+      "spotify_uri": "spotify:track:top50_46_61123"
+    },
+    {
+      "position": 47,
+      "name": "Worst Way",
+      "artist": "Riley Green",
+      "spotify_id": "top50_47_65568",
+      "spotify_uri": "spotify:track:top50_47_65568"
+    },
+    {
+      "position": 48,
+      "name": "Something in the Orange",
+      "artist": "Zach Bryan",
+      "spotify_id": "top50_48_97577",
+      "spotify_uri": "spotify:track:top50_48_97577"
+    },
+    {
+      "position": 49,
+      "name": "Let Down",
+      "artist": "Radiohead",
+      "spotify_id": "top50_49_10208",
+      "spotify_uri": "spotify:track:top50_49_10208"
+    },
+    {
+      "position": 50,
+      "name": "20 Cigarettes",
+      "artist": "Morgan Wallen",
+      "spotify_id": "top50_50_71944",
+      "spotify_uri": "spotify:track:top50_50_71944"
+    }
+  ]
+}

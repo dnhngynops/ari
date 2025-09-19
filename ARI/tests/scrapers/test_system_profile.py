@@ -20,7 +20,7 @@ def test_system_profile():
     print("=" * 60)
     
     try:
-        from src.utils.chrome_driver_manager import ChromeDriverManager, test_driver_health
+        from core.utils.chrome_driver_manager import ChromeDriverManager, test_driver_health
         
         # Use your SYSTEM Chrome profile (not project profile)
         print("🔧 Creating ChromeDriverManager with SYSTEM profile...")

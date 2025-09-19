@@ -1,0 +1,40 @@
+{
+  "total_producers": 3,
+  "successful": 3,
+  "failed": 0,
+  "total_urls_collected": 94,
+  "total_urls_stored": 94,
+  "total_ai_summaries": 0,
+  "results": [
+    {
+      "producer_name": "083Chee",
+      "urls_collected": 29,
+      "urls_stored": 29,
+      "ai_summaries": 0,
+      "duration": 67.11353969573975,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "1040",
+      "urls_collected": 33,
+      "urls_stored": 33,
+      "ai_summaries": 0,
+      "duration": 63.664414167404175,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "13 KOR",
+      "urls_collected": 32,
+      "urls_stored": 32,
+      "ai_summaries": 0,
+      "duration": 62.999983072280884,
+      "errors": 0,
+      "status": "\u2705 Success"
+    }
+  ],
+  "errors": [],
+  "total_duration": 196.78681087493896,
+  "avg_per_producer": 65.59560362497966
+}

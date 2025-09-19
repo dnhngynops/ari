@@ -88,7 +88,7 @@ def test_which_profile_has_google():
     print(f"\n🎯 TESTING WHICH PROFILE HAS YOUR GOOGLE LOGIN")
     print("=" * 50)
     
-    from src.utils.chrome_driver_manager import ChromeDriverManager
+    from core.utils.chrome_driver_manager import ChromeDriverManager
     
     # Test 1: Project profile
     print(f"\n🧪 TEST 1: Project profile")

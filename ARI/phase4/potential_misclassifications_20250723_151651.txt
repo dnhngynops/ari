@@ -1,0 +1,39 @@
+🔍 POTENTIAL MISCLASSIFICATIONS REPORT
+============================================================
+Generated: 2025-07-23 15:16:51
+Total Potential Issues: 4
+
+📋 DETAILED ISSUES:
+----------------------------------------
+
+1. https://soundbetter.com/s/producers
+   Current Category: publication
+   Suggested Category: other
+   Title: Top Music Producers For Hire
+   Domain: soundbetter.com
+   Issue Type: should_be_other
+   Confidence: high
+
+2. https://www.jacksonhewitt.com/tax-help/tax-tips-topics/employment/job-specific-deductions/performance-artist/
+   Current Category: publication
+   Suggested Category: other
+   Title: Tax Deductions for Performance Artists
+   Domain: www.jacksonhewitt.com
+   Issue Type: non_music_content
+   Confidence: medium
+
+3. https://echemexpo.com/about-us/knox-research-publishing/custom-publishing/
+   Current Category: publication
+   Suggested Category: other
+   Title: Custom Publishing
+   Domain: echemexpo.com
+   Issue Type: should_be_other
+   Confidence: high
+
+4. https://www.arkema.com/global/en/careers/our-professions/industrial-professions/production/production-manager/
+   Current Category: publication
+   Suggested Category: other
+   Title: Professions – Production Manager
+   Domain: www.arkema.com
+   Issue Type: non_music_content
+   Confidence: medium

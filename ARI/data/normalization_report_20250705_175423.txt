@@ -1,0 +1,40 @@
+
+🎵 ARTIST DATA NORMALIZATION REPORT
+============================================================
+📅 Generated: 2025-07-05 17:54:23
+💾 Database: /Users/kooj/Desktop/koojcodes/ARI/data/music_industry_production.db
+🔄 Backup: /Users/kooj/Desktop/koojcodes/ARI/data/music_industry_production_backup_20250705_175423.db
+
+📊 BEFORE NORMALIZATION:
+   Total Artist Entries: 962
+   Collaborative Tracks: 379
+   Solo Artists: 583
+   Potential Issues: 26
+
+📈 AFTER NORMALIZATION:
+   Unique Artists: 1071
+   Song-Artist Relationships: 1809
+   Data Reduction: -11.3%
+   Orphaned Songs: 0
+
+🔍 SEPARATOR USAGE:
+   ', ': 371 occurrences
+   ' & ': 5 occurrences
+   ' and ': 7 occurrences
+
+✅ SAMPLE RESULTS:
+   Original → Normalized
+   'Crossing Fingers' by 'Rocket' → 'Rocket'
+   'sycophant' by 'Wet World' → 'Wet World'
+   'The Rope' by 'Wunderhorse' → 'Wunderhorse'
+   'Sinking Feeling' by 'LEAP' → 'LEAP'
+   'Flowers & Dirt' by 'ALEXSUCKS' → 'ALEXSUCKS'
+   'Figure It Out' by 'Florence Road' → 'Florence Road'
+   'Aerodynamic' by 'King Gizzard & The Lizard Wizard' → 'King Gizzard, The Lizard Wizard'
+   'Scorching Heat' by 'Radium Dolls' → 'Radium Dolls'
+   'LOOK OUT FOR ME' by 'Turnstile' → 'Turnstile'
+   'I Need More Than This' by 'House of Protection' → 'House of Protection'
+
+============================================================
+🎯 NORMALIZATION COMPLETE!
+   Ready for accurate genre analysis on 1071 unique artists.

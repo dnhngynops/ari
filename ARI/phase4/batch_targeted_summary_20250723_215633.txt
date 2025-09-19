@@ -1,0 +1,286 @@
+🎯 TARGETED URL COLLECTION - BATCH SUMMARY REPORT
+================================================================================
+Generated: 2025-07-23 21:56:33
+Batch ID: 20250723_215633
+
+📊 BATCH STATISTICS
+----------------------------------------
+Total Producers: 5
+Successful: 5
+Failed: 0
+Success Rate: 100.0%
+
+Total URLs Collected: 39
+Average URLs per Producer: 7.8
+Average Quality Score: 0.77
+Average Collection Time: 88.6s
+Total Batch Time: 450.8s
+
+📋 CATEGORY DISTRIBUTION
+----------------------------------------
+roster_pages: 7 (17.9%)
+instagram: 5 (12.8%)
+official_website: 4 (10.3%)
+genius: 4 (10.3%)
+muso_ai: 3 (7.7%)
+wikipedia: 3 (7.7%)
+publications: 3 (7.7%)
+ascap_bmi: 2 (5.1%)
+allmusic: 2 (5.1%)
+linkedin: 2 (5.1%)
+other: 2 (5.1%)
+facebook: 1 (2.6%)
+discogs: 1 (2.6%)
+spotify_artist: 0 (0.0%)
+
+🎵 DETAILED RESULTS BY PRODUCER
+================================================================================
+
+1. 🎤 083CHEE
+=============
+URLs Collected: 8
+Quality Score: 0.77
+Collection Time: 84.8s
+Phase Stats: Broad=8, Targeted=0
+
+  📁 Ascap Bmi: 1 URLs
+     ├── https://www.bmi.com/news/entry/the_pros_cons_of_signing_a_publishing_deal
+         └── "The Pros & Cons of Signing a Publishing Deal - BMI"
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Facebook: 1 URLs
+     ├── https://m.facebook.com/beatstars/photos/d41d8cd9/1189774902508784/
+         └── "BeatStars - BeatStars added a new photo."
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Genius: 1 URLs
+     ├── https://genius.com/artists/083chee
+         └── "083Chee Lyrics, Songs, and Albums"
+         └── Priority: 0.80 | Phase: broad
+
+  📁 Instagram: 1 URLs
+     ├── https://www.instagram.com/083chee/?hl=en
+         └── "(@083chee) • Instagram photos and videos"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Muso Ai: 1 URLs
+     ├── https://credits.muso.ai/profile/55831563-764e-465c-8b3b-f5964cfc4ad9
+         └── "@083chee"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Official Website: 1 URLs
+     ├── https://genius.com/Sha-ek-foursevk-lyrics/q/producer
+         └── "Who produced “FourSevK” by Sha EK?"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Roster Pages: 2 URLs
+     ├── https://www.dellamusicpublishing.com/
+         └── "Della Music Publishing LLC"
+         └── Priority: 0.70 | Phase: broad
+     ├── https://www.reddit.com/r/musicbusiness/comments/19896bp/what_should_i_look_out_for_in_publishing_deal/
+         └── "What should i look out for in publishing deal proposals?"
+         └── Priority: 0.70 | Phase: broad
+
+--------------------------------------------------------------------------------
+
+2. 🎤 1040
+==========
+URLs Collected: 6
+Quality Score: 0.67
+Collection Time: 83.2s
+Phase Stats: Broad=6, Targeted=0
+
+  📁 Allmusic: 1 URLs
+     ├── https://www.allmusic.com/artist/1040-beats-mn0003756005
+         └── "1040 Beats Songs, Albums, Reviews, Bio & More"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Genius: 1 URLs
+     ├── https://genius.com/artists/1040
+         └── "1040 Lyrics, Songs, and Albums"
+         └── Priority: 0.80 | Phase: broad
+
+  📁 Instagram: 1 URLs
+     ├── https://www.instagram.com/1040__/?hl=en
+         └── "(@1040__) • Instagram photos and videos"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Linkedin: 1 URLs
+     ├── https://www.linkedin.com/in/joseph-steele-77455a155
+         └── "Joseph Steele - Music Producer - 1040 Beats"
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Official Website: 1 URLs
+     ├── https://ambrook.com/education/taxes/schedule-c
+         └── "A Step-by-Step Guide to Filing Schedule C (Form 1040)"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Roster Pages: 1 URLs
+     ├── https://www.reddit.com/r/musicbusiness/comments/1g2aulv/offered_a_publishing_deal_not_sure_if_i_should/
+         └── "Offered a publishing deal, not sure if I should take it"
+         └── Priority: 0.70 | Phase: broad
+
+--------------------------------------------------------------------------------
+
+3. 🎤 13 KOR
+============
+URLs Collected: 8
+Quality Score: 0.78
+Collection Time: 84.6s
+Phase Stats: Broad=8, Targeted=0
+
+  📁 Discogs: 1 URLs
+     ├── https://www.discogs.com/artist/6398800-13-25?srsltid=AfmBOoqbhSmHXxi9nEogZsTwTVT6C5yiyd6TmarK_QZKd-KVnCFwBC6g
+         └── "13 (25) Discography: Vinyl, CDs, & More"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Genius: 1 URLs
+     ├── https://genius.com/artists/13-kor
+         └── "13 (KOR) Lyrics, Songs, and Albums"
+         └── Priority: 0.80 | Phase: broad
+
+  📁 Instagram: 1 URLs
+     ├── https://www.instagram.com/13megatone/?hl=en
+         └── "MEGATONE 13 (@13megatone)"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Muso Ai: 1 URLs
+     ├── https://credits.muso.ai/profile/80c193bc-7052-4cb3-9f25-2d32670c4282
+         └── "Megatone(13)"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Publications: 2 URLs
+     ├── https://www.billboard.com/business/publishing/sm-entertainment-expand-publishing-company-europe-north-america-1235628317/
+         └── "SM Entertainment Plans to Push Publishing Business Into ..."
+         └── Priority: 1.00 | Phase: broad
+     ├── https://www.musicbusinessworldwide.com/sm-entertainment-beefs-up-publishing-arm-kreation-music-rights-with-new-signings-acquisitions/
+         └── "SM Entertainment beefs up publishing arm Kreation ..."
+         └── Priority: 1.00 | Phase: broad
+
+  📁 Roster Pages: 1 URLs
+     ├── https://www.digitalmusicnews.com/2023/02/13/warner-chappell-music-korea-mzmc-inc-korea-ltd-publishing-deal/
+         └── "Warner Chappell Music Korea Signs a Global Publishing ..."
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Wikipedia: 1 URLs
+     ├── https://en.wikipedia.org/wiki/Ryan_S._Jhun
+         └── "Ryan S. Jhun"
+         └── Priority: 0.80 | Phase: broad
+
+--------------------------------------------------------------------------------
+
+4. 🎤 17EVO
+===========
+URLs Collected: 9
+Quality Score: 0.81
+Collection Time: 83.3s
+Phase Stats: Broad=9, Targeted=0
+
+  📁 Genius: 1 URLs
+     ├── https://genius.com/artists/Evo-producer
+         └── "Evo (Producer) Lyrics, Songs, and Albums"
+         └── Priority: 1.00 | Phase: broad
+
+  📁 Instagram: 1 URLs
+     ├── https://www.instagram.com/evoproducer/?hl=en
+         └── "EVO (@evoproducer) • Instagram photos and videos"
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Official Website: 1 URLs
+     ├── https://evoproducer.com/
+         └── "EVO Producer: Guitar Lesson Philadelphia | Piano Lessons ..."
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Other: 2 URLs
+     ├── https://investor.17.live/profile.html
+         └── "Corporate Profile - Investor Relations - 17LIVE"
+         └── Priority: 0.50 | Phase: broad
+     ├── https://www.crunchbase.com/organization/17-live
+         └── "17LIVE - Crunchbase Company Profile & Funding"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Publications: 1 URLs
+     ├── https://www.musicbusinessworldwide.com/kobalt-signs-global-publishing-deal-enrique-iglesias/
+         └── "Kobalt signs global publishing deal with Enrique Iglesias"
+         └── Priority: 1.00 | Phase: broad
+
+  📁 Roster Pages: 2 URLs
+     ├── https://www.hollywoodreporter.com/news/general-news/universal-music-videos-vevo-youtube-publishing-royalties-339274/
+         └── "Universal Music and Major Publishing Group Reach ..."
+         └── Priority: 0.70 | Phase: broad
+     ├── https://www.musicweek.com/publishing/read/ctm-extends-worldwide-publishing-deal-with-hit-producer-and-songwriter-scott-storch/074915
+         └── "CTM extends worldwide publishing deal with hit producer ..."
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Wikipedia: 1 URLs
+     ├── https://en.wikipedia.org/wiki/17LIVE
+         └── "17LIVE"
+         └── Priority: 0.80 | Phase: broad
+
+--------------------------------------------------------------------------------
+
+5. 🎤 183ZMAN
+=============
+URLs Collected: 8
+Quality Score: 0.80
+Collection Time: 106.8s
+Phase Stats: Broad=8, Targeted=0
+
+  📁 Allmusic: 1 URLs
+     ├── https://www.allmusic.com/artist/183zman-mn0004486167
+         └── "183zman Songs, Albums, Reviews, Bio & More"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Ascap Bmi: 1 URLs
+     ├── https://www.ascap.com/help/music-business-101/200809
+         └── "songwriter and music publisher agreements"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Instagram: 1 URLs
+     ├── https://www.instagram.com/the_183zman/?hl=en
+         └── "(@the_183zman) • Instagram photos and videos"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Linkedin: 1 URLs
+     ├── https://www.linkedin.com/in/luke-mitzman-9435464a
+         └── "Luke Mitzman - Founder 100 Management & 100 Publishing"
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Muso Ai: 1 URLs
+     ├── https://credits.muso.ai/profile/ba45882b-58d8-4066-bead-2f5c9186a2bb
+         └── "183Zman"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Official Website: 1 URLs
+     ├── https://genius.com/albums/Lil-yachty/Brooklyn
+         └── "Brooklyn* Lyrics and Tracklist - Lil Yachty"
+         └── Priority: 0.50 | Phase: broad
+
+  📁 Roster Pages: 1 URLs
+     ├── https://www.instagram.com/beatstars/p/C-2_4GGSaln/?hl=en
+         └── "BeatStars | Another HUGE week for the #BeatStarsPublishing ...."
+         └── Priority: 0.70 | Phase: broad
+
+  📁 Wikipedia: 1 URLs
+     ├── https://en.wikipedia.org/wiki/Sorry_Not_Sorry_(Lil_Yachty_and_Veeze_song)
+         └── "Sorry Not Sorry (Lil Yachty and Veeze song)"
+         └── Priority: 0.80 | Phase: broad
+
+--------------------------------------------------------------------------------
+
+🔍 MANUAL VERIFICATION GUIDE
+========================================
+For each producer, verify:
+✅ Instagram URL leads to correct producer profile
+✅ Wikipedia page is accurate and relevant
+✅ Publication articles discuss the producer specifically
+✅ Roster pages show current industry relationships
+✅ Credit sources contain producer's actual credits
+✅ No junk/irrelevant URLs collected
+
+🎯 TARGET QUALITY METRICS:
+- URLs per producer: 10-14 (current avg: 7.8)
+- Quality score: >0.7 (current avg: 0.77)
+- Relevance rate: >90%
+- Publishing deal focus maintained
+

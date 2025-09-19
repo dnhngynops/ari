@@ -1,0 +1,33 @@
+{
+  "checkpoint_info": {
+    "current": 275,
+    "total": 879,
+    "timestamp": "20250714_1202",
+    "progress": 31.285551763367465
+  },
+  "results": [
+    {
+      "artist_name": "Morgan Wallen",
+      "genre": "country",
+      "confidence": 1.0,
+      "tags": [
+        "us country",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 26,
+      "avg_popularity": 74.60714285714286,
+      "max_popularity": 92,
+      "min_popularity": 57,
+      "playlist_count": 4,
+      "playlists": [
+        "New Boots",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "Morgan Wallen",
+        "artist_id": 212715,
+        "classifications": [
+          

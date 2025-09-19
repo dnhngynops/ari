@@ -1,0 +1,146 @@
+[
+  {
+    "artist_name": "Billie Eilish",
+    "profile": "ArtistGenreProfile(artist_name='Billie Eilish', artist_id=5596, classifications=[GenreClassification(name='pop', confidence=0.95, source='chartmetric', source_id='501120', category='primary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 53, 457238), metadata={'artist_id': 5596, 'type': 'genre_v2'}), GenreClassification(name='indie pop', confidence=0.85, source='chartmetric', source_id='501160', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 53, 457249), metadata={'artist_id': 5596, 'type': 'genre_v2'}), GenreClassification(name='electropop', confidence=0.85, source='chartmetric', source_id='501872', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 53, 457251), metadata={'artist_id': 5596, 'type': 'genre_v2'}), GenreClassification(name='art pop', confidence=0.8, source='chartmetric_spotify', source_id='402812', category='sub', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 53, 457258), metadata={'artist_id': 5596, 'type': 'genre'}), GenreClassification(name='pop', confidence=0.65, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 55, 355059), metadata={'community_support': 100, 'listeners': 3657448}), GenreClassification(name='indie pop', confidence=0.3692, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 55, 355066), metadata={'community_support': 71, 'listeners': 3657448}), GenreClassification(name='indie', confidence=0.273, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 55, 355068), metadata={'community_support': 42, 'listeners': 3657448}), GenreClassification(name='alternative', confidence=0.273, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 55, 355069), metadata={'community_support': 42, 'listeners': 3657448})], confidence_score=0.6580315050395993, primary_genre='pop', secondary_tags=[], crossover_indicators=['multi-source-validation'], a_and_r_insights={'primary_market_segment': 'Mainstream pop market', 'radio_potential': ['Hot AC', 'Pop', 'Top 40'], 'playlist_strategy': 'Pop playlists, mainstream appeal', 'target_demographic': 'General mainstream audience', 'signing_considerations': ['High - broad market appeal']}, source_data={'chartmetric': True, 'spotify': False, 'lastfm': True}, last_updated=datetime.datetime(2025, 7, 5, 16, 18, 50, 565549))",
+    "ar_summary": {
+      "primary_genre": "pop",
+      "confidence_score": 0.6580315050395993,
+      "secondary_tags": [],
+      "crossover_indicators": [
+        "multi-source-validation"
+      ],
+      "market_segment": "Mainstream pop market",
+      "radio_formats": [
+        "Hot AC",
+        "Pop",
+        "Top 40"
+      ],
+      "signing_considerations": [
+        "High - broad market appeal"
+      ],
+      "total_classifications": 8,
+      "active_sources": 3,
+      "playlist_strategy": "Pop playlists, mainstream appeal",
+      "target_demographic": "General mainstream audience"
+    },
+    "processed_at": "2025-07-05T16:18:55.355116"
+  },
+  {
+    "artist_name": "Sabrina Carpenter",
+    "profile": "ArtistGenreProfile(artist_name='Sabrina Carpenter', artist_id=4550, classifications=[GenreClassification(name='pop', confidence=0.95, source='chartmetric', source_id='501120', category='primary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 58, 847985), metadata={'artist_id': 4550, 'type': 'genre_v2'}), GenreClassification(name='dance pop', confidence=0.85, source='chartmetric', source_id='501871', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 58, 847993), metadata={'artist_id': 4550, 'type': 'genre_v2'}), GenreClassification(name='teen pop', confidence=0.85, source='chartmetric', source_id='501876', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 58, 847994), metadata={'artist_id': 4550, 'type': 'genre_v2'}), GenreClassification(name='r&b/soul', confidence=0.85, source='chartmetric', source_id='501125', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 18, 58, 847996), metadata={'artist_id': 4550, 'type': 'genre_v2'}), GenreClassification(name='pop', confidence=0.65, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 0, 716895), metadata={'community_support': 100, 'listeners': 2644250}), GenreClassification(name='folk', confidence=0.36400000000000005, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 0, 716908), metadata={'community_support': 56, 'listeners': 2644250}), GenreClassification(name='alternative', confidence=0.35750000000000004, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 0, 716912), metadata={'community_support': 55, 'listeners': 2644250}), GenreClassification(name='indie pop', confidence=0.3016, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 0, 716915), metadata={'community_support': 58, 'listeners': 2644250}), GenreClassification(name='pop rock', confidence=0.2691, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 0, 716917), metadata={'community_support': 46, 'listeners': 2644250})], confidence_score=0.6753805900062997, primary_genre='pop', secondary_tags=['r&b/soul'], crossover_indicators=[], a_and_r_insights={'primary_market_segment': 'Mainstream pop market', 'radio_potential': ['Hot AC', 'Pop', 'Top 40'], 'playlist_strategy': 'Pop playlists, mainstream appeal', 'target_demographic': 'General mainstream audience', 'signing_considerations': ['High - broad market appeal']}, source_data={'chartmetric': True, 'spotify': False, 'lastfm': True}, last_updated=datetime.datetime(2025, 7, 5, 16, 18, 56, 360203))",
+    "ar_summary": {
+      "primary_genre": "pop",
+      "confidence_score": 0.6753805900062997,
+      "secondary_tags": [
+        "r&b/soul"
+      ],
+      "crossover_indicators": [],
+      "market_segment": "Mainstream pop market",
+      "radio_formats": [
+        "Hot AC",
+        "Pop",
+        "Top 40"
+      ],
+      "signing_considerations": [
+        "High - broad market appeal"
+      ],
+      "total_classifications": 9,
+      "active_sources": 2,
+      "playlist_strategy": "Pop playlists, mainstream appeal",
+      "target_demographic": "General mainstream audience"
+    },
+    "processed_at": "2025-07-05T16:19:00.717031"
+  },
+  {
+    "artist_name": "Lady Gaga",
+    "profile": "ArtistGenreProfile(artist_name='Lady Gaga', artist_id=3188, classifications=[GenreClassification(name='pop', confidence=0.95, source='chartmetric', source_id='501120', category='primary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244678), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='dance pop', confidence=0.85, source='chartmetric', source_id='501871', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244685), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='art pop', confidence=0.85, source='chartmetric', source_id='501285', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244692), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='dance', confidence=0.85, source='chartmetric', source_id='501146', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244693), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='electronic', confidence=0.85, source='chartmetric', source_id='501124', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244695), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='jazz', confidence=0.85, source='chartmetric', source_id='501127', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244696), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='rock', confidence=0.85, source='chartmetric', source_id='501122', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 4, 244697), metadata={'artist_id': 3188, 'type': 'genre_v2'}), GenreClassification(name='art pop', confidence=0.9, source='spotify_direct', source_id=None, category='direct', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 5, 701840), metadata={'artist_id': '1HY2Jd0NmPuamShAr6KMms', 'popularity': 93}), GenreClassification(name='pop', confidence=0.9, source='spotify_direct', source_id=None, category='direct', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 5, 701850), metadata={'artist_id': '1HY2Jd0NmPuamShAr6KMms', 'popularity': 93}), GenreClassification(name='pop', confidence=0.65, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 6, 318595), metadata={'community_support': 100, 'listeners': 6808360}), GenreClassification(name='dance', confidence=0.3796, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 6, 318603), metadata={'community_support': 73, 'listeners': 6808360}), GenreClassification(name='electronic', confidence=0.34450000000000003, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 6, 318604), metadata={'community_support': 53, 'listeners': 6808360})], confidence_score=0.6919864171337275, primary_genre='pop', secondary_tags=['dance'], crossover_indicators=['electronic-crossover', 'multi-source-validation'], a_and_r_insights={'primary_market_segment': 'Mainstream pop market', 'radio_potential': ['Hot AC', 'Pop', 'Top 40'], 'playlist_strategy': 'Pop playlists, mainstream appeal', 'target_demographic': 'General mainstream audience', 'signing_considerations': ['High - broad market appeal']}, source_data={'chartmetric': True, 'spotify': True, 'lastfm': True}, last_updated=datetime.datetime(2025, 7, 5, 16, 19, 1, 720443))",
+    "ar_summary": {
+      "primary_genre": "pop",
+      "confidence_score": 0.6919864171337275,
+      "secondary_tags": [
+        "dance"
+      ],
+      "crossover_indicators": [
+        "electronic-crossover",
+        "multi-source-validation"
+      ],
+      "market_segment": "Mainstream pop market",
+      "radio_formats": [
+        "Hot AC",
+        "Pop",
+        "Top 40"
+      ],
+      "signing_considerations": [
+        "High - broad market appeal"
+      ],
+      "total_classifications": 12,
+      "active_sources": 3,
+      "playlist_strategy": "Pop playlists, mainstream appeal",
+      "target_demographic": "General mainstream audience"
+    },
+    "processed_at": "2025-07-05T16:19:06.318673"
+  },
+  {
+    "artist_name": "Gracie Abrams",
+    "profile": "ArtistGenreProfile(artist_name='Gracie Abrams', artist_id=1414843, classifications=[GenreClassification(name='folk pop', confidence=0.95, source='chartmetric', source_id='504574', category='primary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 9, 859192), metadata={'artist_id': 1414843, 'type': 'genre_v2'}), GenreClassification(name='indie pop', confidence=0.85, source='chartmetric', source_id='501160', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 9, 859212), metadata={'artist_id': 1414843, 'type': 'genre_v2'}), GenreClassification(name='alt z', confidence=0.8, source='chartmetric_spotify', source_id='419163', category='sub', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 9, 859220), metadata={'artist_id': 1414843, 'type': 'genre'}), GenreClassification(name='pop', confidence=0.46149999999999997, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 12, 53967), metadata={'community_support': 71, 'listeners': 1494198}), GenreClassification(name='indie pop', confidence=0.28600000000000003, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 12, 53977), metadata={'community_support': 55, 'listeners': 1494198})], confidence_score=0.6706738026622753, primary_genre='alternative', secondary_tags=['alt z', 'folk pop'], crossover_indicators=['pop-crossover', 'alternative-crossover', 'acoustic-crossover', 'multi-source-validation'], a_and_r_insights={'primary_market_segment': 'Alternative with mainstream potential', 'radio_potential': ['Adult Alternative', 'Alternative', 'Hot AC'], 'playlist_strategy': 'Alternative playlists, indie crossover', 'target_demographic': 'Alternative fans, college demographic', 'signing_considerations': ['Medium-High - growth potential']}, source_data={'chartmetric': True, 'spotify': False, 'lastfm': True}, last_updated=datetime.datetime(2025, 7, 5, 16, 19, 7, 320431))",
+    "ar_summary": {
+      "primary_genre": "alternative",
+      "confidence_score": 0.6706738026622753,
+      "secondary_tags": [
+        "alt z",
+        "folk pop"
+      ],
+      "crossover_indicators": [
+        "pop-crossover",
+        "alternative-crossover",
+        "acoustic-crossover",
+        "multi-source-validation"
+      ],
+      "market_segment": "Alternative with mainstream potential",
+      "radio_formats": [
+        "Adult Alternative",
+        "Alternative",
+        "Hot AC"
+      ],
+      "signing_considerations": [
+        "Medium-High - growth potential"
+      ],
+      "total_classifications": 5,
+      "active_sources": 3,
+      "playlist_strategy": "Alternative playlists, indie crossover",
+      "target_demographic": "Alternative fans, college demographic"
+    },
+    "processed_at": "2025-07-05T16:19:12.054054"
+  },
+  {
+    "artist_name": "Drake",
+    "profile": "ArtistGenreProfile(artist_name='Drake', artist_id=3380, classifications=[GenreClassification(name='hip-hop/rap', confidence=0.95, source='chartmetric', source_id='501121', category='primary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 15, 511423), metadata={'artist_id': 3380, 'type': 'genre_v2'}), GenreClassification(name='pop rap', confidence=0.85, source='chartmetric', source_id='501524', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 15, 511432), metadata={'artist_id': 3380, 'type': 'genre_v2'}), GenreClassification(name='pop', confidence=0.85, source='chartmetric', source_id='501120', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 15, 511433), metadata={'artist_id': 3380, 'type': 'genre_v2'}), GenreClassification(name='r&b/soul', confidence=0.85, source='chartmetric', source_id='501125', category='secondary', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 15, 511435), metadata={'artist_id': 3380, 'type': 'genre_v2'}), GenreClassification(name='canadian hip hop', confidence=0.8, source='chartmetric_spotify', source_id='47374', category='sub', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 15, 511438), metadata={'artist_id': 3380, 'type': 'genre'}), GenreClassification(name='rap', confidence=0.9, source='spotify_direct', source_id=None, category='direct', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 16, 945889), metadata={'artist_id': '3TVXtAsR1Inumwj472S9r4', 'popularity': 98}), GenreClassification(name='hip-hop', confidence=0.65, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 17, 273270), metadata={'community_support': 100, 'listeners': 6104106}), GenreClassification(name='rap', confidence=0.42705000000000004, source='lastfm_community', source_id=None, category='community', timestamp=datetime.datetime(2025, 7, 5, 16, 19, 17, 273276), metadata={'community_support': 73, 'listeners': 6104106})], confidence_score=0.819921549352618, primary_genre='hip-hop', secondary_tags=['canadian hip hop', 'hip-hop/rap', 'r&b/soul'], crossover_indicators=['hip-hop-crossover', 'multi-source-validation'], a_and_r_insights={'primary_market_segment': 'Hip-hop core market', 'radio_potential': ['Hip-hop', 'Urban', 'Rhythmic'], 'playlist_strategy': 'Hip-hop playlists, rap-focused', 'target_demographic': 'Hip-hop fans, urban demographic', 'signing_considerations': ['High - dominant streaming genre']}, source_data={'chartmetric': True, 'spotify': True, 'lastfm': True}, last_updated=datetime.datetime(2025, 7, 5, 16, 19, 13, 59148))",
+    "ar_summary": {
+      "primary_genre": "hip-hop",
+      "confidence_score": 0.819921549352618,
+      "secondary_tags": [
+        "canadian hip hop",
+        "hip-hop/rap",
+        "r&b/soul"
+      ],
+      "crossover_indicators": [
+        "hip-hop-crossover",
+        "multi-source-validation"
+      ],
+      "market_segment": "Hip-hop core market",
+      "radio_formats": [
+        "Hip-hop",
+        "Urban",
+        "Rhythmic"
+      ],
+      "signing_considerations": [
+        "High - dominant streaming genre"
+      ],
+      "total_classifications": 8,
+      "active_sources": 4,
+      "playlist_strategy": "Hip-hop playlists, rap-focused",
+      "target_demographic": "Hip-hop fans, urban demographic"
+    },
+    "processed_at": "2025-07-05T16:19:17.273336"
+  }
+]

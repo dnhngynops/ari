@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250814_144731",
+    "extraction_timestamp": "2025-08-14T15:03:58.264761",
+    "category": "OTHER GENRES - EDITORIAL URLS",
+    "source_comment": "Hot Country (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Hot Country",
+    "spotify_playlist_id": "37i9dQZF1DX1lVhptIYRda",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX1lVhptIYRda",
+    "category": "OTHER GENRES - EDITORIAL URLS",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Lost (feat. The Kid LAROI)",
+      "artist": "Bailey Zimmerman",
+      "spotify_id": "6805NqZ8c443YjfQERNoAq",
+      "spotify_uri": "spotify:track:6805NqZ8c443YjfQERNoAq"
+    },
+    {
+      "position": 2,
+      "name": "What I Want (feat. Tate McRae)",
+      "artist": "Morgan Wallen",
+      "spotify_id": "04emojnbYkrRmv5qtJcgVP",
+      "spotify_uri": "spotify:track:04emojnbYkrRmv5qtJcgVP"
+    },
+    {
+      "position": 3,
+      "name": "Brunette",
+      "artist": "Tucker Wetmore",
+      "spotify_id": "21T9HvQ0KUWFDum6P1Qc7i",
+      "spotify_uri": "spotify:track:21T9HvQ0KUWFDum6P1Qc7i"
+    },
+    {
+      "position": 4,
+      "name": "All My Exes (feat. Chase Matthew)",
+      "artist": "Lauren Alaina",
+      "spotify_id": "0cjJKsmTPUZeZY5A9IyXca",
+      "spotify_uri": "spotify:track:0cjJKsmTPUZeZY5A9IyXca"
+    },
+    {
+      "position": 5,
+      "name": "After All The Bars Are Closed",
+      "artist": "Thomas Rhett",
+      "spotify_id": "0oBbkZuDLkT8DY9DK67kfr",
+      "spotify_uri": "spotify:track:0oBbkZuDLkT8DY9DK67kfr"
+    },
+    {
+      "position": 6,
+      "name": "weren't for the wind",
+      "artist": "Ella Langley",
+      "spotify_id": "4v9alNvEjLjvqo4LNWwswl",
+      "spotify_uri": "spotify:track:4v9alNvEjLjvqo4LNWwswl"
+    },
+    {
+      "position": 7,
+      "name": "Better Me For You (Brown Eyes)",
+      "artist": "Max McNown",
+      "spotify_id": "4Iu73sdCNxZXZUIyClMoPZ",
+      "spotify_uri": "spotify:track:4Iu73sdCNxZXZUIyClMoPZ"
+    },
+    {
+      "position": 8,
+      "name": "Bar None",
+      "artist": "Jordan Davis",
+      "spotify_id": "212xtcXoSqbbwFAYd0zvNP",
+      "spotify_uri": "spotify:track:212xtcXoSqbbwFAYd0zvNP"
+    },
+    {
+      "position": 9,
+      "name": "6 Months Later",
+      "artist": "Megan Moroney",
+      "spotify_id": "4Km9FSF9iaQiTLnFPdbPom",
+      "spotify_uri": "spotify:track:4Km9FSF9iaQiTLnFPdbPom"
+    },
+    {
+      "position": 10,
+      "name": "Happen To Me",
+      "artist": "Russell Dickerson",
+      "spotify_id": "64KV9vjChfN2w9vA4j7A2K",
+      "spotify_uri": "spotify:track:64KV9vjChfN2w9vA4j7A2K"
+    },
+    {
+      "position": 11,
+      "name": "All The Way (feat. Bailey Zimmerman)",
+      "artist": "BigXthaPlug",
+      "spotify_id": "73kIKvg65QWieOKXIwyLJP",
+      "spotify_uri": "spotify:track:73kIKvg65QWieOKXIwyLJP"
+    },
+    {
+      "position": 12,
+      "name": "I Got Better",
+      "artist": "Morgan Wallen",
+      "spotify_id": "4gfrYDtaRmp6HPvN80V2ob",
+      "spotify_uri": "spotify:track:4gfrYDtaRmp6HPvN80V2ob"
+    },
+    {
+      "position": 13,
+      "name": "Not At This Party",
+      "artist": "Dasha",
+      "spotify_id": "2V45ERWv9xrvV7Udm0a8di",
+      "spotify_uri": "spotify:track:2V45ERWv9xrvV7Udm0a8di"
+    },
+    {
+      "position": 14,
+      "name": "Damned If I Do",
+      "artist": "Vincent Mason",
+      "spotify_id": "7mxctiYgZD9JtvEZBJWoAW",
+      "spotify_uri": "spotify:track:7mxctiYgZD9JtvEZBJWoAW"
+    },
+    {
+      "position": 15,
+      "name": "Bottle Rockets (feat. Hootie & The Blowfish)",
+      "artist": "Scotty McCreery",
+      "spotify_id": "5Xl87hTgoBbSnEXKNse77Q",
+      "spotify_uri": "spotify:track:5Xl87hTgoBbSnEXKNse77Q"
+    },
+    {
+      "position": 16,
+      "name": "Don’t Mind If I Do (ft. Ella Langley)",
+      "artist": "Riley Green",
+      "spotify_id": "6yIaRllz0lCXuISYsqyCNH",
+      "spotify_uri": "spotify:track:6yIaRllz0lCXuISYsqyCNH"
+    },
+    {
+      "position": 17,
+      "name": "GOD & GUNS N’ ROSES",
+      "artist": "Tyler Braden",
+      "spotify_id": "0ryWwDkI0VcjMYJBrN9Fir",
+      "spotify_uri": "spotify:track:0ryWwDkI0VcjMYJBrN9Fir"
+    },
+    {
+      "position": 18,
+      "name": "Need To",
+      "artist": "Gavin Adcock",
+      "spotify_id": "02JME7zoJ1EYMYBJAg4TMN",
+      "spotify_uri": "spotify:track:02JME7zoJ1EYMYBJAg4TMN"
+    },
+    {
+      "position": 19,
+      "name": "Amen",
+      "artist": "Shaboozey",
+      "spotify_id": "2iSfSJrho5XkU2NmAnZ9ZV",
+      "spotify_uri": "spotify:track:2iSfSJrho5XkU2NmAnZ9ZV"
+    },
+    {
+      "position": 20,
+      "name": "Somewhere Over Laredo",
+      "artist": "Lainey Wilson",
+      "spotify_id": "0aGIy8kll4HYDnNTDlf2vU",
+      "spotify_uri": "spotify:track:0aGIy8kll4HYDnNTDlf2vU"
+    },
+    {
+      "position": 21,
+      "name": "The Fall",
+      "artist": "Cody Johnson",
+      "spotify_id": "4QpuZ1Qbcd11aOtY1kGMRg",
+      "spotify_uri": "spotify:track:4QpuZ1Qbcd11aOtY1kGMRg"
+    },
+    {
+      "position": 22,
+      "name": "House Again",
+      "artist": "Hudson Westbrook",
+      "spotify_id": "1zM8S2pnIclcdTmrfFnWtX",
+      "spotify_uri": "spotify:track:1zM8S2pnIclcdTmrfFnWtX"
+    },
+    {
+      "position": 23,
+      "name": "What Kinda Man",
+      "artist": "Parker McCollum",
+      "spotify_id": "2K6T1iKa7coghsISspjPv8",
+      "spotify_uri": "spotify:track:2K6T1iKa7coghsISspjPv8"
+    },
+    {
+      "position": 24,
+      "name": "Guy For That (Feat. Luke Combs)",
+      "artist": "Post Malone",
+      "spotify_id": "5crxqqibcvoOQQgg4HjAFQ",
+      "spotify_uri": "spotify:track:5crxqqibcvoOQQgg4HjAFQ"
+    },
+    {
+      "position": 25,
+      "name": "Never Met Anyone Like You (feat. HARDY)",
+      "artist": "Ella Langley",
+      "spotify_id": "4LXL1lRpybr8s4x0vkPQm5",
+      "spotify_uri": "spotify:track:4LXL1lRpybr8s4x0vkPQm5"
+    },
+    {
+      "position": 26,
+      "name": "Sober",
+      "artist": "Hudson Westbrook",
+      "spotify_id": "0T1tCsZ2qPRf6fwphjlNPM",
+      "spotify_uri": "spotify:track:0T1tCsZ2qPRf6fwphjlNPM"
+    },
+    {
+      "position": 27,
+      "name": "Backup Plan (feat. Luke Combs)",
+      "artist": "Bailey Zimmerman",
+      "spotify_id": "58is1MxJ0mafkdwalyYanU",
+      "spotify_uri": "spotify:track:58is1MxJ0mafkdwalyYanU"
+    },
+    {
+      "position": 28,
+      "name": "Texas",
+      "artist": "Blake Shelton",
+      "spotify_id": "3yU9fLsuDYjzVyZW2FLUqY",
+      "spotify_uri": "spotify:track:3yU9fLsuDYjzVyZW2FLUqY"
+    },
+    {
+      "position": 29,
+      "name": "Sweet Lady",
+      "artist": "Dylan Gossett",
+      "spotify_id": "6DhE7v3FS4DlHHBHToieiC",
+      "spotify_uri": "spotify:track:6DhE7v3FS4DlHHBHToieiC"
+    },
+    {
+      "position": 30,
+      "name": "I Never Lie",
+      "artist": "Zach Top",
+      "spotify_id": "3t6gUcGYLrUuqwpXjOFWQc",
+      "spotify_uri": "spotify:track:3t6gUcGYLrUuqwpXjOFWQc"
+    },
+    {
+      "position": 31,
+      "name": "Worst Way",
+      "artist": "Riley Green",
+      "spotify_id": "1osfLqL6L2iQsirRf83ded",
+      "spotify_uri": "spotify:track:1osfLqL6L2iQsirRf83ded"
+    },
+    {
+      "position": 32,
+      "name": "Indigo (feat. Avery Anna)",
+      "artist": "Sam Barber",
+      "spotify_id": "1KZG1H1OCugGqIRmk1wF9m",
+      "spotify_uri": "spotify:track:1KZG1H1OCugGqIRmk1wF9m"
+    },
+    {
+      "position": 33,
+      "name": "Just In Case",
+      "artist": "Morgan Wallen",
+      "spotify_id": "02Ya2Q08bBKFqUJvjmyRXK",
+      "spotify_uri": "spotify:track:02Ya2Q08bBKFqUJvjmyRXK"
+    },
+    {
+      "position": 34,
+      "name": "Back in the Saddle",
+      "artist": "Luke Combs",
+      "spotify_id": "6tlZIGGXozhQpYyKesjwWL",
+      "spotify_uri": "spotify:track:6tlZIGGXozhQpYyKesjwWL"
+    },
+    {
+      "position": 35,
+      "name": "Drunk Right Now (Na Na Na) with Akon",
+      "artist": "Josh Ross",
+      "spotify_id": "3985LK4rWojPPqJVFzCy6e",
+      "spotify_uri": "spotify:track:3985LK4rWojPPqJVFzCy6e"
+    },
+    {
+      "position": 36,
+      "name": "Home (feat. Shaboozey)",
+      "artist": "BigXthaPlug",
+      "spotify_id": "7LaLY7dkzWEtmtJ8o7oD05",
+      "spotify_uri": "spotify:track:7LaLY7dkzWEtmtJ8o7oD05"
+    },
+    {
+      "position": 37,
+      "name": "Madeline (feat. Gabriella Rose)",
+      "artist": "Zach Bryan",
+      "spotify_id": "2DDo2QqElDO9PgOHeGtQiy",
+      "spotify_uri": "spotify:track:2DDo2QqElDO9PgOHeGtQiy"
+    },
+    {
+      "position": 38,
+      "name": "Keeps Me Sane",
+      "artist": "Tyler Nance",
+      "spotify_id": "5ivClJh64rX5PvFeyqI4Ew",
+      "spotify_uri": "spotify:track:5ivClJh64rX5PvFeyqI4Ew"
+    },
+    {
+      "position": 39,
+      "name": "Bloodline (with Jelly Roll)",
+      "artist": "Alex Warren",
+      "spotify_id": "0qmhTHMVxnXRmT5N92wTD9",
+      "spotify_uri": "spotify:track:0qmhTHMVxnXRmT5N92wTD9"
+    },
+    {
+      "position": 40,
+      "name": "Liar",
+      "artist": "Jelly Roll",
+      "spotify_id": "0llPOBVoJYDAtdmVlNE41A",
+      "spotify_uri": "spotify:track:0llPOBVoJYDAtdmVlNE41A"
+    },
+    {
+      "position": 41,
+      "name": "Baggage",
+      "artist": "Kelsea Ballerini",
+      "spotify_id": "1ubHDF8Y9eM6ptjsNROEJa",
+      "spotify_uri": "spotify:track:1ubHDF8Y9eM6ptjsNROEJa"
+    },
+    {
+      "position": 42,
+      "name": "2 Pair",
+      "artist": "Kane Brown",
+      "spotify_id": "7fzIuU0L6c6s56cGnbik3N",
+      "spotify_uri": "spotify:track:7fzIuU0L6c6s56cGnbik3N"
+    },
+    {
+      "position": 43,
+      "name": "Surrounded",
+      "artist": "Koe Wetzel",
+      "spotify_id": "2Al9P5vRKol3YoqDIjWLwH",
+      "spotify_uri": "spotify:track:2Al9P5vRKol3YoqDIjWLwH"
+    },
+    {
+      "position": 44,
+      "name": "Man of the Year",
+      "artist": "Sam Barber",
+      "spotify_id": "2xlsLf7aPOZlk1p3dvwpeH",
+      "spotify_uri": "spotify:track:2xlsLf7aPOZlk1p3dvwpeH"
+    },
+    {
+      "position": 45,
+      "name": "4×4×U",
+      "artist": "Lainey Wilson",
+      "spotify_id": "2z865bsdfckaBVck8MSAm8",
+      "spotify_uri": "spotify:track:2z865bsdfckaBVck8MSAm8"
+    },
+    {
+      "position": 46,
+      "name": "Thought It Was Love",
+      "artist": "Ty Myers",
+      "spotify_id": "4fVoX6BG2jFhPx6uHKevpF",
+      "spotify_uri": "spotify:track:4fVoX6BG2jFhPx6uHKevpF"
+    },
+    {
+      "position": 47,
+      "name": "Day Late & A Buck Short",
+      "artist": "Julia Cole",
+      "spotify_id": "2fsCi7ljM1DCc9nmMw7WU6",
+      "spotify_uri": "spotify:track:2fsCi7ljM1DCc9nmMw7WU6"
+    },
+    {
+      "position": 48,
+      "name": "Good Times & Tan Lines",
+      "artist": "Zach Top",
+      "spotify_id": "5ZBxXBh0h4QuwXb3tNj91d",
+      "spotify_uri": "spotify:track:5ZBxXBh0h4QuwXb3tNj91d"
+    },
+    {
+      "position": 49,
+      "name": "Oneida",
+      "artist": "Tyler Childers",
+      "spotify_id": "6ErexmQQfnMtIbFoejTK1x",
+      "spotify_uri": "spotify:track:6ErexmQQfnMtIbFoejTK1x"
+    },
+    {
+      "position": 50,
+      "name": "A Song To Sing",
+      "artist": "Miranda Lambert",
+      "spotify_id": "7L9N5bxblTyzTknaxo7duX",
+      "spotify_uri": "spotify:track:7L9N5bxblTyzTknaxo7duX"
+    }
+  ]
+}

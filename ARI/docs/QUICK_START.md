@@ -24,7 +24,7 @@ python scripts/main.py setup
 ### 3. Test Your Setup
 ```bash
 # Validate configuration
-python config/settings.py
+python core/config/settings.py
 
 # Check available commands
 python scripts/main.py --help
@@ -35,7 +35,7 @@ python scripts/main.py --help
 This is your main workflow - what you'll do every week:
 
 ```bash
-# Run complete weekly data collection (both phases)
+# Run complete weekly data collection (Phases 1-2)
 python scripts/main.py weekly
 
 # Or with custom playlist file
@@ -43,6 +43,8 @@ python scripts/main.py weekly --playlists data/my_custom_playlists.txt
 
 # Or skip a phase if needed
 python scripts/main.py weekly --skip-phase2  # Skip credit aggregation
+
+# Note: Phase 3 (genre classification) is complete, Phase 4 (representation discovery) is in development
 ```
 
 ## 🔧 Development Workflow
@@ -93,14 +95,21 @@ Your project is now organized like this:
 ```
 ARI/
 ├── scripts/main.py          # 🎯 Main entry point - start here!
-├── src/                     # All your source code
-│   ├── scrapers/           # Data collection scripts
+├── core/                    # Shared infrastructure
 │   ├── database/           # Database operations
 │   ├── models/             # Data structures
-│   └── utils/              # Helper functions
-├── config/                  # Configuration & settings
+│   ├── utils/              # Helper functions
+│   └── config/             # Configuration & settings
+├── phase1/                  # Data collection & time-series
+│   ├── scrapers/           # Playlist scrapers
+│   └── tests/              # Phase 1 tests
+├── phase2/                  # Credit aggregation
+│   ├── extractors/         # Credit extraction engines
+│   └── tests/              # Phase 2 tests
+├── phase3/                  # Profile population (genre classification)
+├── phase4/                  # Representation discovery (managers, publishers, labels)
 ├── data/                   # Data files & database
-├── tests/                  # All test scripts (organized!)
+├── tests/integration/      # Integration tests
 ├── docs/                   # Documentation  
 └── logs/                   # Application logs
 ```
@@ -117,10 +126,11 @@ ARI/
 
 ### Your Main Scripts (Now Organized):
 
-- **Playlist Scraper**: `src/scrapers/playlist_scraper_v4_timeseries.py`
-- **Credit Aggregator**: `src/credit_extraction/fixed_production_credit_aggregator.py`
-- **Publisher Finder**: `src/scrapers/publisher_finder_working.py`
-- **Database Setup**: `src/database/setup_database.py`
+- **Playlist Scraper**: `phase1/scrapers/playlist_scraper_v4_timeseries.py`
+- **Credit Aggregator**: `phase2/extractors/fixed_production_credit_aggregator.py`
+- **Genre Classification**: `phase3/song_genre_classification_system.py`
+- **Publisher Finder**: `phase3/publisher_finder_working.py` (legacy)
+- **Database Setup**: `core/database/setup_database.py`
 
 ## 🆘 Troubleshooting
 
@@ -131,7 +141,7 @@ ARI/
    
 2. **Missing API Keys**: 
    - Check your `.env` file
-   - Run: `python config/settings.py` to validate
+   - Run: `python core/config/settings.py` to validate
 
 3. **Database Issues**:
    - Recreate: `python scripts/main.py setup`
@@ -143,11 +153,13 @@ ARI/
 - Use `--verbose` flag for detailed output
 - Test individual components with the test runner
 
-## 🔮 Future Features
+## 🔮 Future Features (Phase 4: Representation Discovery)
 
-Ready for expansion:
-- Record label finder: `python scripts/main.py data labels`
+Ready for development:
 - Manager finder: `python scripts/main.py data managers`
+- Publisher finder: `python scripts/main.py data publishers`
+- Record label finder: `python scripts/main.py data labels`
+- Booking agent finder: `python scripts/main.py data agents`
 - Automated scheduling: Built-in foundation ready
 
 ---

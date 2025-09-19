@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250801_002143",
+    "extraction_timestamp": "2025-08-01T00:27:09.892285",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "source_comment": "Viral 50 - USA (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Viral 50 - USA",
+    "spotify_playlist_id": "37i9dQZEVXbKuaTI1Z1Afx",
+    "url": "https://open.spotify.com/playlist/37i9dQZEVXbKuaTI1Z1Afx",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Unknown Track",
+      "artist": "Chuck Mangione",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 2,
+      "name": "Unknown Track",
+      "artist": "Teddybears",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 3,
+      "name": "Unknown Track",
+      "artist": "Rick Derringer",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 4,
+      "name": "Unknown Track",
+      "artist": "HUNTR/X",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 5,
+      "name": "Unknown Track",
+      "artist": "Kelly Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 6,
+      "name": "Unknown Track",
+      "artist": "Rumi",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 7,
+      "name": "Unknown Track",
+      "artist": "oskar med k",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 8,
+      "name": "Unknown Track",
+      "artist": "Pierce The Veil",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 9,
+      "name": "Unknown Track",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 10,
+      "name": "Unknown Track",
+      "artist": "Saja Boys",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 11,
+      "name": "Unknown Track",
+      "artist": "Disco Lines",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 12,
+      "name": "Unknown Track",
+      "artist": "Fred again..",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 13,
+      "name": "Unknown Track",
+      "artist": "Saja Boys",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 14,
+      "name": "Unknown Track",
+      "artist": "Tyler Nance",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 15,
+      "name": "Unknown Track",
+      "artist": "Justin Bieber",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 16,
+      "name": "Unknown Track",
+      "artist": "Black Sabbath",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 17,
+      "name": "Unknown Track",
+      "artist": "Lita Ford",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 18,
+      "name": "Unknown Track",
+      "artist": "BLACKPINK",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 19,
+      "name": "Unknown Track",
+      "artist": "Tom Vek",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 20,
+      "name": "Unknown Track",
+      "artist": "Tyler Childers",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 21,
+      "name": "Unknown Track",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 22,
+      "name": "Unknown Track",
+      "artist": "HUNTR/X",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 23,
+      "name": "Unknown Track",
+      "artist": "Noah And The Whale",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 24,
+      "name": "Unknown Track",
+      "artist": "Clipse",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 25,
+      "name": "Unknown Track",
+      "artist": "Dee Mula",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 26,
+      "name": "Unknown Track",
+      "artist": "HUNTR/X",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 27,
+      "name": "Unknown Track",
+      "artist": "Freya Skye",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 28,
+      "name": "Unknown Track",
+      "artist": "Clipse",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 29,
+      "name": "Unknown Track",
+      "artist": "jasontheween",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 30,
+      "name": "Unknown Track",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 31,
+      "name": "Unknown Track",
+      "artist": "DC The Don",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 32,
+      "name": "Unknown Track",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 33,
+      "name": "Unknown Track",
+      "artist": "armani west",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 34,
+      "name": "Unknown Track",
+      "artist": "Geezer",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 35,
+      "name": "Unknown Track",
+      "artist": "it's murph",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 36,
+      "name": "Unknown Track",
+      "artist": "HALCALI",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 37,
+      "name": "Unknown Track",
+      "artist": "Lil M.U.",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 38,
+      "name": "Unknown Track",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 39,
+      "name": "Unknown Track",
+      "artist": "Thomas Day",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 40,
+      "name": "Unknown Track",
+      "artist": "Justin Bieber",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 41,
+      "name": "Unknown Track",
+      "artist": "ATEEZ",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 42,
+      "name": "Unknown Track",
+      "artist": "Clipse",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 43,
+      "name": "Unknown Track",
+      "artist": "Dayseeker",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 44,
+      "name": "Unknown Track",
+      "artist": "2hollis",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 45,
+      "name": "Unknown Track",
+      "artist": "Korea Girl",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 46,
+      "name": "Unknown Track",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 47,
+      "name": "Unknown Track",
+      "artist": "ZEDDY WILL",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 48,
+      "name": "Unknown Track",
+      "artist": "HUNTR/X",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 49,
+      "name": "Unknown Track",
+      "artist": "Wet Leg",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    },
+    {
+      "position": 50,
+      "name": "Unknown Track",
+      "artist": "Conan Gray",
+      "spotify_id": "unknown",
+      "spotify_uri": "spotify:track:unknown"
+    }
+  ]
+}

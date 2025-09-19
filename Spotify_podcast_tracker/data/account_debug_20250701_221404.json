@@ -1,0 +1,158 @@
+{
+  "timestamp": "20250701_221404",
+  "user_info": {
+    "display_name": "Logan Downs",
+    "external_urls": {
+      "spotify": "https://open.spotify.com/user/1271602667"
+    },
+    "followers": {
+      "href": null,
+      "total": 40
+    },
+    "href": "https://api.spotify.com/v1/users/1271602667",
+    "id": "1271602667",
+    "images": [
+      {
+        "height": 300,
+        "url": "https://scontent-cdg4-3.xx.fbcdn.net/v/t1.6435-1/131380788_5590955674263933_8531336405207959753_n.jpg?stp=c0.300.1447.1447a_dst-jpg_s320x320_tt6&_nc_cat=106&ccb=1-7&_nc_sid=79bf43&_nc_ohc=M_NXyZGZKIsQ7kNvwEyWVLk&_nc_oc=AdmWftSJP8hdLKtx38fQus11KBCktzqwslWzqKYFJDli3dO0ORIiE6gdSmRUxKd5XJ4VoAvAPaURQc0eBpuw1JkO&_nc_zt=24&_nc_ht=scontent-cdg4-3.xx&edm=AP4hL3IEAAAA&_nc_gid=pwPsj_GyDWN7N1LytMBlAA&oh=00_AfP3OrC5cQ3Xv2tJ_8-8Jr8_2U3sytgnkdUQ3clRxsamow&oe=688C1320",
+        "width": 300
+      },
+      {
+        "height": 64,
+        "url": "https://scontent-cdg4-3.xx.fbcdn.net/v/t1.6435-1/131380788_5590955674263933_8531336405207959753_n.jpg?stp=c0.300.1447.1447a_cp0_dst-jpg_s50x50_tt6&_nc_cat=106&ccb=1-7&_nc_sid=28885b&_nc_ohc=M_NXyZGZKIsQ7kNvwEyWVLk&_nc_oc=AdmWftSJP8hdLKtx38fQus11KBCktzqwslWzqKYFJDli3dO0ORIiE6gdSmRUxKd5XJ4VoAvAPaURQc0eBpuw1JkO&_nc_zt=24&_nc_ht=scontent-cdg4-3.xx&edm=AP4hL3IEAAAA&_nc_gid=pwPsj_GyDWN7N1LytMBlAA&oh=00_AfPnLk-XgLtOI3LN5WNfB98OCu6HR2hhJpx5JjUmmSSdBg&oe=688C1320",
+        "width": 64
+      }
+    ],
+    "type": "user",
+    "uri": "spotify:user:1271602667"
+  },
+  "permissions_test": {
+    "recently_played": "✅ SUCCESS",
+    "current_playback": "✅ SUCCESS",
+    "saved_shows": "✅ SUCCESS - 1 shows",
+    "playlists": "✅ SUCCESS - 1 playlists"
+  },
+  "saved_shows": [
+    {
+      "name": "TBPN",
+      "publisher": "John Coogan & Jordi Hays",
+      "total_episodes": 150,
+      "id": "2L6WMqY3GUPCGBD0dX6p00"
+    },
+    {
+      "name": "a16z Podcast",
+      "publisher": "Andreessen Horowitz",
+      "total_episodes": 875,
+      "id": "5bC65RDvs3oxnLyqqvkUYX"
+    },
+    {
+      "name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "publisher": "Colossus | Investing & Business Podcasts",
+      "total_episodes": 527,
+      "id": "22fi0RqfoBACCuQDv97wFO"
+    },
+    {
+      "name": "BG2Pod with Brad Gerstner and Bill Gurley ",
+      "publisher": "BG2Pod",
+      "total_episodes": 34,
+      "id": "3dVqgYXN29DwwnqdY3YsCk"
+    },
+    {
+      "name": "The Primal Podcast",
+      "publisher": "Rina Ahluwalia",
+      "total_episodes": 123,
+      "id": "79CPJuF9W2IDi3a2KsafmF"
+    },
+    {
+      "name": "My First Million",
+      "publisher": "Hubspot",
+      "total_episodes": 763,
+      "id": "3mliji9352UAk3XnWElnDV"
+    },
+    {
+      "name": "Deep Questions with Cal Newport",
+      "publisher": "Cal Newport",
+      "total_episodes": 367,
+      "id": "0e9lFr3AdJByoBpM6tAbxD"
+    },
+    {
+      "name": "Andrew Schulz's Flagrant with Akaash Singh",
+      "publisher": "Andrew Schulz's Flagrant with Akaash Singh",
+      "total_episodes": 539,
+      "id": "0VjIStA3iUPJCqtiTSRhVY"
+    },
+    {
+      "name": "Founders",
+      "publisher": "David Senra",
+      "total_episodes": 410,
+      "id": "7txiovdzPARhjm18NwMUYj"
+    },
+    {
+      "name": "This Week in Startups",
+      "publisher": "Jason Calacanis",
+      "total_episodes": 1265,
+      "id": "6ULQ0ewYf5zmsDgBchlkr9"
+    },
+    {
+      "name": "Acquired",
+      "publisher": "Ben Gilbert and David Rosenthal",
+      "total_episodes": 205,
+      "id": "7Fj0XEuUQLUqoMZQdsLXqp"
+    },
+    {
+      "name": "The Ben & Marc Show",
+      "publisher": "Marc Andreessen, Ben Horowitz",
+      "total_episodes": 26,
+      "id": "4cClWCThDuE93vskhNQ1Y1"
+    },
+    {
+      "name": "Matt and Shane's Secret Podcast",
+      "publisher": "Matt McCusker & Shane Gillis",
+      "total_episodes": 747,
+      "id": "32p08HngccrVVyugc45Ljp"
+    },
+    {
+      "name": "Motley Fool Money",
+      "publisher": "The Motley Fool",
+      "total_episodes": 1887,
+      "id": "7tXRc97C1fA0epHAGQuJOE"
+    },
+    {
+      "name": "Build With Rob",
+      "publisher": "Rob Dyrdek",
+      "total_episodes": 100,
+      "id": "7m7cU5lth48tiMji3U0KNa"
+    },
+    {
+      "name": "Rolling Stone Music Now",
+      "publisher": "Rolling Stone | Cumulus Podcast Network",
+      "total_episodes": 471,
+      "id": "0jCfnXfdYhwIM2I4x7SxZx"
+    },
+    {
+      "name": "The New Music Business with Ari Herstand",
+      "publisher": "Ari's Take",
+      "total_episodes": 202,
+      "id": "5y9jhXp42uqtgTq0FG2OFd"
+    },
+    {
+      "name": "The Joe Rogan Experience",
+      "publisher": "Joe Rogan",
+      "total_episodes": 2522,
+      "id": "4rOoJ6Egrf8K2IrywzwOMk"
+    },
+    {
+      "name": "Huberman Lab",
+      "publisher": "Scicomm Media",
+      "total_episodes": 314,
+      "id": "79CkJF3UJTHFV8Dse3Oy0P"
+    },
+    {
+      "name": "Lex Fridman Podcast",
+      "publisher": "Lex Fridman",
+      "total_episodes": 474,
+      "id": "2MAi0BvDc6GTFvKFPXnkCL"
+    }
+  ],
+  "analysis": "Account debug complete"
+}

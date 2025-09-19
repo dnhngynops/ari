@@ -1,0 +1,22 @@
+{
+  "total_producers": 1,
+  "successful": 1,
+  "failed": 0,
+  "total_urls_collected": 23,
+  "total_urls_stored": 23,
+  "total_ai_summaries": 1,
+  "results": [
+    {
+      "producer_name": "Metro Boomin",
+      "urls_collected": 23,
+      "urls_stored": 23,
+      "ai_summaries": 1,
+      "duration": 66.29455089569092,
+      "errors": 0,
+      "status": "\u2705 Success"
+    }
+  ],
+  "errors": [],
+  "total_duration": 67.29563903808594,
+  "avg_per_producer": 67.29563903808594
+}

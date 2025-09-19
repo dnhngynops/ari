@@ -1,0 +1,649 @@
+🚀 ENHANCED MUSIC INDUSTRY URL CLASSIFICATION REPORT
+================================================================================
+Generated: 2025-07-21 23:53:51
+Total URLs: 7,448
+Categories: 11
+
+📊 CATEGORY OVERVIEW:
+--------------------------------------------------
+Publication                      4490 ( 60.3%)
+Social Media                     1601 ( 21.5%)
+Credit Source                     734 (  9.9%)
+Wikipedia                         284 (  3.8%)
+Roster Pages                      142 (  1.9%)
+Dsp Artist Page                   106 (  1.4%)
+Dsp Producer Playlist              40 (  0.5%)
+Dsp Generic                        32 (  0.4%)
+Dsp Track                          10 (  0.1%)
+Dsp Playlist                        8 (  0.1%)
+Dsp Album                           1 (  0.0%)
+
+TOTAL                            7448
+
+
+🔍 CREDIT SOURCE (734 URLs):
+======================================================================
+📈 Top Domains:
+   genius.com: 279
+   www.discogs.com: 254
+   credits.muso.ai: 108
+   www.allmusic.com: 69
+   soundbetter.com: 21
+   www.soundbetter.com: 3
+
+📋 Sample URLs:
+
+   1. https://credits.muso.ai/album/20b3a26d-bcbc-4cd3-a946-f798a2df3c5f
+      Title: CUT UP - album
+      Producer: Adam Krevlin
+      Snippet: CUT UP - albumMuso.AIhttps://credits.muso.ai › album
+
+   2. https://credits.muso.ai/album/43d74d8e-eccc-4bea-9e85-17a957696a93
+      Title: BREATH AWAY - album
+      Producer: Anticøn
+      Snippet: BREATH AWAY - albumMuso.AIhttps://credits.muso.ai › album
+
+   3. https://credits.muso.ai/album/72a30dd7-ca01-475c-8bc5-08f316b36427
+      Title: My Head Is An Animal (10th Anniversary Edition) - album
+      Producer: Bjarni Þór Jensson
+      Snippet: My Head Is An Animal (10th Anniversary Edition) - albumMuso.AIhttps://credits.muso.ai › album
+
+   4. https://credits.muso.ai/album/7d347556-f27b-451b-a83c-a6f2439bd2e4
+      Title: DOWN BAD - album
+      Producer: Adam Krevlin
+      Snippet: DOWN BAD - albumMuso.AIhttps://credits.muso.ai › album
+
+   5. https://credits.muso.ai/album/cebaa4f6-404e-48f7-a11b-9930e8ffa714
+      Title: Closure (with greedi) - album
+      Producer: Anticøn
+      Snippet: Closure (with greedi) - albumMuso.AIhttps://credits.muso.ai › album
+
+   6. https://credits.muso.ai/album/d4c305fc-77bc-46a7-a149-13d76e6d03f9
+      Title: Aye - album
+      Producer: AyePhil
+      Snippet: Aye - albumMuso.AIhttps://credits.muso.ai › album
+
+   7. https://credits.muso.ai/album/e324f610-1495-4561-a1b1-d3892315cb30
+      Title: Gotti's Way - album
+      Producer: CallMeJohnny
+      Snippet: Gotti's Way - albumMuso.AIhttps://credits.muso.ai › album
+
+   8. https://credits.muso.ai/artist/9dca90c0-6fac-4992-b065-d6a3a23574dd
+      Title: 614ASE
+      Producer: 614Ase
+      Snippet: 614ASEMuso.AIhttps://credits.muso.ai › artist
+
+   9. https://credits.muso.ai/artist/b38c0062-5292-4c2a-81a1-b0838fe55691
+      Title: Artemas
+      Producer: Artemas
+      Snippet: ArtemasMuso.AIhttps://credits.muso.ai › artist
+
+   10. https://credits.muso.ai/profile/0377cba2-ea3d-4d09-8eac-cd295b4cca8e/collaborators
+      Title: Jimnirable Curry - Collaborators
+      Producer: 614Ase
+      Snippet: Jimnirable Curry - CollaboratorsMuso.AIhttps://credits.muso.ai › profile › collaborators
+
+   ... and 724 more URLs in this category
+
+🔍 DSP ALBUM (1 URLs):
+======================================================================
+📈 Top Domains:
+   music.apple.com: 1
+
+📋 Sample URLs:
+
+   1. https://music.apple.com/tr/album/the-collection/1711503751
+      Title: The Collection - Album by CEO Trayle
+      Producer: 254Bodi
+      Snippet: The Collection - Album by CEO TrayleApple Musichttps://music.apple.com › album › the-collection
+
+🔍 DSP ARTIST PAGE (106 URLs):
+======================================================================
+📈 Top Domains:
+   open.spotify.com: 43
+   soundcloud.com: 38
+   music.apple.com: 25
+
+📋 Sample URLs:
+
+   1. https://music.apple.com/ca/artist/bekon/1246136369
+      Title: Bekon
+      Producer: Bēkon
+      Snippet: BekonApple Musichttps://music.apple.com › artist › bekon
+
+   2. https://music.apple.com/ca/artist/bouncegohard/1559590890
+      Title: BounceGoHard
+      Producer: BounceGoHard
+      Snippet: BounceGoHardApple Musichttps://music.apple.com › artist › bouncegohard
+
+   3. https://music.apple.com/ca/artist/producer-99/1790236009
+      Title: Producer 99
+      Producer: 99Hurts
+      Snippet: Producer 99Apple Musichttps://music.apple.com › artist › producer-99
+
+   4. https://music.apple.com/hr/artist/448-millionaire/1528875781
+      Title: 448 millionaire
+      Producer: 448Millionaire
+      Snippet: 448 millionaireApple Musichttps://music.apple.com › artist › 448-millionaire
+
+   5. https://music.apple.com/is/artist/bekon/1246136369
+      Title: Bekon
+      Producer: Bēkon
+      Snippet: BekonApple Musichttps://music.apple.com › artist › bekon
+
+   6. https://music.apple.com/ke/artist/alex-oso/1574202761
+      Title: Alex Oso
+      Producer: Alex Oso
+      Snippet: Alex OsoApple Musichttps://music.apple.com › artist › alex-oso
+
+   7. https://music.apple.com/us/artist/614ase/1581139192
+      Title: 614ASE
+      Producer: 614Ase
+      Snippet: 614ASEApple Musichttps://music.apple.com › artist › 614ase
+
+   8. https://music.apple.com/us/artist/alex-lustig/962022678
+      Title: Alex Lustig
+      Producer: Alex Lustig
+      Snippet: Alex LustigApple Musichttps://music.apple.com › artist › alex-lustig
+
+   9. https://music.apple.com/us/artist/alexander-23/1455299847
+      Title: Alexander 23
+      Producer: Alexander 23
+      Snippet: Alexander 23Apple Musichttps://music.apple.com › artist › alexander-23
+
+   10. https://music.apple.com/us/artist/anticon/5552520
+      Title: Anticon
+      Producer: Anticøn
+      Snippet: AnticonApple Musichttps://music.apple.com › artist › anticon
+
+   ... and 96 more URLs in this category
+
+🔍 DSP GENERIC (32 URLs):
+======================================================================
+📈 Top Domains:
+   music.apple.com: 27
+   open.spotify.com: 5
+
+📋 Sample URLs:
+
+   1. https://music.apple.com/ca/song/cant-let-go/1779140403
+      Title: Can't Let Go – Song by THEY.
+      Producer: Caleb Contreras
+      Snippet: Can't Let Go – Song by THEY.Apple Musichttps://music.apple.com › song › cant-let-go
+
+   2. https://music.apple.com/ca/song/f-what-you-heard-feat-bloodhound-q50/1812535678
+      Title: F What You Heard (feat. BloodHound Q50) - Apple Music
+      Producer: CarouselBain
+      Snippet: F What You Heard (feat. BloodHound Q50) - Apple MusicApple Musichttps://music.apple.com › song › f-w...
+
+   3. https://music.apple.com/gb/song/bought-a-extension/1784187851
+      Title: Bought A Extension – Song by Jace!
+      Producer: Cai Burns
+      Snippet: Bought A Extension – Song by Jace!Apple Musichttps://music.apple.com › song › bought-a-extension
+
+   4. https://music.apple.com/gb/song/money-talks/1804395724
+      Title: Money Talks – Song by Bossman Dlow
+      Producer: 448Millionaire
+      Snippet: Money Talks – Song by Bossman DlowApple Musichttps://music.apple.com › song › money-talks
+
+   5. https://music.apple.com/gb/song/nun/1790564926
+      Title: Nun – Song by FullyChop & Quan Get' Em Gone
+      Producer: Audio Jacc
+      Snippet: Nun – Song by FullyChop & Quan Get' Em GoneApple Musichttps://music.apple.com › song › nun
+
+   6. https://music.apple.com/id/song/cinta-semu/1816734540
+      Title: Cinta Semu – Song by Kampai
+      Producer: Aji Suherri
+      Snippet: Cinta Semu – Song by KampaiApple Musichttps://music.apple.com › song › cinta-semu
+
+   7. https://music.apple.com/id/song/destroyed-feat-leonardo-luzardi-valentina-kerdijk/1802704774
+      Title: Destroyed (feat. Leonardo Luzardi & Valentina Kerdijk)
+      Producer: Aji Suherri
+      Snippet: Destroyed (feat. Leonardo Luzardi & Valentina Kerdijk)Apple Musichttps://music.apple.com › song › de...
+
+   8. https://music.apple.com/in/song/diamonds-and-pearls/1749563354
+      Title: Diamonds And Pearls – Song by THEY.
+      Producer: Caleb Contreras
+      Snippet: Diamonds And Pearls – Song by THEY.Apple Musichttps://music.apple.com › song › diamonds-and-pearls
+
+   9. https://music.apple.com/ky/song/bitches-brew/1812873082
+      Title: BITCHES BREW – Song by SAILORR
+      Producer: Adam Krevlin
+      Snippet: BITCHES BREW – Song by SAILORRApple Musichttps://music.apple.com › song › bitches-brew
+
+   10. https://music.apple.com/ky/song/mental-breakdown/1820837906
+      Title: Mental Breakdown – Song by Raq baby
+      Producer: BenzoDidThis
+      Snippet: Mental Breakdown – Song by Raq babyApple Musichttps://music.apple.com › song › mental-breakdown
+
+   ... and 22 more URLs in this category
+
+🔍 DSP PLAYLIST (8 URLs):
+======================================================================
+📈 Top Domains:
+   music.apple.com: 4
+   open.spotify.com: 4
+
+📋 Sample URLs:
+
+   1. https://music.apple.com/au/playlist/blake-pendergrass-the-songwriters/pl.3ccaeb10fcd540e788cc11c29f70cd39
+      Title: Blake Pendergrass: The Songwriters - Playlist
+      Producer: Blake Pendergrass
+      Snippet: Blake Pendergrass: The Songwriters - PlaylistApple Musichttps://music.apple.com › playlist › blake-p...
+
+   2. https://music.apple.com/us/playlist/adam-yaron-the-songwriters/pl.80e941c8aaf2431891459b31723a57c3
+      Title: Adam Yaron: The Songwriters - Playlist
+      Producer: Adam Yaron
+      Snippet: Adam Yaron: The Songwriters - PlaylistApple Musichttps://music.apple.com › playlist › adam-yaron-the...
+
+   3. https://music.apple.com/us/playlist/derek-206derek-anderson-the-engineers/pl.53c0690c6a814a55873a617bf0888af9
+      Title: Derek “206derek” Anderson: The Engineers - Playlist
+      Producer: 206Derek
+      Snippet: Derek “206derek” Anderson: The Engineers - PlaylistApple Musichttps://music.apple.com › playlist › d...
+
+   4. https://music.apple.com/us/playlist/jacob-kasher-hindlin-the-songwriters/pl.ebe4975a1e834c11bb258056b0b0e212
+      Title: Jacob Kasher Hindlin: The Songwriters - Apple Music
+      Producer: Jacob Kasher
+      Snippet: Jacob Kasher Hindlin: The Songwriters - Apple MusicApple Musichttps://music.apple.com › playlist › j...
+
+   5. https://open.spotify.com/playlist/29Ll8ntwqvFPQrL3wZOJcg
+      Title: BoogzDaBeast - Discography - playlist by Muso.AI
+      Producer: BoogzDaBeast
+      Snippet: BoogzDaBeast - Discography - playlist by Muso.AISpotify - Web Player: Music for everyonehttps://open...
+
+   6. https://open.spotify.com/playlist/37i9dQZF1E4wbrABt9bzXw
+      Title: Audio Jacc Radio
+      Producer: Audio Jacc
+      Snippet: Audio Jacc RadioSpotify - Web Player: Music for everyonehttps://open.spotify.com › playlist
+
+   7. https://open.spotify.com/playlist/43U7kZrIO3cVxTglZo3kL6
+      Title: Andrew Baylis - Discography - playlist by Muso.AI
+      Producer: Andrew Baylis
+      Snippet: Andrew Baylis - Discography - playlist by Muso.AISpotify - Web Player: Music for everyonehttps://ope...
+
+   8. https://open.spotify.com/playlist/75d6KxSbr25EDK2XEf37gj
+      Title: Chris LaCorte's Production and Songs Playlist
+      Producer: Chris LaCorte
+      Snippet: Chris LaCorte's Production and Songs PlaylistSpotify - Web Player: Music for everyonehttps://open.sp...
+
+🔍 DSP PRODUCER PLAYLIST (40 URLs):
+======================================================================
+📈 Top Domains:
+   music.apple.com: 34
+   open.spotify.com: 5
+   soundcloud.com: 1
+
+📋 Sample URLs:
+
+   1. https://music.apple.com/au/playlist/allen-ritter-the-producers/pl.68b2519d479a45269e8f403c26c35e4c
+      Title: Allen Ritter: The Producers - Playlist
+      Producer: Allen Ritter
+      Snippet: Allen Ritter: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › allen-ritter-t...
+
+   2. https://music.apple.com/au/playlist/alyx-the-producers/pl.081e202a2e3043648ee7ca60073ae53c
+      Title: Alyx: The Producers - Playlist
+      Producer: ALyX
+      Snippet: Alyx: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › alyx-the-producers
+
+   3. https://music.apple.com/au/playlist/byrd-the-producers/pl.1f3c2186552a4a749ea27fe9a1ea7ad6
+      Title: Byrd: The Producers - Playlist
+      Producer: Byrd
+      Snippet: Byrd: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › byrd-the-producers
+
+   4. https://music.apple.com/ca/playlist/ayo-bleu-the-producers/pl.3271b377ee0f4e48906132908561be4b
+      Title: Ayo Bleu: The Producers - Playlist
+      Producer: Ayo Bleu
+      Snippet: Ayo Bleu: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › ayo-bleu-the-produ...
+
+   5. https://music.apple.com/ca/playlist/joey-moi-the-producers/pl.654972c38dd64fcd9da226c106f3f618
+      Title: Joey Moi: The Producers - Playlist
+      Producer: Joey Moi
+      Snippet: Joey Moi: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › joey-moi-the-produ...
+
+   6. https://music.apple.com/fr/playlist/callmejohnny-the-producers/pl.a78fc3a1398f421d92c5ae846eb3a61d?l=en-GB
+      Title: CallMeJohnny: The Producers - Playlist
+      Producer: CallMeJohnny
+      Snippet: CallMeJohnny: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › callmejohnny-t...
+
+   7. https://music.apple.com/gb/playlist/alyx-the-producers/pl.081e202a2e3043648ee7ca60073ae53c
+      Title: Alyx: The Producers - Playlist
+      Producer: ALyX
+      Snippet: Alyx: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › alyx-the-producers
+
+   8. https://music.apple.com/td/playlist/ar-the-producers/pl.2cb2535487934270b45c38b990c1d9f0
+      Title: AR: The Producers - Playlist
+      Producer: AR
+      Snippet: AR: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › ar-the-producers
+
+   9. https://music.apple.com/us/playlist/254bodi-the-producers/pl.916a950e5e824332beb2ed83392bc015
+      Title: 254bodi: The Producers - Playlist
+      Producer: 254Bodi
+      Snippet: 254bodi: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › 254bodi-the-produc....
+
+   10. https://music.apple.com/us/playlist/614ase-the-producers/pl.21ce21f6e255454d8420edb3330ae928
+      Title: 614ASE: The Producers - Playlist
+      Producer: 614Ase
+      Snippet: 614ASE: The Producers - PlaylistApple Musichttps://music.apple.com › playlist › 614ase-the-producers
+
+   ... and 30 more URLs in this category
+
+🔍 DSP TRACK (10 URLs):
+======================================================================
+📈 Top Domains:
+   soundcloud.com: 9
+   open.spotify.com: 1
+
+📋 Sample URLs:
+
+   1. https://open.spotify.com/track/0AXQ1ob4E3j02wGLChqOqu?autoplay=true
+      Title: LDS (feat. Pappaisjappa) - song and lyrics by Alberto, ...
+      Producer: CarouselBain
+      Snippet: LDS (feat. Pappaisjappa) - song and lyrics by Alberto, ...Spotifyhttps://open.spotify.com › track
+
+   2. https://soundcloud.com/aaronkjr/georgia-1
+      Title: Georgia - Aaronkjr
+      Producer: ChristianGetBizzy
+      Snippet: Georgia - AaronkjrSoundCloud · Aaronkjr1 week ago
+
+   3. https://soundcloud.com/charliemyles/tracks
+      Title: Tracks by Charlie Myles
+      Producer: Charlie Myles
+      Snippet: Tracks by Charlie MylesSoundCloudhttps://soundcloud.com › charliemyles › tracks
+
+   4. https://soundcloud.com/cngmusic/ficadequataoremixxx
+      Title: Dj Biel Divulga, DJ Dozabri, Mc Lekao - Fica De Quatao ...
+      Producer: DJ Biel Divulga
+      Snippet: Dj Biel Divulga, DJ Dozabri, Mc Lekao - Fica De Quatao ...SoundCloud · CONG!U3 likes  ·  1 month ago
+
+   5. https://soundcloud.com/delali-amenyenu/d1xoo-ninexteen-soon-prod
+      Title: Stream SOON W/ NINEXTEEN by d1xoo
+      Producer: D1xoo
+      Snippet: Stream SOON W/ NINEXTEEN by d1xooSoundCloud · d1xoo10+ likes  ·  5 months ago
+
+   6. https://soundcloud.com/dj-dozabri-mlk-ruim/popular-tracks
+      Title: Popular tracks by DJ Dozabri
+      Producer: DJ Dozabri
+      Snippet: Popular tracks by DJ DozabriSoundCloudhttps://soundcloud.com › dj-dozabri-mlk-ruim › popula...
+
+   7. https://soundcloud.com/elsantuariomusik/new-set-casta
+      Title: CASTA // julio 023 by El Santuario Music - SoundCloud
+      Producer: Casta
+      Snippet: CASTA // julio 023 by El Santuario Music - SoundCloudSoundCloud · El Santuario Music7 likes  ·  2 ye...
+
+   8. https://soundcloud.com/esrarmte/ice-prod-cedwood
+      Title: Ice (Prod. Cedwood) - esrar
+      Producer: Cedwood
+      Snippet: Ice (Prod. Cedwood) - esrarSoundCloud · ESRAR4 likes  ·  1 year ago
+
+   9. https://soundcloud.com/producergrind/chopsquad-dj-talks-producer-gimmicks-signing-to-metro-boomin-young-chop-more
+      Title: Chopsquad DJ Talks Producer Gimmicks, Signing to Metro ...
+      Producer: Chopsquad DJ
+      Snippet: Chopsquad DJ Talks Producer Gimmicks, Signing to Metro ...SoundCloud · ProducerGrind10+ likes  ·  6 ...
+
+   10. https://soundcloud.com/user974131127/yard-prod-casio5k
+      Title: Stream Yard Prod Casio5k by ash
+      Producer: Casio5k
+      Snippet: Stream Yard Prod Casio5k by ashSoundCloud · ash80+ likes  ·  6 months ago
+
+🔍 PUBLICATION (4490 URLs):
+======================================================================
+📈 Top Domains:
+   www.linkedin.com: 332
+   www.reddit.com: 162
+   www.imdb.com: 125
+   www.billboard.com: 115
+   www.musicbusinessworldwide.com: 106
+   soundcloud.com: 101
+   musicrow.com: 97
+   en.wikipedia.org: 73
+   www.musicweek.com: 59
+   variety.com: 58
+
+📋 Sample URLs:
+
+   1. http://aaminc.com/client/andy-wallace/
+      Title: Andy Wallace
+      Producer: Andy Wallace
+      Snippet: Andy WallaceAdvanced Alternative Mediahttp://aaminc.com › client › andy-wallace
+
+   2. http://aboveaveragehiphop.com/hit-boy-and-jay-z-team-up-to-tackle-predatory-music-publishing-deal/
+      Title: Hit-Boy Credits Jay-Z For Helping Him Escape Predatory ...
+      Producer: 9Jay
+      Snippet: Hit-Boy Credits Jay-Z For Helping Him Escape Predatory ...Above Average Hip-Hophttp://aboveaveragehi...
+
+   3. http://antondelost.com/
+      Title: Anton DeLost - Producer/Song Writer/Mixer
+      Producer: Anton DeLost
+      Snippet: Anton DeLost - Producer/Song Writer/MixerAnton Delosthttp://antondelost.com
+
+   4. http://arcadesongs.com/
+      Title: Arcade Songs
+      Producer: Artemas
+      Snippet: Arcade Songsarcadesongs.comhttp://arcadesongs.com
+
+   5. http://babywildfilms.com/
+      Title: Baby Wild Films
+      Producer: BabyBoyWildn
+      Snippet: Baby Wild FilmsBaby Wild Filmshttp://babywildfilms.com
+
+   6. http://babywildfilms.com/index.php/about/
+      Title: About Baby Wild Films
+      Producer: BabyBoyWildn
+      Snippet: About Baby Wild FilmsBaby Wild Filmshttp://babywildfilms.com › index.php › about
+
+   7. http://cargocollective.com/ammo/Q-A-Producer-Drumma-Boy
+      Title: Q&A: Producer Drumma Boy - AMMO Magazine
+      Producer: Ammo
+      Snippet: Q&A: Producer Drumma Boy - AMMO MagazineCargohttp://cargocollective.com › ammo › Q-A-Producer-Dr...
+
+   8. http://designerchristopherlawrence.com/
+      Title: Christopher Lawrence
+      Producer: Christopher Lawrence
+      Snippet: Christopher Lawrencedesignerchristopherlawrence.comhttp://designerchristopherlawrence.com
+
+   9. http://djcrazy-i-li.com/
+      Title: DJ Crazy-I-Li DJ & PRODUCER
+      Producer: DJ Crazy
+      Snippet: DJ Crazy-I-Li DJ & PRODUCERdjcrazy-i-li.comhttp://djcrazy-i-li.com
+
+   10. http://dometek.net/code_brochure.php
+      Title: SID code from IFPI
+      Producer: CD Sid
+      Snippet: SID code from IFPIdometek inc.http://dometek.net › code_brochure
+
+   ... and 4480 more URLs in this category
+
+🔍 ROSTER PAGES (142 URLs):
+======================================================================
+📈 Top Domains:
+   concord.com: 49
+   www.umusicpub.com: 31
+   www.teamwass.com: 11
+   www.artistpg.com: 8
+   www.taperoom.com: 5
+   www.capitolcmgpublishing.com: 4
+   www.electricfeelent.com: 4
+   www.sonymusicpub.com: 4
+   mn2s.com: 3
+   www.redlightmanagement.com: 3
+
+📋 Sample URLs:
+
+   1. http://mutesong.com/writers/ben-hillier/
+      Title: Ben Hillier
+      Producer: Ben Hillier
+      Snippet: Ben HillierMute Songhttp://mutesong.com › writers › ben-hillier
+
+   2. http://www.srpmusicgroup.com/songwritersproducers
+      Title: Songwriters/Producers
+      Producer: Bam Producer
+      Snippet: Songwriters/ProducersSRP Music Grouphttp://www.srpmusicgroup.com › songwritersproducers
+
+   3. http://www.straightxnarrow.com/artists
+      Title: Artists
+      Producer: Bryce Dessner
+      Snippet: ArtistsStraight & Narrow Artist Managementhttp://www.straightxnarrow.com › artists
+
+   4. https://bigloud.com/publishing/joey-moi/
+      Title: Joey Moi
+      Producer: Joey Moi
+      Snippet: Joey MoiBig Loudhttps://bigloud.com › publishing › joey-moi
+
+   5. https://bnmusic-artists.com/adriatique/
+      Title: Booking Adriatique Agent Info & Pricing for Private & ...
+      Producer: Adriatique
+      Snippet: Booking Adriatique Agent Info & Pricing for Private & ...BnMusichttps://bnmusic-artists.com › Artist...
+
+   6. https://bnmusic-artists.com/alexander-23/
+      Title: Alexander 23 Booking Agent Info & Pricing for Private & ...
+      Producer: Alexander 23
+      Snippet: Alexander 23 Booking Agent Info & Pricing for Private & ...BnMusichttps://bnmusic-artists.com › Arti...
+
+   7. https://brassland.org/artists/aaron-dessner
+      Title: Aaron Dessner
+      Producer: Aaron Dessner
+      Snippet: Aaron DessnerBrassland Labelhttps://brassland.org › artists › aaron-dessner
+
+   8. https://brassland.org/artists/bryce-dessner
+      Title: Bryce Dessner
+      Producer: Bryce Dessner
+      Snippet: Bryce DessnerBrassland Labelhttps://brassland.org › artists › bryce-dessner
+
+   9. https://concord.com/labels/easy-eye-sound/
+      Title: Easy Eye Sound
+      Producer: Dan Auerbach
+      Snippet: Easy Eye SoundConcord | Independent Musichttps://concord.com › labels › easy-eye-sound
+
+   10. https://concord.com/music-publishing/
+      Title: Concord Music Publishing
+      Producer: BounceGoHard
+      Snippet: Concord Music PublishingConcord | Independent Musichttps://concord.com › music-publishing
+
+   ... and 132 more URLs in this category
+
+🔍 SOCIAL MEDIA (1601 URLs):
+======================================================================
+📈 Top Domains:
+   www.instagram.com: 822
+   www.youtube.com: 330
+   www.facebook.com: 170
+   x.com: 94
+   www.tiktok.com: 81
+   artists.spotify.com: 30
+   m.facebook.com: 26
+   twitter.com: 13
+   www.complex.com: 10
+   m.youtube.com: 7
+
+📋 Sample URLs:
+
+   1. https://artists.spotify.com/songwriter/0FMZ8igpjIXK5GKFvjMHSo
+      Title: Aaron Shadrow is a songwriter
+      Producer: Aaron Shadrow
+      Snippet: Aaron Shadrow is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   2. https://artists.spotify.com/songwriter/0IYbZBKlMnWFRmzxZlu8Nf
+      Title: Boi-1da is a songwriter
+      Producer: Boi-1da
+      Snippet: Boi-1da is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   3. https://artists.spotify.com/songwriter/0VegRPowp0LEIe4eBB5LiW
+      Title: Ashley Gorley is a songwriter
+      Producer: Ashley Gorley
+      Snippet: Ashley Gorley is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   4. https://artists.spotify.com/songwriter/0pqTzqOyPi4VZDRyAlEHXy
+      Title: BoogzDaBeast is a songwriter
+      Producer: BoogzDaBeast
+      Snippet: BoogzDaBeast is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   5. https://artists.spotify.com/songwriter/0tRXHZlbhg2h9inATzaQMv
+      Title: Ben10k is a songwriter
+      Producer: Ben10k
+      Snippet: Ben10k is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   6. https://artists.spotify.com/songwriter/0vd2xFFLdBbqNtIuX6kJad
+      Title: Cirkut is a songwriter
+      Producer: Cirkut
+      Snippet: Cirkut is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   7. https://artists.spotify.com/songwriter/17pbMzyKtBvEudVisKm3Ld
+      Title: Cardo is a songwriter
+      Producer: Cardo Got Wings
+      Snippet: Cardo is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   8. https://artists.spotify.com/songwriter/1SNAQPfqXzOfiLf8yf7YmD
+      Title: Colin Foote is a songwriter
+      Producer: Colin Foote
+      Snippet: Colin Foote is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   9. https://artists.spotify.com/songwriter/2EWbDPWOF9rlFoQykNgq65
+      Title: Blake Slatkin is a songwriter
+      Producer: Blake Slatkin
+      Snippet: Blake Slatkin is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   10. https://artists.spotify.com/songwriter/2TvuFmg5Ep8sodlGHVo1DI
+      Title: Daniel Nigro is a songwriter
+      Producer: Dan Nigro
+      Snippet: Daniel Nigro is a songwriterSpotify for Artistshttps://artists.spotify.com › songwriter
+
+   ... and 1591 more URLs in this category
+
+🔍 WIKIPEDIA (284 URLs):
+======================================================================
+📈 Top Domains:
+   en.wikipedia.org: 284
+
+📋 Sample URLs:
+
+   1. https://en.wikipedia.org/wiki/17LIVE
+      Title: 17LIVE
+      Producer: 17evo
+      Snippet: 17LIVEWikipediahttps://en.wikipedia.org › wiki
+
+   2. https://en.wikipedia.org/wiki/1937_in_the_United_States
+      Title: 1937 in the United States
+      Producer: Charlie Hallock
+      Snippet: 1937 in the United StatesWikipediahttps://en.wikipedia.org › wiki › 1937_in_the_United_...
+
+   3. https://en.wikipedia.org/wiki/24_(TV_series)
+      Title: 24 (TV series)
+      Producer: 24
+      Snippet: 24 (TV series)Wikipediahttps://en.wikipedia.org › wiki › 24_(TV_series)
+
+   4. https://en.wikipedia.org/wiki/300_Elektra_Entertainment
+      Title: 300 Elektra Entertainment
+      Producer: 3ee
+      Snippet: 300 Elektra EntertainmentWikipediahttps://en.wikipedia.org › wiki › 300_Elektra_Entertain...
+
+   5. https://en.wikipedia.org/wiki/500lbs
+      Title: 500lbs
+      Producer: 4OUR
+      Snippet: 500lbsWikipediahttps://en.wikipedia.org › wiki
+
+   6. https://en.wikipedia.org/wiki/6_AM
+      Title: 6 AM
+      Producer: 6AM
+      Snippet: 6 AMWikipediahttps://en.wikipedia.org › wiki
+
+   7. https://en.wikipedia.org/wiki/9th_Wonder
+      Title: 9th Wonder
+      Producer: 9Jay
+      Snippet: 9th WonderWikipediahttps://en.wikipedia.org › wiki
+
+   8. https://en.wikipedia.org/wiki/A._G._Cook
+      Title: A. G. Cook
+      Producer: A G Cook
+      Snippet: A. G. CookWikipediahttps://en.wikipedia.org › wiki › A._G._Cook
+
+   9. https://en.wikipedia.org/wiki/A._G._Cook_discography
+      Title: A. G. Cook discography
+      Producer: A G Cook
+      Snippet: A. G. Cook discographyWikipediahttps://en.wikipedia.org › wiki › A._G._Cook_discogra...
+
+   10. https://en.wikipedia.org/wiki/ATL_Jacob
+      Title: ATL Jacob
+      Producer: ATL Jacob
+      Snippet: ATL JacobWikipediahttps://en.wikipedia.org › wiki › ATL_Jacob
+
+   ... and 274 more URLs in this category

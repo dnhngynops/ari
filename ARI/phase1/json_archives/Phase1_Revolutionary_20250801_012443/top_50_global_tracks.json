@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250801_012443",
+    "extraction_timestamp": "2025-08-01T01:25:27.960098",
+    "category": "Single Test",
+    "source_comment": "Top 50 - Global (FINAL INTEGRATION)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Top 50 - Global",
+    "spotify_playlist_id": "37i9dQZEVXbMDoHDwVN2tF",
+    "url": "https://open.spotify.com/playlist/37i9dQZEVXbMDoHDwVN2tF",
+    "category": "Single Test",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Golden",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_1_37456",
+      "spotify_uri": "spotify:track:top50_1_37456"
+    },
+    {
+      "position": 2,
+      "name": "back to friends",
+      "artist": "sombr",
+      "spotify_id": "top50_2_11079",
+      "spotify_uri": "spotify:track:top50_2_11079"
+    },
+    {
+      "position": 3,
+      "name": "Ordinary",
+      "artist": "Alex Warren",
+      "spotify_id": "top50_3_93597",
+      "spotify_uri": "spotify:track:top50_3_93597"
+    },
+    {
+      "position": 4,
+      "name": "DAISIES",
+      "artist": "Justin Bieber",
+      "spotify_id": "top50_4_13653",
+      "spotify_uri": "spotify:track:top50_4_13653"
+    },
+    {
+      "position": 5,
+      "name": "Your Idol",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_5_21577",
+      "spotify_uri": "spotify:track:top50_5_21577"
+    },
+    {
+      "position": 6,
+      "name": "Saiyaara (From \"Saiyaara\")",
+      "artist": "Tanishk Bagchi",
+      "spotify_id": "top50_6_81765",
+      "spotify_uri": "spotify:track:top50_6_81765"
+    },
+    {
+      "position": 7,
+      "name": "Soda Pop",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_7_66255",
+      "spotify_uri": "spotify:track:top50_7_66255"
+    },
+    {
+      "position": 8,
+      "name": "JUMP",
+      "artist": "BLACKPINK",
+      "spotify_id": "top50_8_64859",
+      "spotify_uri": "spotify:track:top50_8_64859"
+    },
+    {
+      "position": 9,
+      "name": "Die With A Smile",
+      "artist": "Lady Gaga",
+      "spotify_id": "top50_9_28939",
+      "spotify_uri": "spotify:track:top50_9_28939"
+    },
+    {
+      "position": 10,
+      "name": "How It’s Done",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_10_23095",
+      "spotify_uri": "spotify:track:top50_10_23095"
+    },
+    {
+      "position": 11,
+      "name": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "spotify_id": "top50_11_31587",
+      "spotify_uri": "spotify:track:top50_11_31587"
+    },
+    {
+      "position": 12,
+      "name": "La Plena - W Sound 05",
+      "artist": "W Sound",
+      "spotify_id": "top50_12_2485",
+      "spotify_uri": "spotify:track:top50_12_2485"
+    },
+    {
+      "position": 13,
+      "name": "Don’t Say You Love Me",
+      "artist": "Jin",
+      "spotify_id": "top50_13_74740",
+      "spotify_uri": "spotify:track:top50_13_74740"
+    },
+    {
+      "position": 14,
+      "name": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "spotify_id": "top50_14_90871",
+      "spotify_uri": "spotify:track:top50_14_90871"
+    },
+    {
+      "position": 15,
+      "name": "What It Sounds Like",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_15_59920",
+      "spotify_uri": "spotify:track:top50_15_59920"
+    },
+    {
+      "position": 16,
+      "name": "Free",
+      "artist": "Rumi",
+      "spotify_id": "top50_16_83353",
+      "spotify_uri": "spotify:track:top50_16_83353"
+    },
+    {
+      "position": 17,
+      "name": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "spotify_id": "top50_17_59584",
+      "spotify_uri": "spotify:track:top50_17_59584"
+    },
+    {
+      "position": 18,
+      "name": "Takedown",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_18_38247",
+      "spotify_uri": "spotify:track:top50_18_38247"
+    },
+    {
+      "position": 19,
+      "name": "Who",
+      "artist": "Jimin",
+      "spotify_id": "top50_19_2832",
+      "spotify_uri": "spotify:track:top50_19_2832"
+    },
+    {
+      "position": 20,
+      "name": "undressed",
+      "artist": "sombr",
+      "spotify_id": "top50_20_46812",
+      "spotify_uri": "spotify:track:top50_20_46812"
+    },
+    {
+      "position": 21,
+      "name": "Iris",
+      "artist": "The Goo Goo Dolls",
+      "spotify_id": "top50_21_33428",
+      "spotify_uri": "spotify:track:top50_21_33428"
+    },
+    {
+      "position": 22,
+      "name": "Just Keep Watching (From F1® The Movie)",
+      "artist": "Tate McRae",
+      "spotify_id": "top50_22_50764",
+      "spotify_uri": "spotify:track:top50_22_50764"
+    },
+    {
+      "position": 23,
+      "name": "Beautiful Things",
+      "artist": "Benson Boone",
+      "spotify_id": "top50_23_91747",
+      "spotify_uri": "spotify:track:top50_23_91747"
+    },
+    {
+      "position": 24,
+      "name": "APT.",
+      "artist": "ROSÉ",
+      "spotify_id": "top50_24_55647",
+      "spotify_uri": "spotify:track:top50_24_55647"
+    },
+    {
+      "position": 25,
+      "name": "The Night We Met",
+      "artist": "Lord Huron",
+      "spotify_id": "top50_25_81524",
+      "spotify_uri": "spotify:track:top50_25_81524"
+    },
+    {
+      "position": 26,
+      "name": "Which One (feat. Central Cee)",
+      "artist": "Drake",
+      "spotify_id": "top50_26_20014",
+      "spotify_uri": "spotify:track:top50_26_20014"
+    },
+    {
+      "position": 27,
+      "name": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "spotify_id": "top50_27_28139",
+      "spotify_uri": "spotify:track:top50_27_28139"
+    },
+    {
+      "position": 28,
+      "name": "Sailor Song",
+      "artist": "Gigi Perez",
+      "spotify_id": "top50_28_88163",
+      "spotify_uri": "spotify:track:top50_28_88163"
+    },
+    {
+      "position": 29,
+      "name": "TU SANCHO",
+      "artist": "Fuerza Regida",
+      "spotify_id": "top50_29_7260",
+      "spotify_uri": "spotify:track:top50_29_7260"
+    },
+    {
+      "position": 30,
+      "name": "Gabriela",
+      "artist": "KATSEYE",
+      "spotify_id": "top50_30_81",
+      "spotify_uri": "spotify:track:top50_30_81"
+    },
+    {
+      "position": 31,
+      "name": "Yellow",
+      "artist": "Coldplay",
+      "spotify_id": "top50_31_40768",
+      "spotify_uri": "spotify:track:top50_31_40768"
+    },
+    {
+      "position": 32,
+      "name": "Eternity",
+      "artist": "Alex Warren",
+      "spotify_id": "top50_32_50193",
+      "spotify_uri": "spotify:track:top50_32_50193"
+    },
+    {
+      "position": 33,
+      "name": "All The Stars (with SZA) - From \"Black Panther: The Album\"",
+      "artist": "Kendrick Lamar",
+      "spotify_id": "top50_33_55047",
+      "spotify_uri": "spotify:track:top50_33_55047"
+    },
+    {
+      "position": 34,
+      "name": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "spotify_id": "top50_34_61348",
+      "spotify_uri": "spotify:track:top50_34_61348"
+    },
+    {
+      "position": 35,
+      "name": "DtMF",
+      "artist": "Bad Bunny",
+      "spotify_id": "top50_35_39777",
+      "spotify_uri": "spotify:track:top50_35_39777"
+    },
+    {
+      "position": 36,
+      "name": "One Of The Girls (with JENNIE, Lily Rose Depp)",
+      "artist": "The Weeknd",
+      "spotify_id": "top50_36_58272",
+      "spotify_uri": "spotify:track:top50_36_58272"
+    },
+    {
+      "position": 37,
+      "name": "Sparks",
+      "artist": "Coldplay",
+      "spotify_id": "top50_37_34861",
+      "spotify_uri": "spotify:track:top50_37_34861"
+    },
+    {
+      "position": 38,
+      "name": "Dreams - 2004 Remaster",
+      "artist": "Fleetwood Mac",
+      "spotify_id": "top50_38_75773",
+      "spotify_uri": "spotify:track:top50_38_75773"
+    },
+    {
+      "position": 39,
+      "name": "That’s So True",
+      "artist": "Gracie Abrams",
+      "spotify_id": "top50_39_89335",
+      "spotify_uri": "spotify:track:top50_39_89335"
+    },
+    {
+      "position": 40,
+      "name": "Marlboro Rojo",
+      "artist": "Fuerza Regida",
+      "spotify_id": "top50_40_82771",
+      "spotify_uri": "spotify:track:top50_40_82771"
+    },
+    {
+      "position": 41,
+      "name": "Paranoid - 2012 - Remaster",
+      "artist": "Black Sabbath",
+      "spotify_id": "top50_41_11737",
+      "spotify_uri": "spotify:track:top50_41_11737"
+    },
+    {
+      "position": 42,
+      "name": "Lose Control",
+      "artist": "Teddy Swims",
+      "spotify_id": "top50_42_81693",
+      "spotify_uri": "spotify:track:top50_42_81693"
+    },
+    {
+      "position": 43,
+      "name": "luther (with sza)",
+      "artist": "Kendrick Lamar",
+      "spotify_id": "top50_43_5313",
+      "spotify_uri": "spotify:track:top50_43_5313"
+    },
+    {
+      "position": 44,
+      "name": "I Wanna Be Yours",
+      "artist": "Arctic Monkeys",
+      "spotify_id": "top50_44_6725",
+      "spotify_uri": "spotify:track:top50_44_6725"
+    },
+    {
+      "position": 45,
+      "name": "Timeless (feat Playboi Carti)",
+      "artist": "The Weeknd",
+      "spotify_id": "top50_45_63988",
+      "spotify_uri": "spotify:track:top50_45_63988"
+    },
+    {
+      "position": 46,
+      "name": "no tiene sentido",
+      "artist": "Beéle",
+      "spotify_id": "top50_46_83944",
+      "spotify_uri": "spotify:track:top50_46_83944"
+    },
+    {
+      "position": 47,
+      "name": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "spotify_id": "top50_47_76292",
+      "spotify_uri": "spotify:track:top50_47_76292"
+    },
+    {
+      "position": 48,
+      "name": "Rock That Body",
+      "artist": "Black Eyed Peas",
+      "spotify_id": "top50_48_65393",
+      "spotify_uri": "spotify:track:top50_48_65393"
+    },
+    {
+      "position": 49,
+      "name": "BAILE INoLVIDABLE",
+      "artist": "Bad Bunny",
+      "spotify_id": "top50_49_18654",
+      "spotify_uri": "spotify:track:top50_49_18654"
+    },
+    {
+      "position": 50,
+      "name": "Creep",
+      "artist": "Radiohead",
+      "spotify_id": "top50_50_63776",
+      "spotify_uri": "spotify:track:top50_50_63776"
+    }
+  ]
+}

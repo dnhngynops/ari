@@ -1,0 +1,40 @@
+
+🎵 ARTIST DATA NORMALIZATION REPORT
+============================================================
+📅 Generated: 2025-07-14 00:52:26
+💾 Database: /Users/kooj/Desktop/koojcodes/ARI/data/music_industry_production.db
+🔄 Backup: /Users/kooj/Desktop/koojcodes/ARI/data/music_industry_production_backup_20250714_005226.db
+
+📊 BEFORE NORMALIZATION:
+   Total Artist Entries: 788
+   Collaborative Tracks: 315
+   Solo Artists: 473
+   Potential Issues: 24
+
+📈 AFTER NORMALIZATION:
+   Unique Artists: 879
+   Song-Artist Relationships: 1482
+   Data Reduction: -11.5%
+   Orphaned Songs: 0
+
+🔍 SEPARATOR USAGE:
+   ', ': 309 occurrences
+   ' & ': 3 occurrences
+   ' and ': 5 occurrences
+
+✅ SAMPLE RESULTS:
+   Original → Normalized
+   'Won't Stop' by 'Gunna' → 'Gunna'
+   'Bodies (with JID)' by 'Offset, JID' → 'JID, Offset'
+   'FWU' by 'Don Toliver, Mustard' → 'Don Toliver, Mustard'
+   'Hip-Hop (feat. BigXthaPlug, Jay Jones)' by 'Lil Wayne, BigXthaPlug, Jay Jones' → 'BigXthaPlug, Jay Jones, Lil Wayne'
+   'Money On Money (feat. Future)' by 'Young Thug, Future' → 'Future, Young Thug'
+   'Went Legit' by 'G Herbo' → 'G Herbo'
+   'Dark Thoughts' by 'Lil Tecca' → 'Lil Tecca'
+   'Somebody' by 'Latto' → 'Latto'
+   'NOKIA' by 'Drake' → 'Drake'
+   'Animals (Pt. I) [with Eminem]' by 'JID, Eminem' → 'Eminem, JID'
+
+============================================================
+🎯 NORMALIZATION COMPLETE!
+   Ready for accurate genre analysis on 879 unique artists.

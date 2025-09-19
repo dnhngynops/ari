@@ -1,0 +1,6 @@
+{
+  "timestamp": "20250701_223330",
+  "total_saved_episodes": 0,
+  "target_shows_analysis": "Detailed analysis in console output",
+  "conclusion": "Spotify API likely only shows explicitly saved episodes, not all listened episodes"
+}

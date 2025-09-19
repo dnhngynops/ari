@@ -26,7 +26,7 @@ def test_spotify_authenticator():
     print("🧪 Testing Spotify Authenticator...")
     
     try:
-        from src.scrapers.spotify_auth import SpotifyAuthenticator
+        from scrapers.spotify_auth import SpotifyAuthenticator
         
         auth = SpotifyAuthenticator()
         print("✅ SpotifyAuthenticator imported successfully")
@@ -90,7 +90,7 @@ def test_authenticated_credit_extraction():
             print("   SPOTIFY_PASSWORD=your_password")
             return True
         
-        from src.credit_extraction.modern_spotify_scraper import get_modern_spotify_credits_authenticated
+        from phase2.extractors.modern_spotify_scraper import get_modern_spotify_credits_authenticated
         
         print("✅ Authenticated scraper imported successfully")
         

@@ -1,0 +1,4587 @@
+{
+  "checkpoint_info": {
+    "current": 25,
+    "total": 879,
+    "timestamp": "20250714_1306",
+    "progress": 2.844141069397042
+  },
+  "results": [
+    {
+      "artist_name": "Morgan Wallen",
+      "genre": "country",
+      "confidence": 1.0,
+      "tags": [
+        "us country",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 26,
+      "avg_popularity": 74.60714285714286,
+      "max_popularity": 92,
+      "min_popularity": 57,
+      "playlist_count": 4,
+      "playlists": [
+        "New Boots",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "Morgan Wallen",
+        "artist_id": 212715,
+        "confidence_score": 1.0,
+        "primary_genre": "country",
+        "secondary_tags": [
+          "us country",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Country music market",
+          "radio_potential": [
+            "Country",
+            "Country Airplay"
+          ],
+          "playlist_strategy": "Country playlists, traditional focus",
+          "target_demographic": "Country music fans, rural + suburban markets",
+          "signing_considerations": [
+            "Medium-High - stable market",
+            "High genre classification confidence"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:04:40.553805",
+        "classifications": [
+          {
+            "name": "country pop",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "504354",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:04:43.793523",
+            "metadata": {
+              "artist_id": 212715,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "new country",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "504331",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:43.793532",
+            "metadata": {
+              "artist_id": 212715,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "country",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501131",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:43.793534",
+            "metadata": {
+              "artist_id": 212715,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us country",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503522",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:43.793536",
+            "metadata": {
+              "artist_id": 212715,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:43.793541",
+            "metadata": {
+              "artist_id": 212715,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "country",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:04:44.299068",
+            "metadata": {
+              "artist_id": "4oUHIQIBe0LHzYfvXNW4QM",
+              "popularity": 95
+            }
+          },
+          {
+            "name": "country",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:44.714869",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 786879
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "BossMan Dlow",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "chicago drill",
+        "hip-hop/rap",
+        "caribbean hip-hop/rap"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 15,
+      "avg_popularity": 62.91304347826087,
+      "max_popularity": 77,
+      "min_popularity": 44,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "BossMan Dlow",
+        "artist_id": 4932251,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "chicago drill",
+          "hip-hop/rap",
+          "caribbean hip-hop/rap"
+        ],
+        "crossover_indicators": [
+          "hip-hop-crossover"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:04:44.714977",
+        "classifications": [
+          {
+            "name": "trap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:04:47.524683",
+            "metadata": {
+              "artist_id": 4932251,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "chicago drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501521",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:47.524695",
+            "metadata": {
+              "artist_id": 4932251,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:47.524697",
+            "metadata": {
+              "artist_id": 4932251,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "caribbean hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503431",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:47.524699",
+            "metadata": {
+              "artist_id": 4932251,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:48.399459",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 271966
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Future",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "atl hip hop",
+        "dirty south rap",
+        "anti-folk",
+        "hip-hop/rap",
+        "alternative hip-hop",
+        "dirty south",
+        "mumble rap",
+        "us alternative"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 14,
+      "avg_popularity": 74.41666666666667,
+      "max_popularity": 85,
+      "min_popularity": 58,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "Future",
+        "artist_id": 3870,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "atl hip hop",
+          "dirty south rap",
+          "anti-folk",
+          "hip-hop/rap",
+          "alternative hip-hop",
+          "dirty south",
+          "mumble rap",
+          "us alternative"
+        ],
+        "crossover_indicators": [
+          "alternative-crossover",
+          "acoustic-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:04:48.399569",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:04:50.896099",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:50.896114",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "alternative hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501271",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:50.896117",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "dirty south",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501163",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:50.896119",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "mumble rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501892",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:50.896121",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us alternative",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503523",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:50.896124",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:50.896126",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "atl hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419536",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:04:50.896129",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "dirty south rap",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "10227",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:04:50.896132",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "anti-folk",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "11394",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:04:50.896134",
+            "metadata": {
+              "artist_id": 3870,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:04:51.266440",
+            "metadata": {
+              "artist_id": "1RyvyyTE3xzB2ZywiAwp0i",
+              "popularity": 92
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:51.655695",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2820547
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5265000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:51.655704",
+            "metadata": {
+              "community_support": 90,
+              "listeners": 2820547
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.38610000000000005,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:51.655705",
+            "metadata": {
+              "community_support": 66,
+              "listeners": 2820547
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.35100000000000003,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:51.655706",
+            "metadata": {
+              "community_support": 75,
+              "listeners": 2820547
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "GloRilla",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "pop hip-hop",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 13,
+      "avg_popularity": 73.39285714285714,
+      "max_popularity": 89,
+      "min_popularity": 52,
+      "playlist_count": 10,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Out the Mud",
+        "No Cap",
+        "Viral 50 - Global",
+        "Viral 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "GloRilla",
+        "artist_id": 4023387,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "pop hip-hop",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:04:51.655874",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:04:54.287126",
+            "metadata": {
+              "artist_id": 4023387,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501885",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:54.287140",
+            "metadata": {
+              "artist_id": 4023387,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501705",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:54.287142",
+            "metadata": {
+              "artist_id": 4023387,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:54.287143",
+            "metadata": {
+              "artist_id": 4023387,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:54.287145",
+            "metadata": {
+              "artist_id": 4023387,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "southern hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "9505",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:04:54.287149",
+            "metadata": {
+              "artist_id": 4023387,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:55.973134",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 757764
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.325,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:55.973145",
+            "metadata": {
+              "community_support": 50,
+              "listeners": 757764
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.28080000000000005,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:04:55.973147",
+            "metadata": {
+              "community_support": 60,
+              "listeners": 757764
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Travis Scott",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "psychedelic",
+        "us hip-hop/rap",
+        "us pop",
+        "us psychedelic"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 13,
+      "avg_popularity": 77.04166666666667,
+      "max_popularity": 88,
+      "min_popularity": 59,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "Travis Scott",
+        "artist_id": 4215,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "psychedelic",
+          "us hip-hop/rap",
+          "us pop",
+          "us psychedelic"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:04:55.973345",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:04:58.788701",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:58.788707",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:58.788709",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "psychedelic",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501135",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:58.788710",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:58.788711",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:58.788713",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us psychedelic",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503526",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:04:58.788714",
+            "metadata": {
+              "artist_id": 4215,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:04:59.130968",
+            "metadata": {
+              "artist_id": "0Y5tJX1MQlPlqiwlOH1tJY",
+              "popularity": 94
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:02.477865",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2651578
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.48555000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:02.477875",
+            "metadata": {
+              "community_support": 83,
+              "listeners": 2651578
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4071600000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:02.477876",
+            "metadata": {
+              "community_support": 87,
+              "listeners": 2651578
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.34515,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:02.477877",
+            "metadata": {
+              "community_support": 59,
+              "listeners": 2651578
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Lil Baby",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "atl hip hop",
+        "atl trap",
+        "hip-hop/rap",
+        "alternative hip-hop",
+        "us alternative",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 13,
+      "avg_popularity": 71.0909090909091,
+      "max_popularity": 81,
+      "min_popularity": 46,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "Lil Baby",
+        "artist_id": 731530,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "atl hip hop",
+          "atl trap",
+          "hip-hop/rap",
+          "alternative hip-hop",
+          "us alternative",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "alternative-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:02.478041",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:05.279577",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501885",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279587",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279589",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279590",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "alternative hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501271",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279591",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us alternative",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503523",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279593",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279594",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:05.279595",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "atl hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419536",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:05.279598",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "atl trap",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "420940",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:05.279600",
+            "metadata": {
+              "artist_id": 731530,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.6305,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:05.986482",
+            "metadata": {
+              "community_support": 97,
+              "listeners": 1385711
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:05.986491",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1385711
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.5499,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:05.986493",
+            "metadata": {
+              "community_support": 94,
+              "listeners": 1385711
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.43524000000000007,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:05.986495",
+            "metadata": {
+              "community_support": 93,
+              "listeners": 1385711
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Playboi Carti",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "rage rap",
+        "hip-hop/rap",
+        "alternative hip-hop",
+        "cloud rap",
+        "us alternative",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 12,
+      "avg_popularity": 81.07692307692308,
+      "max_popularity": 94,
+      "min_popularity": 50,
+      "playlist_count": 9,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "No Cap",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100",
+        "Top 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "Playboi Carti",
+        "artist_id": 470449,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "rage rap",
+          "hip-hop/rap",
+          "alternative hip-hop",
+          "cloud rap",
+          "us alternative",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "alternative-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:05.986688",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:08.702261",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702269",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "rage rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501724",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702271",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702272",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "alternative hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501271",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702273",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "cloud rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501903",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702275",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us alternative",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503523",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702276",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702277",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:08.702278",
+            "metadata": {
+              "artist_id": 470449,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "rage rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:09.074379",
+            "metadata": {
+              "artist_id": "699OTQXzgjhIYAHMy9RyPD",
+              "popularity": 90
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.5265000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:09.374118",
+            "metadata": {
+              "community_support": 81,
+              "listeners": 2118392
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:09.374127",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2118392
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.46215000000000006,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:09.374128",
+            "metadata": {
+              "community_support": 79,
+              "listeners": 2118392
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.35685000000000006,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:09.374130",
+            "metadata": {
+              "community_support": 61,
+              "listeners": 2118392
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "BigXthaPlug",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "pop hip-hop",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 12,
+      "avg_popularity": 72.71428571428571,
+      "max_popularity": 87,
+      "min_popularity": 60,
+      "playlist_count": 10,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Out the Mud",
+        "No Cap",
+        "New Boots",
+        "Top 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "BigXthaPlug",
+        "artist_id": 4344299,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "pop hip-hop",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:09.374313",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:12.669613",
+            "metadata": {
+              "artist_id": 4344299,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501885",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:12.669621",
+            "metadata": {
+              "artist_id": 4344299,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501705",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:12.669623",
+            "metadata": {
+              "artist_id": 4344299,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:12.669625",
+            "metadata": {
+              "artist_id": 4344299,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:12.669627",
+            "metadata": {
+              "artist_id": 4344299,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "southern hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "9505",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:12.669630",
+            "metadata": {
+              "artist_id": 4344299,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "southern hip hop",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:13.006889",
+            "metadata": {
+              "artist_id": "6qxpnaukVayrQn6ViNvu9I",
+              "popularity": 84
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:13.294268",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 714372
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:13.294278",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 714372
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Drake",
+      "genre": "hip-hop",
+      "confidence": 0.819921549352618,
+      "tags": [
+        "canadian hip hop",
+        "hip-hop/rap",
+        "r&b/soul",
+        "canadian hip-hop/rap",
+        "canadian pop",
+        "canadian r&b/soul"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 11,
+      "avg_popularity": 82.55,
+      "max_popularity": 93,
+      "min_popularity": 69,
+      "playlist_count": 8,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "Drake",
+        "artist_id": 3380,
+        "confidence_score": 0.819921549352618,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "canadian hip hop",
+          "hip-hop/rap",
+          "r&b/soul",
+          "canadian hip-hop/rap",
+          "canadian pop",
+          "canadian r&b/soul"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:13.294507",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:15.895865",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:15.895872",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501120",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:15.895874",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501125",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:15.895875",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503695",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:15.895876",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503694",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:15.895877",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503699",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:15.895879",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "47374",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:15.895881",
+            "metadata": {
+              "artist_id": 3380,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:16.242974",
+            "metadata": {
+              "artist_id": "3TVXtAsR1Inumwj472S9r4",
+              "popularity": 99
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:16.566731",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 6118633
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.42705000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:16.566750",
+            "metadata": {
+              "community_support": 73,
+              "listeners": 6118633
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Kendrick Lamar",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "jazz rap",
+        "progressive hip-hop",
+        "west coast hip-hop",
+        "us hip-hop/rap",
+        "us jazz"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 10,
+      "avg_popularity": 87.3913043478261,
+      "max_popularity": 94,
+      "min_popularity": 79,
+      "playlist_count": 8,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100",
+        "Top 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "Kendrick Lamar",
+        "artist_id": 3768,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "jazz rap",
+          "progressive hip-hop",
+          "west coast hip-hop",
+          "us hip-hop/rap",
+          "us jazz"
+        ],
+        "crossover_indicators": [
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:16.567129",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:19.458096",
+            "metadata": {
+              "artist_id": 3768,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "jazz rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501886",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:19.458125",
+            "metadata": {
+              "artist_id": 3768,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "progressive hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501893",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:19.458128",
+            "metadata": {
+              "artist_id": 3768,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "west coast hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501525",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:19.458132",
+            "metadata": {
+              "artist_id": 3768,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:19.458135",
+            "metadata": {
+              "artist_id": 3768,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us jazz",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503518",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:19.458138",
+            "metadata": {
+              "artist_id": 3768,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:19.783716",
+            "metadata": {
+              "artist_id": "2YZyLoL8N0Wb9xBt1NhZWg",
+              "popularity": 95
+            }
+          },
+          {
+            "name": "west coast hip hop",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:19.783724",
+            "metadata": {
+              "artist_id": "2YZyLoL8N0Wb9xBt1NhZWg",
+              "popularity": 95
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:20.015433",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 4516817
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.42705000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:20.015443",
+            "metadata": {
+              "community_support": 73,
+              "listeners": 4516817
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Lil Tecca",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 10,
+      "avg_popularity": 82.0,
+      "max_popularity": 88,
+      "min_popularity": 63,
+      "playlist_count": 8,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "Lil Tecca",
+        "artist_id": 1014878,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:20.015638",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:23.220349",
+            "metadata": {
+              "artist_id": 1014878,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:23.220362",
+            "metadata": {
+              "artist_id": 1014878,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:23.220365",
+            "metadata": {
+              "artist_id": 1014878,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:23.220368",
+            "metadata": {
+              "artist_id": 1014878,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "melodic rap",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419424",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:23.220372",
+            "metadata": {
+              "artist_id": 1014878,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "melodic rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:23.581480",
+            "metadata": {
+              "artist_id": "4Ga1P7PMIsmqEZqhYZQgDo",
+              "popularity": 87
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:23.581493",
+            "metadata": {
+              "artist_id": "4Ga1P7PMIsmqEZqhYZQgDo",
+              "popularity": 87
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:23.988642",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1503137
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.5005000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:23.988652",
+            "metadata": {
+              "community_support": 77,
+              "listeners": 1503137
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.36036000000000007,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:23.988654",
+            "metadata": {
+              "community_support": 77,
+              "listeners": 1503137
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Sexyy Red",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "trap queen",
+        "hip-hop/rap",
+        "pop hip-hop",
+        "chicago drill",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 10,
+      "avg_popularity": 74.0909090909091,
+      "max_popularity": 86,
+      "min_popularity": 52,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "Sexyy Red",
+        "artist_id": 1127539,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "trap queen",
+          "hip-hop/rap",
+          "pop hip-hop",
+          "chicago drill",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:23.988817",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:27.914557",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:27.914565",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501705",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:27.914567",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "chicago drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501521",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:27.914568",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:27.914569",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:27.914571",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap queen",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "404894",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:27.914573",
+            "metadata": {
+              "artist_id": 1127539,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5148,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:28.631817",
+            "metadata": {
+              "community_support": 88,
+              "listeners": 830246
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:28.631825",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 830246
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.325,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:28.631826",
+            "metadata": {
+              "community_support": 50,
+              "listeners": 830246
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Metro Boomin",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "gangsta rap",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 10,
+      "avg_popularity": 73.91666666666667,
+      "max_popularity": 85,
+      "min_popularity": 58,
+      "playlist_count": 4,
+      "playlists": [
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Out the Mud"
+      ],
+      "full_profile": {
+        "artist_name": "Metro Boomin",
+        "artist_id": 50780,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "gangsta rap",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:28.631956",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:31.600093",
+            "metadata": {
+              "artist_id": 50780,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:31.600105",
+            "metadata": {
+              "artist_id": 50780,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "gangsta rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501165",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:31.600107",
+            "metadata": {
+              "artist_id": 50780,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:31.600108",
+            "metadata": {
+              "artist_id": 50780,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:31.600110",
+            "metadata": {
+              "artist_id": 50780,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:31.600111",
+            "metadata": {
+              "artist_id": 50780,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:32.731841",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2112898
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.46799999999999997,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:32.731853",
+            "metadata": {
+              "community_support": 72,
+              "listeners": 2112898
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.3802500000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:32.731855",
+            "metadata": {
+              "community_support": 65,
+              "listeners": 2112898
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "21 Savage",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "atl hip hop",
+        "hip-hop/rap",
+        "alternative rap",
+        "gangsta rap",
+        "dirty south",
+        "us alternative",
+        "us hip-hop/rap",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 10,
+      "avg_popularity": 72.1875,
+      "max_popularity": 83,
+      "min_popularity": 54,
+      "playlist_count": 7,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "21 Savage",
+        "artist_id": 5730,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "atl hip hop",
+          "hip-hop/rap",
+          "alternative rap",
+          "gangsta rap",
+          "dirty south",
+          "us alternative",
+          "us hip-hop/rap",
+          "us pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "alternative-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:32.732054",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:40.013567",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "alternative rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501166",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013574",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "gangsta rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501165",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013575",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013576",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013578",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "dirty south",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501163",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013579",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us alternative",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503523",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013580",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013581",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:40.013582",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "atl hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419536",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:40.013584",
+            "metadata": {
+              "artist_id": 5730,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:40.627891",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2018474
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.42250000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:40.627912",
+            "metadata": {
+              "community_support": 65,
+              "listeners": 2018474
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.37440000000000007,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:40.627916",
+            "metadata": {
+              "community_support": 64,
+              "listeners": 2018474
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.36855000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:40.627920",
+            "metadata": {
+              "community_support": 63,
+              "listeners": 2018474
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "The Weeknd",
+      "genre": "pop",
+      "confidence": 0.5828304991771804,
+      "tags": [
+        "canadian contemporary r&b",
+        "hip-hop/rap",
+        "r&b/soul",
+        "canadian hip-hop/rap",
+        "canadian pop",
+        "canadian r&b/soul"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 8,
+      "avg_popularity": 82.6,
+      "max_popularity": 94,
+      "min_popularity": 50,
+      "playlist_count": 8,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100",
+        "Top 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "The Weeknd",
+        "artist_id": 3852,
+        "confidence_score": 0.5828304991771804,
+        "primary_genre": "pop",
+        "secondary_tags": [
+          "canadian contemporary r&b",
+          "hip-hop/rap",
+          "r&b/soul",
+          "canadian hip-hop/rap",
+          "canadian pop",
+          "canadian r&b/soul"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Mainstream pop market",
+          "radio_potential": [
+            "Hot AC",
+            "Top 40",
+            "Pop"
+          ],
+          "playlist_strategy": "Pop playlists, mainstream appeal",
+          "target_demographic": "General mainstream audience",
+          "signing_considerations": [
+            "High - broad market appeal",
+            "Genre classification uncertainty - needs A&R review",
+            "Versatile artist - multiple genre influences"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:40.628306",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:43.834758",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501120",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:43.834766",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501125",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:43.834767",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503695",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:43.834769",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503694",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:43.834770",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503699",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:43.834771",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "canadian contemporary r&b",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419634",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:43.834774",
+            "metadata": {
+              "artist_id": 3852,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "electronic",
+            "confidence": 0.46799999999999997,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:44.474144",
+            "metadata": {
+              "community_support": 72,
+              "listeners": 4677868
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Gunna",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "atl hip hop",
+        "hip-hop/rap",
+        "alternative hip-hop",
+        "cloud rap",
+        "us alternative",
+        "us hip-hop/rap"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 8,
+      "avg_popularity": 77.58823529411765,
+      "max_popularity": 83,
+      "min_popularity": 59,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "No Cap",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "Gunna",
+        "artist_id": 620149,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "atl hip hop",
+          "hip-hop/rap",
+          "alternative hip-hop",
+          "cloud rap",
+          "us alternative",
+          "us hip-hop/rap"
+        ],
+        "crossover_indicators": [
+          "alternative-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:44.474290",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:46.930097",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:46.930105",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "alternative hip-hop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501271",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:46.930106",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "cloud rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501903",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:46.930108",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us alternative",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503523",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:46.930109",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:46.930110",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "atl hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419536",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:46.930113",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "melodic rap",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419424",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:46.930114",
+            "metadata": {
+              "artist_id": 620149,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "melodic rap",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:47.326342",
+            "metadata": {
+              "artist_id": "2hlmm7s2ICUX0LVIhVFlZQ",
+              "popularity": 88
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:47.660070",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1535932
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:47.660077",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1535932
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.42250000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:47.660078",
+            "metadata": {
+              "community_support": 65,
+              "listeners": 1535932
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Key Glock",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "memphis hip hop",
+        "tennessee hip hop",
+        "hip-hop/rap",
+        "us hip-hop/rap"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 8,
+      "avg_popularity": 61.0,
+      "max_popularity": 68,
+      "min_popularity": 51,
+      "playlist_count": 5,
+      "playlists": [
+        "Rap Caviar",
+        "Get Turnt",
+        "Signed XOXO",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "Key Glock",
+        "artist_id": 491635,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "memphis hip hop",
+          "tennessee hip hop",
+          "hip-hop/rap",
+          "us hip-hop/rap"
+        ],
+        "crossover_indicators": [
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:47.660213",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:51.072127",
+            "metadata": {
+              "artist_id": 491635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501885",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:51.072135",
+            "metadata": {
+              "artist_id": 491635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:51.072136",
+            "metadata": {
+              "artist_id": 491635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "memphis hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "12222",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:51.072139",
+            "metadata": {
+              "artist_id": 491635,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "southern hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "9505",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:51.072140",
+            "metadata": {
+              "artist_id": 491635,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "tennessee hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "419409",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:05:51.072142",
+            "metadata": {
+              "artist_id": 491635,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:51.689192",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 861530
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.403,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:51.689200",
+            "metadata": {
+              "community_support": 62,
+              "listeners": 861530
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.3627,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:51.689201",
+            "metadata": {
+              "community_support": 62,
+              "listeners": 861530
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.35685000000000006,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:51.689203",
+            "metadata": {
+              "community_support": 61,
+              "listeners": 861530
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "KPop Demon Hunters Cast",
+      "genre": "pop",
+      "confidence": 1.0,
+      "tags": [
+        "k-pop",
+        "kpop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 7,
+      "avg_popularity": 94.33333333333333,
+      "max_popularity": 97,
+      "min_popularity": 92,
+      "playlist_count": 3,
+      "playlists": [
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Top 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "KPop Demon Hunters Cast",
+        "artist_id": null,
+        "confidence_score": 1.0,
+        "primary_genre": "pop",
+        "secondary_tags": [
+          "k-pop",
+          "kpop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Mainstream pop market",
+          "radio_potential": [
+            "Hot AC",
+            "Top 40",
+            "Pop"
+          ],
+          "playlist_strategy": "Pop playlists, mainstream appeal",
+          "target_demographic": "General mainstream audience",
+          "signing_considerations": [
+            "High - broad market appeal",
+            "High genre classification confidence"
+          ]
+        },
+        "source_data": {
+          "chartmetric": false,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:51.689323",
+        "classifications": [
+          {
+            "name": "k-pop",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:05:54.991402",
+            "metadata": {
+              "artist_id": "7mW7Tv7NvywKKXqafZo0Lc",
+              "popularity": 90
+            }
+          },
+          {
+            "name": "pop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:55.297714",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2937
+            }
+          },
+          {
+            "name": "k-pop",
+            "confidence": 0.52,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:55.297721",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2937
+            }
+          },
+          {
+            "name": "kpop",
+            "confidence": 0.52,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:55.297723",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 2937
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Don Toliver",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "hip-hop/rap",
+        "r&b/soul",
+        "us hip-hop/rap",
+        "us pop",
+        "us r&b/soul"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 7,
+      "avg_popularity": 80.61538461538461,
+      "max_popularity": 90,
+      "min_popularity": 61,
+      "playlist_count": 6,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "No Cap",
+        "Todays Top Hits"
+      ],
+      "full_profile": {
+        "artist_name": "Don Toliver",
+        "artist_id": 838183,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "hip-hop/rap",
+          "r&b/soul",
+          "us hip-hop/rap",
+          "us pop",
+          "us r&b/soul"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "hip-hop-crossover"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:55.297864",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:05:57.944930",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501524",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:57.944941",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:57.944943",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501125",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:57.944944",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:57.944946",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:57.944947",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503516",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:05:57.944949",
+            "metadata": {
+              "artist_id": 838183,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:58.547283",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1995181
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:58.547295",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1995181
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.43550000000000005,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:05:58.547297",
+            "metadata": {
+              "community_support": 67,
+              "listeners": 1995181
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Rob49",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "new orleans rap",
+        "hip-hop/rap",
+        "chicago drill",
+        "us hip-hop/rap"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 7,
+      "avg_popularity": 61.18181818181818,
+      "max_popularity": 72,
+      "min_popularity": 44,
+      "playlist_count": 7,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "Out the Mud",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "Rob49",
+        "artist_id": 3698635,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "new orleans rap",
+          "hip-hop/rap",
+          "chicago drill",
+          "us hip-hop/rap"
+        ],
+        "crossover_indicators": [
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:05:58.547486",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:06:01.348031",
+            "metadata": {
+              "artist_id": 3698635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501885",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:01.348051",
+            "metadata": {
+              "artist_id": 3698635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "chicago drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501521",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:01.348054",
+            "metadata": {
+              "artist_id": 3698635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:01.348056",
+            "metadata": {
+              "artist_id": 3698635,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "new orleans rap",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "424754",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:06:01.348061",
+            "metadata": {
+              "artist_id": 3698635,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:02.334234",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 211980
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.325,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:02.334263",
+            "metadata": {
+              "community_support": 50,
+              "listeners": 211980
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "SZA",
+      "genre": "r&b",
+      "confidence": 0.6980923388073694,
+      "tags": [
+        "neo-soul",
+        "hip-hop/rap",
+        "us hip-hop/rap",
+        "us pop",
+        "us r&b/soul",
+        "alternative rnb"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 6,
+      "avg_popularity": 84.84615384615384,
+      "max_popularity": 94,
+      "min_popularity": 71,
+      "playlist_count": 7,
+      "playlists": [
+        "Hot Rhythmic",
+        "Signed XOXO",
+        "Todays Top Hits",
+        "Pop Rising",
+        "Top 50 - USA",
+        "Billboard Hot 100",
+        "Top 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "SZA",
+        "artist_id": 4515,
+        "confidence_score": 0.6980923388073694,
+        "primary_genre": "r&b",
+        "secondary_tags": [
+          "neo-soul",
+          "hip-hop/rap",
+          "us hip-hop/rap",
+          "us pop",
+          "us r&b/soul",
+          "alternative rnb"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "alternative-crossover",
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "R&B/Soul market",
+          "radio_potential": [
+            "Soul",
+            "Urban AC",
+            "R&B"
+          ],
+          "playlist_strategy": "R&B playlists, soul focus",
+          "target_demographic": "R&B fans, urban demographic",
+          "signing_considerations": [
+            "Versatile artist - multiple genre influences",
+            "Medium-High - consistent market"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:06:02.334614",
+        "classifications": [
+          {
+            "name": "r&b",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501721",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:06:05.257151",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "neo-soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501181",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:05.257160",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:05.257162",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501120",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:05.257163",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:05.257164",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:05.257165",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us r&b/soul",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503516",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:05.257166",
+            "metadata": {
+              "artist_id": 4515,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "r&b",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:06:05.668514",
+            "metadata": {
+              "artist_id": "7tYKF4w9nC0nq9CsPZTHyP",
+              "popularity": 93
+            }
+          },
+          {
+            "name": "soul",
+            "confidence": 0.5720000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:06.157858",
+            "metadata": {
+              "community_support": 88,
+              "listeners": 3072685
+            }
+          },
+          {
+            "name": "electronic",
+            "confidence": 0.44849999999999995,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:06.157865",
+            "metadata": {
+              "community_support": 69,
+              "listeners": 3072685
+            }
+          },
+          {
+            "name": "alternative rnb",
+            "confidence": 0.338,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:06.157867",
+            "metadata": {
+              "community_support": 65,
+              "listeners": 3072685
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Benson Boone",
+      "genre": "alternative",
+      "confidence": 0.41723422793260434,
+      "tags": [
+        "singer-songwriter pop",
+        "folk pop",
+        "us folk",
+        "us pop",
+        "us rock"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 6,
+      "avg_popularity": 88.45454545454545,
+      "max_popularity": 93,
+      "min_popularity": 84,
+      "playlist_count": 6,
+      "playlists": [
+        "Todays Top Hits",
+        "Pop Rising",
+        "Top 50 - USA",
+        "Viral 50 - USA",
+        "Billboard Hot 100",
+        "Top 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "Benson Boone",
+        "artist_id": 7623714,
+        "confidence_score": 0.41723422793260434,
+        "primary_genre": "alternative",
+        "secondary_tags": [
+          "singer-songwriter pop",
+          "folk pop",
+          "us folk",
+          "us pop",
+          "us rock"
+        ],
+        "crossover_indicators": [
+          "pop-crossover",
+          "rock-crossover",
+          "acoustic-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Alternative with mainstream potential",
+          "radio_potential": [
+            "Alternative",
+            "Hot AC",
+            "Adult Alternative"
+          ],
+          "playlist_strategy": "Alternative playlists, indie crossover",
+          "target_demographic": "Alternative fans, college demographic",
+          "signing_considerations": [
+            "Genre classification uncertainty - needs A&R review",
+            "Medium-High - growth potential"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:06:06.158018",
+        "classifications": [
+          {
+            "name": "folk pop",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "504574",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:06:08.862320",
+            "metadata": {
+              "artist_id": 7623714,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "indie pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501160",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:08.862332",
+            "metadata": {
+              "artist_id": 7623714,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us folk",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503521",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:08.862335",
+            "metadata": {
+              "artist_id": 7623714,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us pop",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503511",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:08.862338",
+            "metadata": {
+              "artist_id": 7623714,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us rock",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503513",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:08.862341",
+            "metadata": {
+              "artist_id": 7623714,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "singer-songwriter pop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "484840",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:06:08.862345",
+            "metadata": {
+              "artist_id": 7623714,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "pop",
+            "confidence": 0.65,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:09.580360",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1171009
+            }
+          },
+          {
+            "name": "pop rock",
+            "confidence": 0.26325000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:09.580374",
+            "metadata": {
+              "community_support": 45,
+              "listeners": 1171009
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Central Cee",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "uk drill",
+        "uk grime",
+        "uk hip-hop",
+        "hip-hop/rap",
+        "uk hip-hop/rap"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 6,
+      "avg_popularity": 77.58333333333333,
+      "max_popularity": 82,
+      "min_popularity": 73,
+      "playlist_count": 5,
+      "playlists": [
+        "Rap Caviar",
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary"
+      ],
+      "full_profile": {
+        "artist_name": "Central Cee",
+        "artist_id": 403699,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "uk drill",
+          "uk grime",
+          "uk hip-hop",
+          "hip-hop/rap",
+          "uk hip-hop/rap"
+        ],
+        "crossover_indicators": [
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": true,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:06:09.580647",
+        "classifications": [
+          {
+            "name": "uk hip-hop",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501843",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:06:12.265386",
+            "metadata": {
+              "artist_id": 403699,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "uk drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501840",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:12.265396",
+            "metadata": {
+              "artist_id": 403699,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:12.265398",
+            "metadata": {
+              "artist_id": 403699,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "uk hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503565",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:12.265399",
+            "metadata": {
+              "artist_id": 403699,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "13032",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:06:12.265402",
+            "metadata": {
+              "artist_id": 403699,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "grime",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "14144",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:06:12.265404",
+            "metadata": {
+              "artist_id": 403699,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "uk drill",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:06:12.639992",
+            "metadata": {
+              "artist_id": "5H4yInM5zmHqpKIoMNAx4r",
+              "popularity": 84
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:06:12.640010",
+            "metadata": {
+              "artist_id": "5H4yInM5zmHqpKIoMNAx4r",
+              "popularity": 84
+            }
+          },
+          {
+            "name": "uk grime",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:06:12.640013",
+            "metadata": {
+              "artist_id": "5H4yInM5zmHqpKIoMNAx4r",
+              "popularity": 84
+            }
+          },
+          {
+            "name": "grime",
+            "confidence": 0.9,
+            "source": "spotify_direct",
+            "source_id": null,
+            "category": "direct",
+            "timestamp": "2025-07-14T13:06:12.640015",
+            "metadata": {
+              "artist_id": "5H4yInM5zmHqpKIoMNAx4r",
+              "popularity": 84
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.5850000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:12.969925",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1120058
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.42250000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:12.969935",
+            "metadata": {
+              "community_support": 65,
+              "listeners": 1120058
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.29250000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:12.969936",
+            "metadata": {
+              "community_support": 50,
+              "listeners": 1120058
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "NLE Choppa",
+      "genre": "hip-hop",
+      "confidence": 1.0,
+      "tags": [
+        "memphis hip hop",
+        "hip-hop/rap",
+        "dirty south",
+        "us hip-hop/rap"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 6,
+      "avg_popularity": 71.5,
+      "max_popularity": 82,
+      "min_popularity": 59,
+      "playlist_count": 5,
+      "playlists": [
+        "Hot Rhythmic",
+        "Get Turnt",
+        "Signed XOXO",
+        "Most Necessary",
+        "No Cap"
+      ],
+      "full_profile": {
+        "artist_name": "NLE Choppa",
+        "artist_id": 1388456,
+        "confidence_score": 1.0,
+        "primary_genre": "hip-hop",
+        "secondary_tags": [
+          "memphis hip hop",
+          "hip-hop/rap",
+          "dirty south",
+          "us hip-hop/rap"
+        ],
+        "crossover_indicators": [
+          "hip-hop-crossover",
+          "multi-source-validation"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Hip-hop core market",
+          "radio_potential": [
+            "Hip-hop",
+            "Rhythmic",
+            "Urban"
+          ],
+          "playlist_strategy": "Hip-hop playlists, rap-focused",
+          "target_demographic": "Hip-hop fans, urban demographic",
+          "signing_considerations": [
+            "High genre classification confidence",
+            "High - dominant streaming genre"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:06:12.970078",
+        "classifications": [
+          {
+            "name": "hip-hop/rap",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501121",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:06:15.908858",
+            "metadata": {
+              "artist_id": 1388456,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "drill",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501885",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:15.908872",
+            "metadata": {
+              "artist_id": 1388456,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501164",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:15.908875",
+            "metadata": {
+              "artist_id": 1388456,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "dirty south",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "501163",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:15.908878",
+            "metadata": {
+              "artist_id": 1388456,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "us hip-hop/rap",
+            "confidence": 0.85,
+            "source": "chartmetric",
+            "source_id": "503512",
+            "category": "secondary",
+            "timestamp": "2025-07-14T13:06:15.908881",
+            "metadata": {
+              "artist_id": 1388456,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "memphis hip hop",
+            "confidence": 0.8,
+            "source": "chartmetric_spotify",
+            "source_id": "12222",
+            "category": "sub",
+            "timestamp": "2025-07-14T13:06:15.908886",
+            "metadata": {
+              "artist_id": 1388456,
+              "type": "genre"
+            }
+          },
+          {
+            "name": "trap",
+            "confidence": 0.4680000000000001,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:16.568758",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 1266306
+            }
+          },
+          {
+            "name": "rap",
+            "confidence": 0.40950000000000003,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:16.568781",
+            "metadata": {
+              "community_support": 70,
+              "listeners": 1266306
+            }
+          },
+          {
+            "name": "hip-hop",
+            "confidence": 0.39,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:16.568783",
+            "metadata": {
+              "community_support": 60,
+              "listeners": 1266306
+            }
+          },
+          {
+            "name": "hip hop",
+            "confidence": 0.29250000000000004,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:16.568785",
+            "metadata": {
+              "community_support": 50,
+              "listeners": 1266306
+            }
+          }
+        ]
+      }
+    },
+    {
+      "artist_name": "Mentiras: La Serie",
+      "genre": "other",
+      "confidence": 0.5,
+      "tags": [
+        "latin ballad",
+        "princess of latin pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 6,
+      "avg_popularity": 78.33333333333333,
+      "max_popularity": 81,
+      "min_popularity": 76,
+      "playlist_count": 1,
+      "playlists": [
+        "Viral 50 - Global"
+      ],
+      "full_profile": {
+        "artist_name": "Mentiras: La Serie",
+        "artist_id": 13848479,
+        "confidence_score": 0.5,
+        "primary_genre": "other",
+        "secondary_tags": [
+          "latin ballad",
+          "princess of latin pop"
+        ],
+        "crossover_indicators": [
+          "pop-crossover"
+        ],
+        "a_and_r_insights": {
+          "primary_market_segment": "Specialty/Experimental market",
+          "radio_potential": [
+            "Specialty",
+            "College Radio"
+          ],
+          "playlist_strategy": "Niche playlists, experimental focus",
+          "target_demographic": "Music enthusiasts, early adopters",
+          "signing_considerations": [
+            "Low - experimental market",
+            "Genre classification uncertainty - needs A&R review"
+          ]
+        },
+        "source_data": {
+          "chartmetric": true,
+          "spotify": false,
+          "lastfm": true
+        },
+        "last_updated": "2025-07-14T13:06:16.569006",
+        "classifications": [
+          {
+            "name": "latin ballad",
+            "confidence": 0.95,
+            "source": "chartmetric",
+            "source_id": "501597",
+            "category": "primary",
+            "timestamp": "2025-07-14T13:06:20.362357",
+            "metadata": {
+              "artist_id": 13848479,
+              "type": "genre_v2"
+            }
+          },
+          {
+            "name": "princess of latin pop",
+            "confidence": 0.52,
+            "source": "lastfm_community",
+            "source_id": null,
+            "category": "community",
+            "timestamp": "2025-07-14T13:06:21.258118",
+            "metadata": {
+              "community_support": 100,
+              "listeners": 14957
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

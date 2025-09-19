@@ -4,20 +4,20 @@ import {
   LayoutDashboard, 
   Music, 
   Users, 
-  ListMusic, 
-  BarChart3, 
-  Database 
+  Headphones,
+  Settings,
+  Database
 } from 'lucide-react';
 
 const navigationItems = [
   { path: '/', label: 'Dashboard', icon: LayoutDashboard },
-  { path: '/songs', label: 'Songs Explorer', icon: Music },
+  { path: '/producers', label: 'Producers', icon: Headphones },
   { path: '/songwriters', label: 'Songwriters', icon: Users },
-  { path: '/playlists', label: 'Playlists', icon: ListMusic },
-  { path: '/analytics', label: 'Analytics', icon: BarChart3 },
+  { path: '/artists', label: 'Artists', icon: Music },
+  { path: '/admin', label: 'Admin Table View', icon: Settings },
 ];
 
-export const Navigation: React.FC = () => {
+export const Navigation = () => {
   const location = useLocation();
 
   return (
@@ -27,8 +27,8 @@ export const Navigation: React.FC = () => {
         <div className="flex items-center gap-3">
           <Database className="w-8 h-8 text-blue-400" />
           <div>
-            <h1 className="text-xl font-bold text-white">Music Industry</h1>
-            <p className="text-sm text-gray-400">Database Explorer</p>
+            <h1 className="text-xl font-bold text-white">Talent Tracker</h1>
+            <p className="text-sm text-gray-400">Music Industry Scout</p>
           </div>
         </div>
       </div>
@@ -62,10 +62,10 @@ export const Navigation: React.FC = () => {
       {/* Footer */}
       <div className="p-4 border-t border-gray-700">
         <div className="text-xs text-gray-500">
-          <p>Music Industry DB</p>
-          <p>v1.0.0</p>
+          <p>Talent Tracker v1.0</p>
+          <p>Find. Follow. Discover.</p>
         </div>
       </div>
     </nav>
   );
-}; 
+};

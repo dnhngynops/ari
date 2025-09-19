@@ -1,0 +1,22 @@
+{
+  "total_producers": 1,
+  "successful": 1,
+  "failed": 0,
+  "total_urls_collected": 31,
+  "total_urls_stored": 31,
+  "total_ai_summaries": 0,
+  "results": [
+    {
+      "producer_name": "083Chee",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 67.04127621650696,
+      "errors": 0,
+      "status": "\u2705 Success"
+    }
+  ],
+  "errors": [],
+  "total_duration": 68.04657697677612,
+  "avg_per_producer": 68.04657697677612
+}

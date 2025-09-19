@@ -1,0 +1,32 @@
+# Copy this file to .env and fill in your actual values
+
+# Spotify API Credentials
+# Get these from https://developer.spotify.com/
+SPOTIFY_CLIENT_ID=your_spotify_client_id_here
+SPOTIFY_CLIENT_SECRET=your_spotify_client_secret_here
+
+# Genius API Credentials  
+# Get this from https://genius.com/api-clients
+GENIUS_ACCESS_TOKEN=your_genius_access_token_here
+
+# Chartmetric API Credentials
+# Get this from https://api.chartmetric.com/
+CHARTMETRIC_REFRESH_TOKEN=your_chartmetric_refresh_token_here
+
+# Last.fm API Credentials
+# Get these from https://www.last.fm/api/account/create
+LASTFM_API_KEY=your_lastfm_api_key_here
+LASTFM_SHARED_SECRET=your_lastfm_shared_secret_here
+
+# Optional: 2Captcha for solving CAPTCHAs
+# Get this from https://2captcha.com/
+CAPTCHA_API_KEY=your_2captcha_api_key_here
+
+# Logging Configuration
+LOG_LEVEL=INFO  # DEBUG, INFO, WARNING, ERROR
+
+# Database Configuration (optional - defaults to data/music_industry.db)
+# DATABASE_PATH=/custom/path/to/database.db
+
+# Chrome Browser Configuration
+# CHROME_PROFILE_PATH=/custom/path/to/chrome/profile 

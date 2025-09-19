@@ -1,0 +1,31 @@
+{
+  "total_producers": 2,
+  "successful": 2,
+  "failed": 0,
+  "total_urls_collected": 61,
+  "total_urls_stored": 61,
+  "total_ai_summaries": 0,
+  "results": [
+    {
+      "producer_name": "083Chee",
+      "urls_collected": 30,
+      "urls_stored": 30,
+      "ai_summaries": 0,
+      "duration": 66.53483295440674,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "1040",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 65.85700583457947,
+      "errors": 0,
+      "status": "\u2705 Success"
+    }
+  ],
+  "errors": [],
+  "total_duration": 134.39330101013184,
+  "avg_per_producer": 67.19665050506592
+}

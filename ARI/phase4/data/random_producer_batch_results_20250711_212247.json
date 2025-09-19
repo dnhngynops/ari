@@ -1,0 +1,88 @@
+[
+  {
+    "producer_name": "Jaywavy",
+    "producer_id": 2901,
+    "credits_count": 1,
+    "credits": [
+      {
+        "song_title": "23 AND 1",
+        "song_artist": "Mozzy, YFN Lucci",
+        "credit_type": "producer",
+        "release_date": null,
+        "popularity": 0,
+        "playlist_name": null
+      }
+    ],
+    "timestamp": "2025-07-11T21:22:50.410737",
+    "success": true,
+    "publishers_found": 2,
+    "urls_captured": 5,
+    "is_group": false,
+    "error": null,
+    "retry_count": 0,
+    "captured_urls": {
+      "wikipedia": [],
+      "official_website": [
+        {
+          "url": "https://soundbetter.com/profiles/89322-jay-p",
+          "title": "Jay P - Music Producer & Songwriter - Los Angeles",
+          "snippet": "Jay P - Music Producer & Songwriter - Los AngelesSoundBetterhttps://soundbetter.com \u203a profiles \u203a 89322-jay-p",
+          "type": "official_website"
+        },
+        {
+          "url": "https://www.wmg.com/news/jay-z-and-roc-nation-enter-global-music-publishing-administration-agreements-warnerchappell",
+          "title": "Jay Z And Roc Nation Enter Into Global Music Publishing ...",
+          "snippet": "Jay Z And Roc Nation Enter Into Global Music Publishing ...Warner Music Grouphttps://www.wmg.com \u203a news \u203a jay-z-and-roc-nation-e...",
+          "type": "official_website"
+        }
+      ],
+      "roster_page": [],
+      "spotify_songwriter": [],
+      "instagram": [
+        {
+          "url": "https://www.instagram.com/jaywavy_5/?hl=en",
+          "title": "Jeremiah (@jaywavy_5) \u2022 Instagram photos and videos",
+          "snippet": "Jeremiah (@jaywavy_5) \u2022 Instagram photos and videosInstagram\u00a0\u00b7\u00a0jaywavy_54.1K+ followers",
+          "type": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/jaywavy_5/?hl=en",
+          "title": "Jeremiah (@jaywavy_5) \u2022 Instagram photos and videos",
+          "snippet": "Jeremiah (@jaywavy_5) \u2022 Instagram photos and videosInstagram\u00a0\u00b7\u00a0jaywavy_54.1K+ followers",
+          "type": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/producerwhisperer/?hl=en",
+          "title": "Mike Trampe (@producerwhisperer)",
+          "snippet": "Mike Trampe (@producerwhisperer)Instagram\u00a0\u00b7\u00a0producerwhisperer23.4K+ followers",
+          "type": "instagram"
+        }
+      ],
+      "genius": [],
+      "other_valuable": []
+    },
+    "group_members": [],
+    "database_stored": true,
+    "publishers": [
+      {
+        "publisher": "Roc Nation",
+        "confidence": 1.5,
+        "occurrences": 1,
+        "date": "From Google snippet",
+        "url": "https://www.wmg.com/news/jay-z-and-roc-nation-enter-global-music-publishing-administration-agreements-warnerchappell",
+        "source": "Google snippet"
+      },
+      {
+        "publisher": "Warner Chappell Music",
+        "confidence": 1.5,
+        "occurrences": 2,
+        "date": "From Google snippet",
+        "url": "https://www.wmg.com/news/jay-joyce-signs-worldwide-publishing-agreement-warnerchappell-music-20281",
+        "source": "Google snippet"
+      }
+    ],
+    "manual_validation": "n",
+    "validation_result": "incorrect",
+    "expected_publisher": "APG"
+  }
+]

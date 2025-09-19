@@ -1,0 +1,913 @@
+{
+  "total_producers": 100,
+  "successful": 99,
+  "failed": 1,
+  "total_urls_collected": 2488,
+  "total_urls_stored": 2488,
+  "total_ai_summaries": 35,
+  "results": [
+    {
+      "producer_name": "17evo",
+      "urls_collected": 34,
+      "urls_stored": 34,
+      "ai_summaries": 0,
+      "duration": 62.856122970581055,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "183zman",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 65.47646284103394,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "1ellis",
+      "urls_collected": 30,
+      "urls_stored": 30,
+      "ai_summaries": 0,
+      "duration": 64.69264388084412,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "1kSensei",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 0,
+      "duration": 64.1001501083374,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "206Derek",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 0,
+      "duration": 65.48112773895264,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "24",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 0,
+      "duration": 124.83866786956787,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "254Bodi",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 0,
+      "duration": 66.61584091186523,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "3ee",
+      "urls_collected": 27,
+      "urls_stored": 27,
+      "ai_summaries": 0,
+      "duration": 63.0655779838562,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "448Millionaire",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 69.22283792495728,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "4OUR",
+      "urls_collected": 34,
+      "urls_stored": 34,
+      "ai_summaries": 0,
+      "duration": 61.501548051834106,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "54 Ultra",
+      "urls_collected": 25,
+      "urls_stored": 25,
+      "ai_summaries": 0,
+      "duration": 64.60062789916992,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "5kJordn1",
+      "urls_collected": 28,
+      "urls_stored": 28,
+      "ai_summaries": 0,
+      "duration": 65.25119090080261,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "5kjordn",
+      "urls_collected": 27,
+      "urls_stored": 27,
+      "ai_summaries": 0,
+      "duration": 64.16069102287292,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "614Ase",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 63.250163078308105,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "6AM",
+      "urls_collected": 32,
+      "urls_stored": 32,
+      "ai_summaries": 0,
+      "duration": 62.66322302818298,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "6Jugg",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 61.91993498802185,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "99Hurts",
+      "urls_collected": 36,
+      "urls_stored": 36,
+      "ai_summaries": 0,
+      "duration": 64.8520450592041,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "9Jay",
+      "urls_collected": 37,
+      "urls_stored": 37,
+      "ai_summaries": 0,
+      "duration": 64.72111415863037,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "A G Cook",
+      "urls_collected": 23,
+      "urls_stored": 23,
+      "ai_summaries": 1,
+      "duration": 65.95254516601562,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "ADHD Productions",
+      "urls_collected": 30,
+      "urls_stored": 30,
+      "ai_summaries": 0,
+      "duration": 71.10750794410706,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "ALVY",
+      "urls_collected": 37,
+      "urls_stored": 37,
+      "ai_summaries": 0,
+      "duration": 63.817846059799194,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "ALyX",
+      "urls_collected": 28,
+      "urls_stored": 28,
+      "ai_summaries": 0,
+      "duration": 62.93281888961792,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "AR",
+      "urls_collected": 34,
+      "urls_stored": 34,
+      "ai_summaries": 0,
+      "duration": 64.2068600654602,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "ATL Jacob",
+      "urls_collected": 21,
+      "urls_stored": 21,
+      "ai_summaries": 1,
+      "duration": 65.26493096351624,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aaliya Willis",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 66.2079381942749,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aaron Dessner",
+      "urls_collected": 19,
+      "urls_stored": 19,
+      "ai_summaries": 1,
+      "duration": 67.64982604980469,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aaron Paris",
+      "urls_collected": 25,
+      "urls_stored": 25,
+      "ai_summaries": 1,
+      "duration": 66.10275983810425,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aaron Shadrow",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 1,
+      "duration": 67.18076395988464,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aasis Beats",
+      "urls_collected": 10,
+      "urls_stored": 10,
+      "ai_summaries": 0,
+      "duration": 68.17482590675354,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ace Charisma",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 0,
+      "duration": 67.08432006835938,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ace Mendoza",
+      "urls_collected": 34,
+      "urls_stored": 34,
+      "ai_summaries": 0,
+      "duration": 65.59484601020813,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Adam Krevlin",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 0,
+      "duration": 66.79520797729492,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Adam Yaron",
+      "urls_collected": 19,
+      "urls_stored": 19,
+      "ai_summaries": 0,
+      "duration": 64.64269995689392,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Adriatique",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 0,
+      "duration": 65.05377840995789,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aimonmyneck",
+      "urls_collected": 32,
+      "urls_stored": 32,
+      "ai_summaries": 0,
+      "duration": 64.88215804100037,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aji Suherri",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 0,
+      "duration": 66.24381685256958,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Akachi",
+      "urls_collected": 27,
+      "urls_stored": 27,
+      "ai_summaries": 0,
+      "duration": 66.7690360546112,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Al Shux",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 1,
+      "duration": 63.06681966781616,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Borel",
+      "urls_collected": 20,
+      "urls_stored": 20,
+      "ai_summaries": 0,
+      "duration": 66.16793894767761,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Farrar",
+      "urls_collected": 23,
+      "urls_stored": 23,
+      "ai_summaries": 1,
+      "duration": 64.65401005744934,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Goldblatt",
+      "urls_collected": 23,
+      "urls_stored": 23,
+      "ai_summaries": 2,
+      "duration": 67.32717490196228,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Karlsson",
+      "urls_collected": 25,
+      "urls_stored": 25,
+      "ai_summaries": 1,
+      "duration": 66.10276889801025,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex LeMirage",
+      "urls_collected": 16,
+      "urls_stored": 16,
+      "ai_summaries": 0,
+      "duration": 65.68813681602478,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Lustig",
+      "urls_collected": 27,
+      "urls_stored": 27,
+      "ai_summaries": 0,
+      "duration": 66.6489417552948,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Made This Beat",
+      "urls_collected": 25,
+      "urls_stored": 25,
+      "ai_summaries": 0,
+      "duration": 68.99192404747009,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alex Oso",
+      "urls_collected": 20,
+      "urls_stored": 20,
+      "ai_summaries": 0,
+      "duration": 66.32709503173828,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alexander 23",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 1,
+      "duration": 67.64822602272034,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alfredo Becerra",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 3,
+      "duration": 66.22752118110657,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Alison Goldfrapp",
+      "urls_collected": 17,
+      "urls_stored": 17,
+      "ai_summaries": 1,
+      "duration": 68.90923118591309,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Allen Ritter",
+      "urls_collected": 16,
+      "urls_stored": 16,
+      "ai_summaries": 1,
+      "duration": 66.55518007278442,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ammo",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 1,
+      "duration": 62.82866382598877,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Amos Pitsch",
+      "urls_collected": 37,
+      "urls_stored": 37,
+      "ai_summaries": 1,
+      "duration": 66.05525517463684,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Anderson East",
+      "urls_collected": 19,
+      "urls_stored": 19,
+      "ai_summaries": 0,
+      "duration": 67.22944903373718,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andre Harris",
+      "urls_collected": 17,
+      "urls_stored": 17,
+      "ai_summaries": 1,
+      "duration": 67.32052803039551,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andrew Baylis",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 0,
+      "duration": 67.18829894065857,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andrew Luce",
+      "urls_collected": 17,
+      "urls_stored": 17,
+      "ai_summaries": 0,
+      "duration": 66.57017779350281,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andrew Sarlo",
+      "urls_collected": 13,
+      "urls_stored": 13,
+      "ai_summaries": 1,
+      "duration": 67.65283465385437,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andrew Wells",
+      "urls_collected": 21,
+      "urls_stored": 21,
+      "ai_summaries": 0,
+      "duration": 68.19477128982544,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andr\u00e9 Santos",
+      "urls_collected": 29,
+      "urls_stored": 29,
+      "ai_summaries": 0,
+      "duration": 64.95562601089478,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andy D Park",
+      "urls_collected": 20,
+      "urls_stored": 20,
+      "ai_summaries": 0,
+      "duration": 66.77905416488647,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andy Sheridan",
+      "urls_collected": 21,
+      "urls_stored": 21,
+      "ai_summaries": 1,
+      "duration": 65.48690819740295,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Andy Wallace",
+      "urls_collected": 16,
+      "urls_stored": 16,
+      "ai_summaries": 0,
+      "duration": 66.12863826751709,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Angel Emoji",
+      "urls_collected": 29,
+      "urls_stored": 29,
+      "ai_summaries": 0,
+      "duration": 66.6740448474884,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Angel L\u00f3pez",
+      "urls_collected": 25,
+      "urls_stored": 25,
+      "ai_summaries": 0,
+      "duration": 62.984699010849,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Anoop DSouza",
+      "urls_collected": 19,
+      "urls_stored": 19,
+      "ai_summaries": 0,
+      "duration": 68.76381707191467,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Anthony Ferraro",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 1,
+      "duration": 66.20425915718079,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Antic\u00f8n",
+      "urls_collected": 33,
+      "urls_stored": 33,
+      "ai_summaries": 0,
+      "duration": 65.0635941028595,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Anton DeLost",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 1,
+      "duration": 67.27508926391602,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ape School",
+      "urls_collected": 37,
+      "urls_stored": 37,
+      "ai_summaries": 0,
+      "duration": 64.70206594467163,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Apex Martin",
+      "urls_collected": 21,
+      "urls_stored": 21,
+      "ai_summaries": 1,
+      "duration": 66.96121382713318,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ariana Grande",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 1,
+      "duration": 69.66099882125854,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Arlo Erwin",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 0,
+      "duration": 64.9809820652008,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Armenta",
+      "urls_collected": 30,
+      "urls_stored": 30,
+      "ai_summaries": 0,
+      "duration": 64.67243313789368,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aron Kobayashi Ritch",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 0,
+      "duration": 67.23245096206665,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aron Kobayashi-Ritch",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 0,
+      "duration": 67.40459489822388,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aron Rosing",
+      "urls_collected": 20,
+      "urls_stored": 20,
+      "ai_summaries": 0,
+      "duration": 63.33625912666321,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Artemas",
+      "urls_collected": 21,
+      "urls_stored": 21,
+      "ai_summaries": 2,
+      "duration": 66.60883903503418,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Asean Bwoy",
+      "urls_collected": 36,
+      "urls_stored": 36,
+      "ai_summaries": 0,
+      "duration": 67.24642205238342,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ash Travers",
+      "urls_collected": 28,
+      "urls_stored": 28,
+      "ai_summaries": 0,
+      "duration": 65.32622504234314,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aspasia",
+      "urls_collected": 29,
+      "urls_stored": 29,
+      "ai_summaries": 0,
+      "duration": 65.0823769569397,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Astro Producer",
+      "urls_collected": 14,
+      "urls_stored": 14,
+      "ai_summaries": 0,
+      "duration": 66.87283873558044,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Atake",
+      "urls_collected": 28,
+      "urls_stored": 28,
+      "ai_summaries": 0,
+      "duration": 61.78951811790466,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Audio Jacc",
+      "urls_collected": 35,
+      "urls_stored": 35,
+      "ai_summaries": 0,
+      "duration": 64.63400793075562,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Austin Durry",
+      "urls_collected": 23,
+      "urls_stored": 23,
+      "ai_summaries": 0,
+      "duration": 63.20617914199829,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Austin Shawn",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 4,
+      "duration": 65.63195586204529,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aver Ray",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 0,
+      "duration": 64.31886219978333,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aviator Keyyz",
+      "urls_collected": 23,
+      "urls_stored": 23,
+      "ai_summaries": 0,
+      "duration": 66.8571789264679,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Avo Producer",
+      "urls_collected": 15,
+      "urls_stored": 15,
+      "ai_summaries": 0,
+      "duration": 66.63224816322327,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "AyePhil",
+      "urls_collected": 31,
+      "urls_stored": 31,
+      "ai_summaries": 0,
+      "duration": 63.21945309638977,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Ayo Bleu",
+      "urls_collected": 20,
+      "urls_stored": 20,
+      "ai_summaries": 0,
+      "duration": 65.53430509567261,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "Aypebeatz",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 0,
+      "duration": 67.12747979164124,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "B Lewis",
+      "urls_collected": 26,
+      "urls_stored": 26,
+      "ai_summaries": 0,
+      "duration": 65.59533524513245,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "B100",
+      "urls_collected": 0,
+      "urls_stored": 0,
+      "ai_summaries": 0,
+      "duration": 63.13427782058716,
+      "errors": 0,
+      "status": "\u26a0\ufe0f No URLs"
+    },
+    {
+      "producer_name": "BBYKOBE",
+      "urls_collected": 28,
+      "urls_stored": 28,
+      "ai_summaries": 0,
+      "duration": 64.98143291473389,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "BJ Beatz",
+      "urls_collected": 24,
+      "urls_stored": 24,
+      "ai_summaries": 0,
+      "duration": 66.21330308914185,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "BJ Burton",
+      "urls_collected": 22,
+      "urls_stored": 22,
+      "ai_summaries": 1,
+      "duration": 65.612624168396,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "BLD",
+      "urls_collected": 30,
+      "urls_stored": 30,
+      "ai_summaries": 1,
+      "duration": 65.76071405410767,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "BNYX",
+      "urls_collected": 16,
+      "urls_stored": 16,
+      "ai_summaries": 1,
+      "duration": 64.86706304550171,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "BURNS",
+      "urls_collected": 32,
+      "urls_stored": 32,
+      "ai_summaries": 1,
+      "duration": 63.06543707847595,
+      "errors": 0,
+      "status": "\u2705 Success"
+    },
+    {
+      "producer_name": "BabyBoyWildn",
+      "urls_collected": 19,
+      "urls_stored": 19,
+      "ai_summaries": 0,
+      "duration": 64.84473514556885,
+      "errors": 0,
+      "status": "\u2705 Success"
+    }
+  ],
+  "errors": [],
+  "total_duration": 6726.259080886841,
+  "avg_per_producer": 67.26259080886841
+}

@@ -13,7 +13,7 @@ project_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(project_root))
 sys.path.insert(0, str(project_root / "src"))
 
-from src.credit_extraction.fixed_production_credit_aggregator import get_production_credits
+from phase2.extractors.fixed_production_credit_aggregator import get_production_credits
 from dotenv import load_dotenv
 
 # Load environment variables
@@ -62,7 +62,7 @@ def test_spotify_auth():
     print("🎯 Testing Spotify authentication...")
     
     try:
-        from src.scrapers.spotify_auth import get_authenticated_spotify_driver
+        from scrapers.spotify_auth import get_authenticated_spotify_driver
         
         print("   🔧 Getting authenticated driver...")
         driver = get_authenticated_spotify_driver()
@@ -106,7 +106,7 @@ def test_modern_spotify_scraper():
     print("🔍 Testing modern Spotify scraper...")
     
     try:
-        from src.credit_extraction.modern_spotify_scraper import get_modern_spotify_credits_authenticated
+        from phase2.extractors.modern_spotify_scraper import get_modern_spotify_credits_authenticated
         
         print("   🎼 Testing with Anti-Hero...")
         result = get_modern_spotify_credits_authenticated("Anti-Hero", "Taylor Swift")

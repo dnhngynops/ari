@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250801_012033",
+    "extraction_timestamp": "2025-08-01T01:21:17.651284",
+    "category": "Single Test",
+    "source_comment": "Viral 50 - Global (FIXED TEST)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Viral 50 - Global",
+    "spotify_playlist_id": "37i9dQZEVXbLiRSasKsNU9",
+    "url": "https://open.spotify.com/playlist/37i9dQZEVXbLiRSasKsNU9",
+    "category": "Single Test",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Terbuang Dalam Waktu",
+      "artist": "Barasuara",
+      "spotify_id": "top50_1_23563",
+      "spotify_uri": "spotify:track:top50_1_23563"
+    },
+    {
+      "position": 2,
+      "name": "Saiyaara (From \"Saiyaara\")",
+      "artist": "Tanishk Bagchi",
+      "spotify_id": "top50_2_91026",
+      "spotify_uri": "spotify:track:top50_2_91026"
+    },
+    {
+      "position": 3,
+      "name": "Punkrocker (feat. Iggy Pop)",
+      "artist": "Teddybears",
+      "spotify_id": "top50_3_96889",
+      "spotify_uri": "spotify:track:top50_3_96889"
+    },
+    {
+      "position": 4,
+      "name": "Golden",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_4_69752",
+      "spotify_uri": "spotify:track:top50_4_69752"
+    },
+    {
+      "position": 5,
+      "name": "Bir Çift Göz",
+      "artist": "Norm Ender",
+      "spotify_id": "top50_5_5227",
+      "spotify_uri": "spotify:track:top50_5_5227"
+    },
+    {
+      "position": 6,
+      "name": "Make Me Feel",
+      "artist": "oskar med k",
+      "spotify_id": "top50_6_24234",
+      "spotify_uri": "spotify:track:top50_6_24234"
+    },
+    {
+      "position": 7,
+      "name": "Tum Ho Toh (From \"Saiyaara\")",
+      "artist": "Vishal Mishra",
+      "spotify_id": "top50_7_59944",
+      "spotify_uri": "spotify:track:top50_7_59944"
+    },
+    {
+      "position": 8,
+      "name": "Mama, I'm Coming Home",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "top50_8_59990",
+      "spotify_uri": "spotify:track:top50_8_59990"
+    },
+    {
+      "position": 9,
+      "name": "JUMP",
+      "artist": "BLACKPINK",
+      "spotify_id": "top50_9_76373",
+      "spotify_uri": "spotify:track:top50_9_76373"
+    },
+    {
+      "position": 10,
+      "name": "Free",
+      "artist": "Rumi",
+      "spotify_id": "top50_10_97083",
+      "spotify_uri": "spotify:track:top50_10_97083"
+    },
+    {
+      "position": 11,
+      "name": "Barbaad (From \"Saiyaara\")",
+      "artist": "The Rish",
+      "spotify_id": "top50_11_43517",
+      "spotify_uri": "spotify:track:top50_11_43517"
+    },
+    {
+      "position": 12,
+      "name": "Dhun (From \"Saiyaara\")",
+      "artist": "Mithoon",
+      "spotify_id": "top50_12_28490",
+      "spotify_uri": "spotify:track:top50_12_28490"
+    },
+    {
+      "position": 13,
+      "name": "Soda Pop",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_13_73296",
+      "spotify_uri": "spotify:track:top50_13_73296"
+    },
+    {
+      "position": 14,
+      "name": "Your Idol",
+      "artist": "Saja Boys",
+      "spotify_id": "top50_14_90284",
+      "spotify_uri": "spotify:track:top50_14_90284"
+    },
+    {
+      "position": 15,
+      "name": "Charger",
+      "artist": "TRIANGLE DES BERMUDES",
+      "spotify_id": "top50_15_5221",
+      "spotify_uri": "spotify:track:top50_15_5221"
+    },
+    {
+      "position": 16,
+      "name": "Saiyaara Reprise - Female",
+      "artist": "Tanishk Bagchi",
+      "spotify_id": "top50_16_76928",
+      "spotify_uri": "spotify:track:top50_16_76928"
+    },
+    {
+      "position": 17,
+      "name": "DAISIES",
+      "artist": "Justin Bieber",
+      "spotify_id": "top50_17_91925",
+      "spotify_uri": "spotify:track:top50_17_91925"
+    },
+    {
+      "position": 18,
+      "name": "So Far So Fake",
+      "artist": "Pierce The Veil",
+      "spotify_id": "top50_18_6927",
+      "spotify_uri": "spotify:track:top50_18_6927"
+    },
+    {
+      "position": 19,
+      "name": "Sahiba",
+      "artist": "Aditya Rikhari",
+      "spotify_id": "top50_19_53012",
+      "spotify_uri": "spotify:track:top50_19_53012"
+    },
+    {
+      "position": 20,
+      "name": "No Broke Boys",
+      "artist": "Disco Lines",
+      "spotify_id": "top50_20_68580",
+      "spotify_uri": "spotify:track:top50_20_68580"
+    },
+    {
+      "position": 21,
+      "name": "Dreamer",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "top50_21_58988",
+      "spotify_uri": "spotify:track:top50_21_58988"
+    },
+    {
+      "position": 22,
+      "name": "Soleil Bleu",
+      "artist": "Bleu Soleil",
+      "spotify_id": "top50_22_75137",
+      "spotify_uri": "spotify:track:top50_22_75137"
+    },
+    {
+      "position": 23,
+      "name": "Close My Eyes Forever",
+      "artist": "Lita Ford",
+      "spotify_id": "top50_23_28328",
+      "spotify_uri": "spotify:track:top50_23_28328"
+    },
+    {
+      "position": 24,
+      "name": "Changes - 2013 Remaster",
+      "artist": "Black Sabbath",
+      "spotify_id": "top50_24_64156",
+      "spotify_uri": "spotify:track:top50_24_64156"
+    },
+    {
+      "position": 25,
+      "name": "No More Tears",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "top50_25_39284",
+      "spotify_uri": "spotify:track:top50_25_39284"
+    },
+    {
+      "position": 26,
+      "name": "poster boy",
+      "artist": "2hollis",
+      "spotify_id": "top50_26_62369",
+      "spotify_uri": "spotify:track:top50_26_62369"
+    },
+    {
+      "position": 27,
+      "name": "Chains & Whips",
+      "artist": "Clipse",
+      "spotify_id": "top50_27_61577",
+      "spotify_uri": "spotify:track:top50_27_61577"
+    },
+    {
+      "position": 28,
+      "name": "Barbaad Reprise - Female",
+      "artist": "The Rish",
+      "spotify_id": "top50_28_4805",
+      "spotify_uri": "spotify:track:top50_28_4805"
+    },
+    {
+      "position": 29,
+      "name": "Halo",
+      "artist": "Samurai Jay",
+      "spotify_id": "top50_29_63978",
+      "spotify_uri": "spotify:track:top50_29_63978"
+    },
+    {
+      "position": 30,
+      "name": "Humsafar (From \"Saiyaara\")",
+      "artist": "Sachet-Parampara",
+      "spotify_id": "top50_30_16135",
+      "spotify_uri": "spotify:track:top50_30_16135"
+    },
+    {
+      "position": 31,
+      "name": "What It Sounds Like",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_31_41051",
+      "spotify_uri": "spotify:track:top50_31_41051"
+    },
+    {
+      "position": 32,
+      "name": "Tu Misterioso Alguien",
+      "artist": "Miranda!",
+      "spotify_id": "top50_32_68026",
+      "spotify_uri": "spotify:track:top50_32_68026"
+    },
+    {
+      "position": 33,
+      "name": "Piano Tiles",
+      "artist": "armani west",
+      "spotify_id": "top50_33_80639",
+      "spotify_uri": "spotify:track:top50_33_80639"
+    },
+    {
+      "position": 34,
+      "name": "Keeps Me Sane",
+      "artist": "Tyler Nance",
+      "spotify_id": "top50_34_91894",
+      "spotify_uri": "spotify:track:top50_34_91894"
+    },
+    {
+      "position": 35,
+      "name": "How It’s Done",
+      "artist": "HUNTR/X",
+      "spotify_id": "top50_35_49878",
+      "spotify_uri": "spotify:track:top50_35_49878"
+    },
+    {
+      "position": 36,
+      "name": "革命道中 - On The Way",
+      "artist": "AiNA THE END",
+      "spotify_id": "top50_36_61954",
+      "spotify_uri": "spotify:track:top50_36_61954"
+    },
+    {
+      "position": 37,
+      "name": "おつかれSUMMER",
+      "artist": "HALCALI",
+      "spotify_id": "top50_37_81958",
+      "spotify_uri": "spotify:track:top50_37_81958"
+    },
+    {
+      "position": 38,
+      "name": "Victory Lap Four",
+      "artist": "Fred again..",
+      "spotify_id": "top50_38_70175",
+      "spotify_uri": "spotify:track:top50_38_70175"
+    },
+    {
+      "position": 39,
+      "name": "P.O.V.",
+      "artist": "Clipse",
+      "spotify_id": "top50_39_85035",
+      "spotify_uri": "spotify:track:top50_39_85035"
+    },
+    {
+      "position": 40,
+      "name": "Dream Come True",
+      "artist": "Freya Skye",
+      "spotify_id": "top50_40_98498",
+      "spotify_uri": "spotify:track:top50_40_98498"
+    },
+    {
+      "position": 41,
+      "name": "Crazy Train",
+      "artist": "Ozzy Osbourne",
+      "spotify_id": "top50_41_71160",
+      "spotify_uri": "spotify:track:top50_41_71160"
+    },
+    {
+      "position": 42,
+      "name": "Summer Uptown (feat. d4vd)",
+      "artist": "jasontheween",
+      "spotify_id": "top50_42_18942",
+      "spotify_uri": "spotify:track:top50_42_18942"
+    },
+    {
+      "position": 43,
+      "name": "Blow My High",
+      "artist": "Dee Mula",
+      "spotify_id": "top50_43_56046",
+      "spotify_uri": "spotify:track:top50_43_56046"
+    },
+    {
+      "position": 44,
+      "name": "Pancarona",
+      "artist": "Barasuara",
+      "spotify_id": "top50_44_62356",
+      "spotify_uri": "spotify:track:top50_44_62356"
+    },
+    {
+      "position": 45,
+      "name": "TAK TO LATA (feat. Tuszol)",
+      "artist": "Bungee",
+      "spotify_id": "top50_45_56436",
+      "spotify_uri": "spotify:track:top50_45_56436"
+    },
+    {
+      "position": 46,
+      "name": "GET NAKED",
+      "artist": "DC The Don",
+      "spotify_id": "top50_46_3087",
+      "spotify_uri": "spotify:track:top50_46_3087"
+    },
+    {
+      "position": 47,
+      "name": "Ehsaas",
+      "artist": "Faheem Abdullah",
+      "spotify_id": "top50_47_81204",
+      "spotify_uri": "spotify:track:top50_47_81204"
+    },
+    {
+      "position": 48,
+      "name": "Ma Tnsani (Yalla Habibi)",
+      "artist": "Vanco",
+      "spotify_id": "top50_48_41272",
+      "spotify_uri": "spotify:track:top50_48_41272"
+    },
+    {
+      "position": 49,
+      "name": "八方來財(Stacks from All Sides)",
+      "artist": "攬佬SKAI ISYOURGOD",
+      "spotify_id": "top50_49_62449",
+      "spotify_uri": "spotify:track:top50_49_62449"
+    },
+    {
+      "position": 50,
+      "name": "So Be It",
+      "artist": "Clipse",
+      "spotify_id": "top50_50_65425",
+      "spotify_uri": "spotify:track:top50_50_65425"
+    }
+  ]
+}

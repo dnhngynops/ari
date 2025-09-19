@@ -1,0 +1,28 @@
+{
+  "tracking_sessions": [
+    {
+      "timestamp": "2025-07-01T22:24:02.705664",
+      "analysis_summary": {
+        "total_shows": 24,
+        "total_recent_episodes": 100,
+        "total_content_hours": 146.57500000000002,
+        "saved_episodes_count": 0,
+        "current_status": "nothing_playing",
+        "top_publishers": {
+          "John Coogan & Jordi Hays": 1,
+          "Andreessen Horowitz": 1,
+          "Colossus | Investing & Business Podcasts": 1,
+          "BG2Pod": 1,
+          "Rina Ahluwalia": 1,
+          "Hubspot": 1,
+          "Cal Newport": 1,
+          "Andrew Schulz's Flagrant with Akaash Singh": 1,
+          "David Senra": 1,
+          "Jason Calacanis": 1
+        }
+      },
+      "session_file": "data/podcast_session_20250701_222408.json"
+    }
+  ],
+  "show_history": {}
+}

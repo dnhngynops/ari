@@ -12,7 +12,7 @@ project_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(project_root))
 sys.path.insert(0, str(project_root / "src"))
 
-from src.scrapers.spotify_auth import SpotifyAuthenticator
+from scrapers.spotify_auth import SpotifyAuthenticator
 from dotenv import load_dotenv
 
 # Load environment variables
@@ -58,7 +58,7 @@ def quick_auth_test():
         from selenium import webdriver
         print("✅ selenium imported")
         
-        from src.credit_extraction.modern_spotify_scraper import ModernSpotifyCreditsExtractor
+        from phase2.extractors.modern_spotify_scraper import ModernSpotifyCreditsExtractor
         print("✅ Modern scraper imported")
         
     except ImportError as e:

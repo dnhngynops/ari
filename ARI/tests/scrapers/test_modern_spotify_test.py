@@ -26,8 +26,8 @@ def test_modern_spotify_extractor():
     print("🧪 Testing Modern Spotify Credit Extractor...")
     
     try:
-        from src.credit_extraction.modern_spotify_scraper import get_modern_spotify_credits
-        from src.credit_extraction.fixed_production_credit_aggregator import ImprovedSpotifySearcher
+        from phase2.extractors.modern_spotify_scraper import get_modern_spotify_credits
+        from phase2.extractors.fixed_production_credit_aggregator import ImprovedSpotifySearcher
         
         # Create driver
         searcher = ImprovedSpotifySearcher()
@@ -105,8 +105,8 @@ def test_comparison_with_old_extractor():
     print("\n🧪 Comparing Modern vs Old Extractor Performance...")
     
     try:
-        from src.credit_extraction.modern_spotify_scraper import get_modern_spotify_credits
-        from src.credit_extraction.fixed_production_credit_aggregator import ImprovedSpotifySearcher
+        from phase2.extractors.modern_spotify_scraper import get_modern_spotify_credits
+        from phase2.extractors.fixed_production_credit_aggregator import ImprovedSpotifySearcher
         
         # Create driver
         searcher = ImprovedSpotifySearcher()

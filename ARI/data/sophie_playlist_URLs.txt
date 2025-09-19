@@ -1,0 +1,60 @@
+# ===================================================================
+# SOPHIE'S PLAYLIST COLLECTION - TWO WEEKS AGO DATA
+# ===================================================================
+# Format: One URL per line, organized by folder structure
+# Use # for comments, remove # to activate URLs for scraping
+# 
+# SOURCE: Sophie's saved playlists from 2 weeks ago
+# PURPOSE: Capture historical playlist state for time-series analysis
+# INSTRUCTIONS: Replace SOPHIE_URL_HERE placeholders with actual URLs
+# ===================================================================
+
+# ===================================================================
+# 🎤 RAP FOLDER (ordered as they appear in your Spotify)
+# ===================================================================
+https://open.spotify.com/playlist/29I5kjuGXummqIJr7QkDrc # Get Turnt (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/3xsZYfA1visrChQuJ0ePsj # Hot Rhythmic (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/3H4U33PMfLmOhDJQeuerqq # Most Necessary (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/2D6udXXoCWlBFGjXlnRDGd # No Cap (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/6lZIknx3omczEUJTZS8gry # Out the Mud (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/3l2lv448eEBwLMvBoc4izB # Rap Caviar (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/2O6lXy9w9hFhBVNOvjT0RU # Signed XOXO (Sophie's version from 2 weeks ago)
+
+# ===================================================================
+# 📊 CHARTS FOLDER (ordered as they appear in your Spotify)
+# ===================================================================
+https://open.spotify.com/playlist/0Ucgkutib9sM1vkA04wayj # Billboard Hot 100 (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/44M2g1aDTReH2UKIryPS5G # Todays Top Hits (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/3W4dZbd6F9euF34QZS4KIg # Top 50 - Global (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/0sj0EeU95QaUHLlS4H1wRC # Top 50 - USA (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/46Qf5zqw03NWZc84SMEQNi # Viral 50 - Global (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/1uWNkJhLx2ps4QsP0Gx7Cb # Viral 50 - USA (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/4WYIkGDsXIh5D0cqgpipNf # Viral Hits (Sophie's version from 2 weeks ago)
+
+# ===================================================================
+# 🌟 NEW MUSIC FRIDAY & MORE FOLDER (ordered as they appear in your Spotify)
+# ===================================================================
+https://open.spotify.com/playlist/2m6QIoE3F5BVgGvdIgUcCE # New Music Friday (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/5xcLw5R9BIGzjvL8JKUtPr # New Noise (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/5p005OE6z1k9tqmBZ9VGiv # Pop Rising (Sophie's version from 2 weeks ago)
+
+# ===================================================================
+# 🎵 OTHER GENRES (KEEPING FOR REFERENCE)
+# ===================================================================
+# 🤠 COUNTRY (ordered as they appear in your Spotify)
+https://open.spotify.com/playlist/3DH9Yq0NxsEKSQfc4HFNJc # Hot Country (Sophie's version from 2 weeks ago)
+https://open.spotify.com/playlist/56HKmFce2gJU6ldWuskyKT # New Boots (Sophie's version from 2 weeks ago)
+
+# 🎵 POP (removed duplicate Pop Rising - now in New Music section above)
+
+# ===================================================================
+# 📊 SCRAPING STRATEGY FOR SOPHIE'S DATA
+# ===================================================================
+# This file captures the playlist state from 2 weeks ago
+# After scraping this data, we'll have historical time-series data
+# 
+# Next steps:
+# 1. Replace all SOPHIE_URL_HERE with actual URLs from Sophie
+# 2. Run Phase 1 with: --file data/sophie_playlist_URLs.txt
+# 3. Switch back to curated_playlists_corrected.txt for current data
+# =================================================================== 

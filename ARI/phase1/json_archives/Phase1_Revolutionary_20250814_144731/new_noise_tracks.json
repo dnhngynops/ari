@@ -1,0 +1,727 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250814_144731",
+    "extraction_timestamp": "2025-08-14T15:02:13.204049",
+    "category": "NEW MUSIC FRIDAY & MORE FOLDER - EDITORIAL URLS",
+    "source_comment": "New Noise (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "New Noise",
+    "spotify_playlist_id": "37i9dQZF1DWT2jS7NwYPVI",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DWT2jS7NwYPVI",
+    "category": "NEW MUSIC FRIDAY & MORE FOLDER - EDITORIAL URLS",
+    "total_tracks": 101,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Don't Fight",
+      "artist": "Pinkshift",
+      "spotify_id": "77uOIGBiWfd5dr88Y6QcIn",
+      "spotify_uri": "spotify:track:77uOIGBiWfd5dr88Y6QcIn"
+    },
+    {
+      "position": 2,
+      "name": "I Knew We'd Talk About It One Day",
+      "artist": "Humour",
+      "spotify_id": "3AxjULNCddkepJGc3tUQM1",
+      "spotify_uri": "spotify:track:3AxjULNCddkepJGc3tUQM1"
+    },
+    {
+      "position": 3,
+      "name": "OK OK OK OK",
+      "artist": "Colony House",
+      "spotify_id": "1emDypCBCdJmAwLWpbYVBE",
+      "spotify_uri": "spotify:track:1emDypCBCdJmAwLWpbYVBE"
+    },
+    {
+      "position": 4,
+      "name": "Toyota Camry",
+      "artist": "Radio Free Alice",
+      "spotify_id": "7xAgpLgXL0Hi1q2pW48zNa",
+      "spotify_uri": "spotify:track:7xAgpLgXL0Hi1q2pW48zNa"
+    },
+    {
+      "position": 5,
+      "name": "Goldmine",
+      "artist": "chokecherry",
+      "spotify_id": "7JpyHk0znA1e34QCpjIoB4",
+      "spotify_uri": "spotify:track:7JpyHk0znA1e34QCpjIoB4"
+    },
+    {
+      "position": 6,
+      "name": "S.T. Tilted",
+      "artist": "Wombo",
+      "spotify_id": "07RfKPV16jahiYW3FKuL2K",
+      "spotify_uri": "spotify:track:07RfKPV16jahiYW3FKuL2K"
+    },
+    {
+      "position": 7,
+      "name": "Iron Wine",
+      "artist": "Teethe",
+      "spotify_id": "1ukTxyB0zGtrgsUqkR6yZp",
+      "spotify_uri": "spotify:track:1ukTxyB0zGtrgsUqkR6yZp"
+    },
+    {
+      "position": 8,
+      "name": "Wide Awake",
+      "artist": "Rocket",
+      "spotify_id": "5WneCWDtmaE9LDKxwqEeMD",
+      "spotify_uri": "spotify:track:5WneCWDtmaE9LDKxwqEeMD"
+    },
+    {
+      "position": 9,
+      "name": "Mint",
+      "artist": "Drumfish",
+      "spotify_id": "2KHCWfzscQH15hCiLMpaCi",
+      "spotify_uri": "spotify:track:2KHCWfzscQH15hCiLMpaCi"
+    },
+    {
+      "position": 10,
+      "name": "Roobosh",
+      "artist": "NewDad",
+      "spotify_id": "4SGcQ6xwzsSPhugTOgcp7n",
+      "spotify_uri": "spotify:track:4SGcQ6xwzsSPhugTOgcp7n"
+    },
+    {
+      "position": 11,
+      "name": "Drunk Surfer",
+      "artist": "Westside Cowboy",
+      "spotify_id": "2OLM7e95IViS4hd26Rc0au",
+      "spotify_uri": "spotify:track:2OLM7e95IViS4hd26Rc0au"
+    },
+    {
+      "position": 12,
+      "name": "3AM",
+      "artist": "sleepazoid",
+      "spotify_id": "4luxOEfutsNhpklD0kox93",
+      "spotify_uri": "spotify:track:4luxOEfutsNhpklD0kox93"
+    },
+    {
+      "position": 13,
+      "name": "Palindrome",
+      "artist": "Flawed Mangoes",
+      "spotify_id": "21lWTLhV6ZJMSbrBb2jPfi",
+      "spotify_uri": "spotify:track:21lWTLhV6ZJMSbrBb2jPfi"
+    },
+    {
+      "position": 14,
+      "name": "Blink",
+      "artist": "White Reaper",
+      "spotify_id": "1fbhrJRDXKc061kMZpaVMp",
+      "spotify_uri": "spotify:track:1fbhrJRDXKc061kMZpaVMp"
+    },
+    {
+      "position": 15,
+      "name": "Setting Sun",
+      "artist": "Post Animal",
+      "spotify_id": "4bUHiFK6oq9Io4fAZPWSwW",
+      "spotify_uri": "spotify:track:4bUHiFK6oq9Io4fAZPWSwW"
+    },
+    {
+      "position": 16,
+      "name": "Jetpack",
+      "artist": "Fleshwater",
+      "spotify_id": "11T2QXI2x5pD4CU6TxBaFn",
+      "spotify_uri": "spotify:track:11T2QXI2x5pD4CU6TxBaFn"
+    },
+    {
+      "position": 17,
+      "name": "Ur A Rat",
+      "artist": "WAAX",
+      "spotify_id": "63n0N10n1XYQTMCka3yqtE",
+      "spotify_uri": "spotify:track:63n0N10n1XYQTMCka3yqtE"
+    },
+    {
+      "position": 18,
+      "name": "TWO OF US",
+      "artist": "BEAUTY SCHOOL DROPOUT",
+      "spotify_id": "1z56koZ21JyNIdgUJBXBCd",
+      "spotify_uri": "spotify:track:1z56koZ21JyNIdgUJBXBCd"
+    },
+    {
+      "position": 19,
+      "name": "Pray To That",
+      "artist": "Fat Dog",
+      "spotify_id": "00FPHiKX0CAJ767v58xmhO",
+      "spotify_uri": "spotify:track:00FPHiKX0CAJ767v58xmhO"
+    },
+    {
+      "position": 20,
+      "name": "Flowers & Dirt",
+      "artist": "ALEXSUCKS",
+      "spotify_id": "0mnUcuIMHiKQyHkkNNeKRr",
+      "spotify_uri": "spotify:track:0mnUcuIMHiKQyHkkNNeKRr"
+    },
+    {
+      "position": 21,
+      "name": "Known Better",
+      "artist": "Emi Grace",
+      "spotify_id": "6ug40pJYvZ5jitCcNN4tOh",
+      "spotify_uri": "spotify:track:6ug40pJYvZ5jitCcNN4tOh"
+    },
+    {
+      "position": 22,
+      "name": "Quiet Life",
+      "artist": "shame",
+      "spotify_id": "1G0f99jVblkI1pK8uba38S",
+      "spotify_uri": "spotify:track:1G0f99jVblkI1pK8uba38S"
+    },
+    {
+      "position": 23,
+      "name": "Buckwild",
+      "artist": "Anamanaguchi",
+      "spotify_id": "1kZPSulbpNMcEO7B3Ag1XI",
+      "spotify_uri": "spotify:track:1kZPSulbpNMcEO7B3Ag1XI"
+    },
+    {
+      "position": 24,
+      "name": "Goodnight",
+      "artist": "Florence Road",
+      "spotify_id": "4mYALBEaw2EEyuxJ2PhYwG",
+      "spotify_uri": "spotify:track:4mYALBEaw2EEyuxJ2PhYwG"
+    },
+    {
+      "position": 25,
+      "name": "Hands",
+      "artist": "Keo",
+      "spotify_id": "5ZUlQwfPA1vKUsV70eiUyu",
+      "spotify_uri": "spotify:track:5ZUlQwfPA1vKUsV70eiUyu"
+    },
+    {
+      "position": 26,
+      "name": "Sick Little Star",
+      "artist": "Noelle Sucks",
+      "spotify_id": "1uWpK1MUeMEKA77lyZM4tG",
+      "spotify_uri": "spotify:track:1uWpK1MUeMEKA77lyZM4tG"
+    },
+    {
+      "position": 27,
+      "name": "Last Few Parties",
+      "artist": "Alien Boy",
+      "spotify_id": "55wfUUF4RMvbZg98dSl9oH",
+      "spotify_uri": "spotify:track:55wfUUF4RMvbZg98dSl9oH"
+    },
+    {
+      "position": 28,
+      "name": "Plastic",
+      "artist": "Upchuck",
+      "spotify_id": "4RMGY1W4sG2a3Ds4Bmyqta",
+      "spotify_uri": "spotify:track:4RMGY1W4sG2a3Ds4Bmyqta"
+    },
+    {
+      "position": 29,
+      "name": "forever [Feat. I DONT KNOW HOW BUT THEY FOUND ME]",
+      "artist": "DE'WAYNE",
+      "spotify_id": "5zQrhijrekxsDuAYzxpU0B",
+      "spotify_uri": "spotify:track:5zQrhijrekxsDuAYzxpU0B"
+    },
+    {
+      "position": 30,
+      "name": "SELF IMMOLATION",
+      "artist": "grandson",
+      "spotify_id": "0YGX5dJImOOEy8zXYLMMIE",
+      "spotify_uri": "spotify:track:0YGX5dJImOOEy8zXYLMMIE"
+    },
+    {
+      "position": 31,
+      "name": "RAGE",
+      "artist": "PRESIDENT",
+      "spotify_id": "3wtmfJg7Y59193gisXjdmR",
+      "spotify_uri": "spotify:track:3wtmfJg7Y59193gisXjdmR"
+    },
+    {
+      "position": 32,
+      "name": "commie bf",
+      "artist": "forty winks",
+      "spotify_id": "6VzVGLayXIMDwvlsHjfRlc",
+      "spotify_uri": "spotify:track:6VzVGLayXIMDwvlsHjfRlc"
+    },
+    {
+      "position": 33,
+      "name": "Pretty",
+      "artist": "NewDad",
+      "spotify_id": "5BvulJDF5EpO5Yjs3bpjEd",
+      "spotify_uri": "spotify:track:5BvulJDF5EpO5Yjs3bpjEd"
+    },
+    {
+      "position": 34,
+      "name": "Sinking Feeling",
+      "artist": "LEAP",
+      "spotify_id": "3lTj6VhUedrKhpCsw5Rnbb",
+      "spotify_uri": "spotify:track:3lTj6VhUedrKhpCsw5Rnbb"
+    },
+    {
+      "position": 35,
+      "name": "N.O.V.A",
+      "artist": "Nova Twins",
+      "spotify_id": "7u2yyIyLLMGyAuFrAHRbm6",
+      "spotify_uri": "spotify:track:7u2yyIyLLMGyAuFrAHRbm6"
+    },
+    {
+      "position": 36,
+      "name": "Destroy The Power",
+      "artist": "Daron Malakian and Scars On Broadway",
+      "spotify_id": "4s8upM2Zqw0vLDOPWzP6VK",
+      "spotify_uri": "spotify:track:4s8upM2Zqw0vLDOPWzP6VK"
+    },
+    {
+      "position": 37,
+      "name": "Russian Roulette",
+      "artist": "NO CIGAR",
+      "spotify_id": "15FlGj5TdFqPgKFwEnKDOm",
+      "spotify_uri": "spotify:track:15FlGj5TdFqPgKFwEnKDOm"
+    },
+    {
+      "position": 38,
+      "name": "day 2",
+      "artist": "late night drive home",
+      "spotify_id": "5jbEiTzyeMlZsEJKwDH4UH",
+      "spotify_uri": "spotify:track:5jbEiTzyeMlZsEJKwDH4UH"
+    },
+    {
+      "position": 39,
+      "name": "SPIRALLING",
+      "artist": "Sofia and the Antoinettes",
+      "spotify_id": "4HNn8txPba0KsEND4YWhhG",
+      "spotify_uri": "spotify:track:4HNn8txPba0KsEND4YWhhG"
+    },
+    {
+      "position": 40,
+      "name": "Tell Me Everything's Alright",
+      "artist": "HotWax",
+      "spotify_id": "7pv2gqZ88U8ruKVIJs8Vsu",
+      "spotify_uri": "spotify:track:7pv2gqZ88U8ruKVIJs8Vsu"
+    },
+    {
+      "position": 41,
+      "name": "Incline (feat. Nova Twins, Pink Siifu & Yung Skrrt)",
+      "artist": "Ho99o9",
+      "spotify_id": "6QnlhyJkaLpxEslu7sB5el",
+      "spotify_uri": "spotify:track:6QnlhyJkaLpxEslu7sB5el"
+    },
+    {
+      "position": 42,
+      "name": "Disease",
+      "artist": "LYELL",
+      "spotify_id": "6zSK9OvjV6LLkx2u07HCta",
+      "spotify_uri": "spotify:track:6zSK9OvjV6LLkx2u07HCta"
+    },
+    {
+      "position": 43,
+      "name": "Ain’t For The Faint",
+      "artist": "Skegss",
+      "spotify_id": "6SQuxwoBbp8DlAUStjJ5vB",
+      "spotify_uri": "spotify:track:6SQuxwoBbp8DlAUStjJ5vB"
+    },
+    {
+      "position": 44,
+      "name": "Sooner",
+      "artist": "Soft Bait",
+      "spotify_id": "38dPK19fxdAvEDOICBRdEq",
+      "spotify_uri": "spotify:track:38dPK19fxdAvEDOICBRdEq"
+    },
+    {
+      "position": 45,
+      "name": "Descartes",
+      "artist": "SPRINTS",
+      "spotify_id": "0HpsLzj1SxnH06maB3eVHD",
+      "spotify_uri": "spotify:track:0HpsLzj1SxnH06maB3eVHD"
+    },
+    {
+      "position": 46,
+      "name": "Harley",
+      "artist": "Master Peace",
+      "spotify_id": "35hgaNam8alvYUy7FHBAJl",
+      "spotify_uri": "spotify:track:35hgaNam8alvYUy7FHBAJl"
+    },
+    {
+      "position": 47,
+      "name": "[REDACTED]",
+      "artist": "MAY-A",
+      "spotify_id": "6BNaYgSwdHidtDzOuVH5qS",
+      "spotify_uri": "spotify:track:6BNaYgSwdHidtDzOuVH5qS"
+    },
+    {
+      "position": 48,
+      "name": "Drift",
+      "artist": "Silverdeer",
+      "spotify_id": "0nF85GFq7dPC56E7fVKoW9",
+      "spotify_uri": "spotify:track:0nF85GFq7dPC56E7fVKoW9"
+    },
+    {
+      "position": 49,
+      "name": "LOOK OUT FOR ME",
+      "artist": "Turnstile",
+      "spotify_id": "3gX1APRlWGUJF9DIYdD1gx",
+      "spotify_uri": "spotify:track:3gX1APRlWGUJF9DIYdD1gx"
+    },
+    {
+      "position": 50,
+      "name": "I Need More Than This",
+      "artist": "House of Protection",
+      "spotify_id": "7FuMZziPlSqJciQkOJOUil",
+      "spotify_uri": "spotify:track:7FuMZziPlSqJciQkOJOUil"
+    },
+    {
+      "position": 51,
+      "name": "Fixer Upper",
+      "artist": "Pacifica",
+      "spotify_id": "30ll5dE3nbAHFwaCRK5Ajj",
+      "spotify_uri": "spotify:track:30ll5dE3nbAHFwaCRK5Ajj"
+    },
+    {
+      "position": 52,
+      "name": "FUZZY",
+      "artist": "ivri",
+      "spotify_id": "1IiYgvdDQG43aofgWbjd55",
+      "spotify_uri": "spotify:track:1IiYgvdDQG43aofgWbjd55"
+    },
+    {
+      "position": 53,
+      "name": "Call U Back",
+      "artist": "TTSSFU",
+      "spotify_id": "47HdXfgydiy53cEiD6lhU5",
+      "spotify_uri": "spotify:track:47HdXfgydiy53cEiD6lhU5"
+    },
+    {
+      "position": 54,
+      "name": "Sick Of Being Down",
+      "artist": "Dinosaur Pile-Up",
+      "spotify_id": "6S33PGYHXqJQY5pSrdJsUP",
+      "spotify_uri": "spotify:track:6S33PGYHXqJQY5pSrdJsUP"
+    },
+    {
+      "position": 55,
+      "name": "Island in the Sun (feat. Cory Castro of Free Throw)",
+      "artist": "Hot Mulligan",
+      "spotify_id": "7LDwaLHxFXW0kVyHKMJAaE",
+      "spotify_uri": "spotify:track:7LDwaLHxFXW0kVyHKMJAaE"
+    },
+    {
+      "position": 56,
+      "name": "COME DOWN",
+      "artist": "Kami Kehoe",
+      "spotify_id": "0IXWkoWtWMuVaiOMI2ahQL",
+      "spotify_uri": "spotify:track:0IXWkoWtWMuVaiOMI2ahQL"
+    },
+    {
+      "position": 57,
+      "name": "The Rope",
+      "artist": "Wunderhorse",
+      "spotify_id": "6HYHIPcS5U0PLhD6u43MRX",
+      "spotify_uri": "spotify:track:6HYHIPcS5U0PLhD6u43MRX"
+    },
+    {
+      "position": 58,
+      "name": "Scorching Heat",
+      "artist": "Radium Dolls",
+      "spotify_id": "0VNlrimGojC31fEX3c7T78",
+      "spotify_uri": "spotify:track:0VNlrimGojC31fEX3c7T78"
+    },
+    {
+      "position": 59,
+      "name": "Wake Me Up",
+      "artist": "The Amazons",
+      "spotify_id": "1tenXdRDmbXA1spfbDSxmc",
+      "spotify_uri": "spotify:track:1tenXdRDmbXA1spfbDSxmc"
+    },
+    {
+      "position": 60,
+      "name": "Break Right",
+      "artist": "Hotline TNT",
+      "spotify_id": "1orNLulzsRmGur5fwQuBfZ",
+      "spotify_uri": "spotify:track:1orNLulzsRmGur5fwQuBfZ"
+    },
+    {
+      "position": 61,
+      "name": "I Can Be Your Dog",
+      "artist": "Edgehill",
+      "spotify_id": "7lS2lifxTyvxSlylIvriHc",
+      "spotify_uri": "spotify:track:7lS2lifxTyvxSlylIvriHc"
+    },
+    {
+      "position": 62,
+      "name": "Got It",
+      "artist": "Girl Tones",
+      "spotify_id": "4VKeChNAejk7FBNtdaFQ08",
+      "spotify_uri": "spotify:track:4VKeChNAejk7FBNtdaFQ08"
+    },
+    {
+      "position": 63,
+      "name": "Downfall",
+      "artist": "Return to Dust",
+      "spotify_id": "3NIZJf93nvYJO1FxRSbnt3",
+      "spotify_uri": "spotify:track:3NIZJf93nvYJO1FxRSbnt3"
+    },
+    {
+      "position": 64,
+      "name": "Waste Me",
+      "artist": "Smut",
+      "spotify_id": "0fBqTmHsozBuUtpc21JMny",
+      "spotify_uri": "spotify:track:0fBqTmHsozBuUtpc21JMny"
+    },
+    {
+      "position": 65,
+      "name": "Good Faith",
+      "artist": "Secret World",
+      "spotify_id": "1NV0fGwihsbQHfmsEiXhYk",
+      "spotify_uri": "spotify:track:1NV0fGwihsbQHfmsEiXhYk"
+    },
+    {
+      "position": 66,
+      "name": "PRYOR",
+      "artist": "Mind’s Eye",
+      "spotify_id": "4siDU4W44STNpYJYCxSVrH",
+      "spotify_uri": "spotify:track:4siDU4W44STNpYJYCxSVrH"
+    },
+    {
+      "position": 67,
+      "name": "Sarah Tonin",
+      "artist": "Sikarus",
+      "spotify_id": "2V4Y1NZ4gdCrnS8QS52Ood",
+      "spotify_uri": "spotify:track:2V4Y1NZ4gdCrnS8QS52Ood"
+    },
+    {
+      "position": 68,
+      "name": "One Hand Clap",
+      "artist": "DUUNES",
+      "spotify_id": "3MDnJMoPWQisY5KOQYb9uw",
+      "spotify_uri": "spotify:track:3MDnJMoPWQisY5KOQYb9uw"
+    },
+    {
+      "position": 69,
+      "name": "Forgotten Token",
+      "artist": "Upchuck",
+      "spotify_id": "0SaFJ21gDyyTrEsHGgJr5d",
+      "spotify_uri": "spotify:track:0SaFJ21gDyyTrEsHGgJr5d"
+    },
+    {
+      "position": 70,
+      "name": "No Such Time",
+      "artist": "The Southern River Band",
+      "spotify_id": "2IrrF2MzBtghfx3UVyYw44",
+      "spotify_uri": "spotify:track:2IrrF2MzBtghfx3UVyYw44"
+    },
+    {
+      "position": 71,
+      "name": "I felt all there is to feel",
+      "artist": "Pabst",
+      "spotify_id": "4uYdwdPQQqgIdsWY43UV3o",
+      "spotify_uri": "spotify:track:4uYdwdPQQqgIdsWY43UV3o"
+    },
+    {
+      "position": 72,
+      "name": "Rage",
+      "artist": "SPRINTS",
+      "spotify_id": "0ov0K1QzGzFyKo268FKGk1",
+      "spotify_uri": "spotify:track:0ov0K1QzGzFyKo268FKGk1"
+    },
+    {
+      "position": 73,
+      "name": "Electric Flower",
+      "artist": "Miles Kane",
+      "spotify_id": "6xDjsLFsSwyLYHhURc3UWs",
+      "spotify_uri": "spotify:track:6xDjsLFsSwyLYHhURc3UWs"
+    },
+    {
+      "position": 74,
+      "name": "if i had a gun",
+      "artist": "EKKSTACY",
+      "spotify_id": "4rYoirkxujHEP1hhKZcMrl",
+      "spotify_uri": "spotify:track:4rYoirkxujHEP1hhKZcMrl"
+    },
+    {
+      "position": 75,
+      "name": "At My Funeral",
+      "artist": "Spiritual Cramp",
+      "spotify_id": "6nAxsEyZ0vqBD20pxekiM6",
+      "spotify_uri": "spotify:track:6nAxsEyZ0vqBD20pxekiM6"
+    },
+    {
+      "position": 76,
+      "name": "Guilt Trip",
+      "artist": "The Reytons",
+      "spotify_id": "57NzBTMEV8fY1woLsZ6Tkz",
+      "spotify_uri": "spotify:track:57NzBTMEV8fY1woLsZ6Tkz"
+    },
+    {
+      "position": 77,
+      "name": "It's All About the Music",
+      "artist": "Bee Bee Sea",
+      "spotify_id": "6jFHZR2lqHhpZifGgIhVtQ",
+      "spotify_uri": "spotify:track:6jFHZR2lqHhpZifGgIhVtQ"
+    },
+    {
+      "position": 78,
+      "name": "In Your Arms",
+      "artist": "Bleach Lab",
+      "spotify_id": "1sNbtJZqwx0G32wxWT0uvA",
+      "spotify_uri": "spotify:track:1sNbtJZqwx0G32wxWT0uvA"
+    },
+    {
+      "position": 79,
+      "name": "Justin's Headed Out",
+      "artist": "mercury",
+      "spotify_id": "54XAYy0CyIqFhoOpkmDvXT",
+      "spotify_uri": "spotify:track:54XAYy0CyIqFhoOpkmDvXT"
+    },
+    {
+      "position": 80,
+      "name": "bus stop",
+      "artist": "The Empty Threats",
+      "spotify_id": "4JjJoKsFOtR9rvaYMzVXW8",
+      "spotify_uri": "spotify:track:4JjJoKsFOtR9rvaYMzVXW8"
+    },
+    {
+      "position": 81,
+      "name": "Doubletake",
+      "artist": "Edgehill",
+      "spotify_id": "2JWH9ySQqI9nlebrYKFsiI",
+      "spotify_uri": "spotify:track:2JWH9ySQqI9nlebrYKFsiI"
+    },
+    {
+      "position": 82,
+      "name": "Pockets",
+      "artist": "Panic Shack",
+      "spotify_id": "1VYap9Sh9DJCBLJyXlKCPv",
+      "spotify_uri": "spotify:track:1VYap9Sh9DJCBLJyXlKCPv"
+    },
+    {
+      "position": 83,
+      "name": "Bully",
+      "artist": "DURRY",
+      "spotify_id": "4REqEEHtBfgkeBTOhA2HdU",
+      "spotify_uri": "spotify:track:4REqEEHtBfgkeBTOhA2HdU"
+    },
+    {
+      "position": 84,
+      "name": "Guillotine",
+      "artist": "OH! Daisy",
+      "spotify_id": "6FrJGY0a8kl6kx3k3P03Y2",
+      "spotify_uri": "spotify:track:6FrJGY0a8kl6kx3k3P03Y2"
+    },
+    {
+      "position": 85,
+      "name": "Piano Plays Hubbub",
+      "artist": "WOOED",
+      "spotify_id": "0IsFWB50WsHqRx9W4xZ6vy",
+      "spotify_uri": "spotify:track:0IsFWB50WsHqRx9W4xZ6vy"
+    },
+    {
+      "position": 86,
+      "name": "Bouncing in Blue",
+      "artist": "Pile",
+      "spotify_id": "46XujpPTOFee7OygcdbwRr",
+      "spotify_uri": "spotify:track:46XujpPTOFee7OygcdbwRr"
+    },
+    {
+      "position": 87,
+      "name": "fully clothed men",
+      "artist": "murdermart",
+      "spotify_id": "7eP6uSoUz9QNxtr1R21Vw7",
+      "spotify_uri": "spotify:track:7eP6uSoUz9QNxtr1R21Vw7"
+    },
+    {
+      "position": 88,
+      "name": "Take Your Time",
+      "artist": "The Journey Back",
+      "spotify_id": "0LjCopClLqBFhnmGvQS1rS",
+      "spotify_uri": "spotify:track:0LjCopClLqBFhnmGvQS1rS"
+    },
+    {
+      "position": 89,
+      "name": "149",
+      "artist": "HighSchool",
+      "spotify_id": "2IuIgcXrJoxcJwgOIA57cY",
+      "spotify_uri": "spotify:track:2IuIgcXrJoxcJwgOIA57cY"
+    },
+    {
+      "position": 90,
+      "name": "Naive",
+      "artist": "Softcult",
+      "spotify_id": "6q2Gzh3yVPq8dtZbudMFJO",
+      "spotify_uri": "spotify:track:6q2Gzh3yVPq8dtZbudMFJO"
+    },
+    {
+      "position": 91,
+      "name": "Pick Up That Knife",
+      "artist": "Wednesday",
+      "spotify_id": "5ZcOoawIU0JU1se1prra62",
+      "spotify_uri": "spotify:track:5ZcOoawIU0JU1se1prra62"
+    },
+    {
+      "position": 92,
+      "name": "Creation",
+      "artist": "9Million",
+      "spotify_id": "4yQDfit7cyM0WXwWOQdka6",
+      "spotify_uri": "spotify:track:4yQDfit7cyM0WXwWOQdka6"
+    },
+    {
+      "position": 93,
+      "name": "Bleed",
+      "artist": "Keyawna Nikole",
+      "spotify_id": "4U0yFMPR9ibgt92xZxCt79",
+      "spotify_uri": "spotify:track:4U0yFMPR9ibgt92xZxCt79"
+    },
+    {
+      "position": 94,
+      "name": "No Good For People",
+      "artist": "Jehnny Beth",
+      "spotify_id": "2uhoiTvEQ7pZEBQMIz8LTn",
+      "spotify_uri": "spotify:track:2uhoiTvEQ7pZEBQMIz8LTn"
+    },
+    {
+      "position": 95,
+      "name": "Inside",
+      "artist": "Loveth Besamoh",
+      "spotify_id": "18RVwkWFeF6HttkCGnjIop",
+      "spotify_uri": "spotify:track:18RVwkWFeF6HttkCGnjIop"
+    },
+    {
+      "position": 96,
+      "name": "Gimme Danger",
+      "artist": "Paul Banks",
+      "spotify_id": "4LxBur43eJPy6s6dY2JE9I",
+      "spotify_uri": "spotify:track:4LxBur43eJPy6s6dY2JE9I"
+    },
+    {
+      "position": 97,
+      "name": "Burn Me With A Bible",
+      "artist": "VIOLENT VIRA",
+      "spotify_id": "14axJIbe94zBTuMQAmS873",
+      "spotify_uri": "spotify:track:14axJIbe94zBTuMQAmS873"
+    },
+    {
+      "position": 98,
+      "name": "Honestly",
+      "artist": "White Reaper",
+      "spotify_id": "3GZwRP4WxeKomaDxggYmru",
+      "spotify_uri": "spotify:track:3GZwRP4WxeKomaDxggYmru"
+    },
+    {
+      "position": 99,
+      "name": "Star Child",
+      "artist": "The Smith Street Band",
+      "spotify_id": "1WxWi7a1JfrLnJPxhYHgbp",
+      "spotify_uri": "spotify:track:1WxWi7a1JfrLnJPxhYHgbp"
+    },
+    {
+      "position": 100,
+      "name": "Made Up My Mind",
+      "artist": "Coral Moons",
+      "spotify_id": "4plmxRZ8iteJa14MCdiokR",
+      "spotify_uri": "spotify:track:4plmxRZ8iteJa14MCdiokR"
+    },
+    {
+      "position": 101,
+      "name": "Adored",
+      "artist": "Been Stellar",
+      "spotify_id": "1hO9i2zie9Ociw0Goh1Ots",
+      "spotify_uri": "spotify:track:1hO9i2zie9Ociw0Goh1Ots"
+    }
+  ]
+}

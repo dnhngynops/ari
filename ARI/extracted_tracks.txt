@@ -1,0 +1,1313 @@
+🎵 SPOTIFY TRACK EXTRACTION RESULTS
+==================================================
+Extraction Date: 2025-07-31 20:43:21
+Playlist: POLLEN (185 tracks expected)
+Total Tracks Extracted: 185
+Extraction Method: Progressive (Virtual Window Capture)
+
+==================================================
+TRACK DETAILS:
+==================================================
+
+Track #  1:
+  Title: Sugar On My Tongue
+  Artist: Tyler, The Creator
+  Spotify ID: 6xV7Be6XEvkSnighmh2Tzj
+  Spotify URI: spotify:track:6xV7Be6XEvkSnighmh2Tzj
+  Extracted at scroll: 0px
+
+Track #  2:
+  Title: Mr Man
+  Artist: Deki Alem
+  Spotify ID: 3cvd3AFbO5k5h58DFJjp1N
+  Spotify URI: spotify:track:3cvd3AFbO5k5h58DFJjp1N
+  Extracted at scroll: 0px
+
+Track #  3:
+  Title: Crysalis
+  Artist: Jenevieve
+  Spotify ID: 43drLzaqUUPyo8YlD6PBPM
+  Spotify URI: spotify:track:43drLzaqUUPyo8YlD6PBPM
+  Extracted at scroll: 0px
+
+Track #  4:
+  Title: DANCING WITHOUT MOVING
+  Artist: Quadeca
+  Spotify ID: 1TGiB4KEDY8dlpXrIWQ2f1
+  Spotify URI: spotify:track:1TGiB4KEDY8dlpXrIWQ2f1
+  Extracted at scroll: 0px
+
+Track #  5:
+  Title: End Of Summer
+  Artist: Tame Impala
+  Spotify ID: 1Iw5iLfAwDvS6frI82gMoV
+  Spotify URI: spotify:track:1Iw5iLfAwDvS6frI82gMoV
+  Extracted at scroll: 0px
+
+Track #  6:
+  Title: Indifference
+  Artist: El Michels Affair
+  Spotify ID: 21SGNokBaoQ93tRWjtL13u
+  Spotify URI: spotify:track:21SGNokBaoQ93tRWjtL13u
+  Extracted at scroll: 0px
+
+Track #  7:
+  Title: Da Du Dah
+  Artist: Kokoroko
+  Spotify ID: 0VcvKN17fqyvbznfwypjDB
+  Spotify URI: spotify:track:0VcvKN17fqyvbznfwypjDB
+  Extracted at scroll: 0px
+
+Track #  8:
+  Title: need 2 kno
+  Artist: 1-800 GIRLS
+  Spotify ID: 2pST9DiESfrGlgErIb0QNw
+  Spotify URI: spotify:track:2pST9DiESfrGlgErIb0QNw
+  Extracted at scroll: 0px
+
+Track #  9:
+  Title: Penthouse Samba
+  Artist: Marina Zispin
+  Spotify ID: 0GQA5sHHPC3cX3JEJQYFTS
+  Spotify URI: spotify:track:0GQA5sHHPC3cX3JEJQYFTS
+  Extracted at scroll: 0px
+
+Track # 10:
+  Title: Mind Loaded (feat. Caroline Polachek, Lorde & Mustafa)
+  Artist: Blood Orange
+  Spotify ID: 4gVsKMMK0f8dweHL7Vm9HC
+  Spotify URI: spotify:track:4gVsKMMK0f8dweHL7Vm9HC
+  Extracted at scroll: 0px
+
+Track # 11:
+  Title: I'll Take Care of You (feat. Yebba)
+  Artist: Tyler, The Creator
+  Spotify ID: 4waPZF96vX1Oz5pzH6dB0h
+  Spotify URI: spotify:track:4waPZF96vX1Oz5pzH6dB0h
+  Extracted at scroll: 0px
+
+Track # 12:
+  Title: Let Me Down
+  Artist: Joviale
+  Spotify ID: 0PdpU8S5YZGxRpu57xSBGb
+  Spotify URI: spotify:track:0PdpU8S5YZGxRpu57xSBGb
+  Extracted at scroll: 0px
+
+Track # 13:
+  Title: As The Eagle Flies
+  Artist: Fade Evare
+  Spotify ID: 0Sla33XNU2D98M5lwmu1Ca
+  Spotify URI: spotify:track:0Sla33XNU2D98M5lwmu1Ca
+  Extracted at scroll: 0px
+
+Track # 14:
+  Title: Ring Ring Ring
+  Artist: Tyler, The Creator
+  Spotify ID: 1lTqq0aC6r2bXLviQ3oaVt
+  Spotify URI: spotify:track:1lTqq0aC6r2bXLviQ3oaVt
+  Extracted at scroll: 0px
+
+Track # 15:
+  Title: Brick Store
+  Artist: Safe Mind
+  Spotify ID: 5KVTaI63tP6IJhN0y6m1u6
+  Spotify URI: spotify:track:5KVTaI63tP6IJhN0y6m1u6
+  Extracted at scroll: 0px
+
+Track # 16:
+  Title: Midnight Fever
+  Artist: kryptogram
+  Spotify ID: 6BVvpdUKKkeR8KawiI8pZQ
+  Spotify URI: spotify:track:6BVvpdUKKkeR8KawiI8pZQ
+  Extracted at scroll: 0px
+
+Track # 17:
+  Title: i'll wait all day (4 U)
+  Artist: Eli Escobar
+  Spotify ID: 5UoGRHDqbDGjxUWcwSq1MM
+  Spotify URI: spotify:track:5UoGRHDqbDGjxUWcwSq1MM
+  Extracted at scroll: 0px
+
+Track # 18:
+  Title: PROMISE
+  Artist: DAMEDAME*
+  Spotify ID: 7Fs6E2JVl6LthzLgFcrx4r
+  Spotify URI: spotify:track:7Fs6E2JVl6LthzLgFcrx4r
+  Extracted at scroll: 0px
+
+Track # 19:
+  Title: Which is Good (Prod. Mad Rey)
+  Artist: Mézigue
+  Spotify ID: 331S2ryy4SYVhCewCmroGO
+  Spotify URI: spotify:track:331S2ryy4SYVhCewCmroGO
+  Extracted at scroll: 0px
+
+Track # 20:
+  Title: FIDDY
+  Artist: Isaia Huron
+  Spotify ID: 74XIK4w35FhBxTfkZ8dKd6
+  Spotify URI: spotify:track:74XIK4w35FhBxTfkZ8dKd6
+  Extracted at scroll: 0px
+
+Track # 21:
+  Title: Cannot Get Enough
+  Artist: Sunnan
+  Spotify ID: 3D0aqBViXxBGvxtHTbBkcG
+  Spotify URI: spotify:track:3D0aqBViXxBGvxtHTbBkcG
+  Extracted at scroll: 0px
+
+Track # 22:
+  Title: sos
+  Artist: Jim Legxacy
+  Spotify ID: 43foJgvtRmkaSm4g5Jax4w
+  Spotify URI: spotify:track:43foJgvtRmkaSm4g5Jax4w
+  Extracted at scroll: 0px
+
+Track # 23:
+  Title: So Be It
+  Artist: Clipse
+  Spotify ID: 0xaQ86cGRgcF8wwP1SkXsb
+  Spotify URI: spotify:track:0xaQ86cGRgcF8wwP1SkXsb
+  Extracted at scroll: 0px
+
+Track # 24:
+  Title: MY TYPE
+  Artist: Sudan Archives
+  Spotify ID: 3G16TkmTpBp8FyDkgev4Dc
+  Spotify URI: spotify:track:3G16TkmTpBp8FyDkgev4Dc
+  Extracted at scroll: 0px
+
+Track # 25:
+  Title: Monkey See
+  Artist: Rosier
+  Spotify ID: 42DKhb7q62HPN8vhP4uRi1
+  Spotify URI: spotify:track:42DKhb7q62HPN8vhP4uRi1
+  Extracted at scroll: 0px
+
+Track # 26:
+  Title: Die For This
+  Artist: Syd
+  Spotify ID: 2W88vRSJ8BJQbUjyW6ibSj
+  Spotify URI: spotify:track:2W88vRSJ8BJQbUjyW6ibSj
+  Extracted at scroll: 0px
+
+Track # 27:
+  Title: Somewhere in Between
+  Artist: Blood Orange
+  Spotify ID: 2eZqr5eoqJjV3RtQhzMEmz
+  Spotify URI: spotify:track:2eZqr5eoqJjV3RtQhzMEmz
+  Extracted at scroll: 500px
+
+Track # 28:
+  Title: Maybe I Got It Wrong
+  Artist: Ruti
+  Spotify ID: 0mruo27X0hyf51CvH3gPZ0
+  Spotify URI: spotify:track:0mruo27X0hyf51CvH3gPZ0
+  Extracted at scroll: 500px
+
+Track # 29:
+  Title: ILS ME RIENT TOUS AU NEZ
+  Artist: Theodora
+  Spotify ID: 2qZ7ggo72rFutISmJopD6y
+  Spotify URI: spotify:track:2qZ7ggo72rFutISmJopD6y
+  Extracted at scroll: 500px
+
+Track # 30:
+  Title: The Shiver
+  Artist: Jayda G
+  Spotify ID: 0ouWOf4W8331O6dt2GCW7A
+  Spotify URI: spotify:track:0ouWOf4W8331O6dt2GCW7A
+  Extracted at scroll: 500px
+
+Track # 31:
+  Title: DEVOTION
+  Artist: Justin Bieber
+  Spotify ID: 4uyBm26e7ElRigCH6vRbpc
+  Spotify URI: spotify:track:4uyBm26e7ElRigCH6vRbpc
+  Extracted at scroll: 500px
+
+Track # 32:
+  Title: Perfectly
+  Artist: FKA twigs
+  Spotify ID: 2kTnXxFUsLjpdkCf4PEPKg
+  Spotify URI: spotify:track:2kTnXxFUsLjpdkCf4PEPKg
+  Extracted at scroll: 500px
+
+Track # 33:
+  Title: Starlight
+  Artist: Danny L Harle
+  Spotify ID: 0MyLQnZpkAVz73R8nCZyMn
+  Spotify URI: spotify:track:0MyLQnZpkAVz73R8nCZyMn
+  Extracted at scroll: 500px
+
+Track # 34:
+  Title: The Field (feat. The Durutti Column, Tariq Al-Sabir, Caroline Polachek & Daniel Caesar)
+  Artist: Blood Orange
+  Spotify ID: 5GVyBn2zUEweqnS6oeXlMp
+  Spotify URI: spotify:track:5GVyBn2zUEweqnS6oeXlMp
+  Extracted at scroll: 500px
+
+Track # 35:
+  Title: Phuckups (Hold Me)
+  Artist: CARI
+  Spotify ID: 1RXWR9vkTy3Py5zeylY8BQ
+  Spotify URI: spotify:track:1RXWR9vkTy3Py5zeylY8BQ
+  Extracted at scroll: 500px
+
+Track # 36:
+  Title: Waking Up
+  Artist: EXUM
+  Spotify ID: 6XhaBJyRHsYgT1kbJHiEM2
+  Spotify URI: spotify:track:6XhaBJyRHsYgT1kbJHiEM2
+  Extracted at scroll: 1000px
+
+Track # 37:
+  Title: I've Been Trying - Demo
+  Artist: Nick Hakim
+  Spotify ID: 1ar3tuDqZdHli8Xs2x8psP
+  Spotify URI: spotify:track:1ar3tuDqZdHli8Xs2x8psP
+  Extracted at scroll: 1000px
+
+Track # 38:
+  Title: Ocean Apart
+  Artist: Nick León
+  Spotify ID: 6rWPWP8A3c78e1UBXY0QSO
+  Spotify URI: spotify:track:6rWPWP8A3c78e1UBXY0QSO
+  Extracted at scroll: 1000px
+
+Track # 39:
+  Title: Slow
+  Artist: George Riley
+  Spotify ID: 5cgavvXYEt36Rjzk2ROhbB
+  Spotify URI: spotify:track:5cgavvXYEt36Rjzk2ROhbB
+  Extracted at scroll: 1000px
+
+Track # 40:
+  Title: Hold on to That
+  Artist: Safe Mind
+  Spotify ID: 21Zh6gGctLWSzUXBkUoBem
+  Spotify URI: spotify:track:21Zh6gGctLWSzUXBkUoBem
+  Extracted at scroll: 1000px
+
+Track # 41:
+  Title: Kneel
+  Artist: Nilüfer Yanya
+  Spotify ID: 3zHlu8zTCOQ2R6nobGogKJ
+  Spotify URI: spotify:track:3zHlu8zTCOQ2R6nobGogKJ
+  Extracted at scroll: 1000px
+
+Track # 42:
+  Title: Bitches I Hate
+  Artist: Raghd
+  Spotify ID: 0MtfVWElfZzOQO33D5nPNh
+  Spotify URI: spotify:track:0MtfVWElfZzOQO33D5nPNh
+  Extracted at scroll: 1000px
+
+Track # 43:
+  Title: bite me INTRO
+  Artist: kwn
+  Spotify ID: 3RScLz4xxB1hjcYMmiARGr
+  Spotify URI: spotify:track:3RScLz4xxB1hjcYMmiARGr
+  Extracted at scroll: 1000px
+
+Track # 44:
+  Title: Data Definition Language
+  Artist: Polami Roko
+  Spotify ID: 79pr1NNrH2hAZLyzP5cHhw
+  Spotify URI: spotify:track:79pr1NNrH2hAZLyzP5cHhw
+  Extracted at scroll: 1000px
+
+Track # 45:
+  Title: Rhythm
+  Artist: Naomi Scott
+  Spotify ID: 75DV6KHoL58McX0a9S8vap
+  Spotify URI: spotify:track:75DV6KHoL58McX0a9S8vap
+  Extracted at scroll: 1500px
+
+Track # 46:
+  Title: TTW
+  Artist: Rochelle Jordan
+  Spotify ID: 45JP9Wb2eDGOleQ1DXQdqO
+  Spotify URI: spotify:track:45JP9Wb2eDGOleQ1DXQdqO
+  Extracted at scroll: 1500px
+
+Track # 47:
+  Title: Young Man
+  Artist: Make A Dance
+  Spotify ID: 1AA4Dgoob2TZZByNW3zJi7
+  Spotify URI: spotify:track:1AA4Dgoob2TZZByNW3zJi7
+  Extracted at scroll: 1500px
+
+Track # 48:
+  Title: Air Maxes
+  Artist: KETTAMA
+  Spotify ID: 1Lqe8uCWPfAjjuztMplsYA
+  Spotify URI: spotify:track:1Lqe8uCWPfAjjuztMplsYA
+  Extracted at scroll: 1500px
+
+Track # 49:
+  Title: Bounce House
+  Artist: Gelli Haha
+  Spotify ID: 0pfH12vOqokHreQwW5fItt
+  Spotify URI: spotify:track:0pfH12vOqokHreQwW5fItt
+  Extracted at scroll: 1500px
+
+Track # 50:
+  Title: skydog
+  Artist: Anatole Muster
+  Spotify ID: 52KyVdUCB5zqrLIO1M5tZi
+  Spotify URI: spotify:track:52KyVdUCB5zqrLIO1M5tZi
+  Extracted at scroll: 1500px
+
+Track # 51:
+  Title: Into Dust (Still Falling)
+  Artist: Four Tet
+  Spotify ID: 4kd3HIkMbwO4sVgkYkrBGo
+  Spotify URI: spotify:track:4kd3HIkMbwO4sVgkYkrBGo
+  Extracted at scroll: 1500px
+
+Track # 52:
+  Title: Deus Deus
+  Artist: anaiis
+  Spotify ID: 3EYBLxkleuaZO5Q24Lhm8b
+  Spotify URI: spotify:track:3EYBLxkleuaZO5Q24Lhm8b
+  Extracted at scroll: 1500px
+
+Track # 53:
+  Title: Fuck Me Eyes
+  Artist: Ethel Cain
+  Spotify ID: 4KtafAcacAzTeuTgjgt2Ei
+  Spotify URI: spotify:track:4KtafAcacAzTeuTgjgt2Ei
+  Extracted at scroll: 1500px
+
+Track # 54:
+  Title: Fly With Me
+  Artist: John Glacier
+  Spotify ID: 4SGqihGXIxMMRpZeDsyEfS
+  Spotify URI: spotify:track:4SGqihGXIxMMRpZeDsyEfS
+  Extracted at scroll: 2000px
+
+Track # 55:
+  Title: Morning Light
+  Artist: Marla Kether
+  Spotify ID: 6A65Ym6B8M1mWEz14cdNRi
+  Spotify URI: spotify:track:6A65Ym6B8M1mWEz14cdNRi
+  Extracted at scroll: 2000px
+
+Track # 56:
+  Title: Stay Together
+  Artist: Puffie
+  Spotify ID: 6zRWbaaNPxaWQvHFck1n6z
+  Spotify URI: spotify:track:6zRWbaaNPxaWQvHFck1n6z
+  Extracted at scroll: 2000px
+
+Track # 57:
+  Title: 9 2 5
+  Artist: Nourished by Time
+  Spotify ID: 4zz49nB3rFzVPrEQmwuSrU
+  Spotify URI: spotify:track:4zz49nB3rFzVPrEQmwuSrU
+  Extracted at scroll: 2000px
+
+Track # 58:
+  Title: T00STEP
+  Artist: SEES00000
+  Spotify ID: 5MzR3ttkqFVCBkscYr7fFz
+  Spotify URI: spotify:track:5MzR3ttkqFVCBkscYr7fFz
+  Extracted at scroll: 2000px
+
+Track # 59:
+  Title: malibU
+  Artist: rusowsky
+  Spotify ID: 4uulymZhmebsjKedRaJ1gQ
+  Spotify URI: spotify:track:4uulymZhmebsjKedRaJ1gQ
+  Extracted at scroll: 2000px
+
+Track # 60:
+  Title: Deep Blue
+  Artist: Laura Groves
+  Spotify ID: 5M3GUDCTtbmiNPWBfwqhj8
+  Spotify URI: spotify:track:5M3GUDCTtbmiNPWBfwqhj8
+  Extracted at scroll: 2000px
+
+Track # 61:
+  Title: Ondatonda
+  Artist: Ceri Wax
+  Spotify ID: 54msm7wWFdqpbwMln20Mwn
+  Spotify URI: spotify:track:54msm7wWFdqpbwMln20Mwn
+  Extracted at scroll: 2000px
+
+Track # 62:
+  Title: choke enough (jamesjamesjames remix)
+  Artist: Oklou
+  Spotify ID: 4FuL4ut7hJVV5u7e9Xvbkr
+  Spotify URI: spotify:track:4FuL4ut7hJVV5u7e9Xvbkr
+  Extracted at scroll: 2500px
+
+Track # 63:
+  Title: Hypnotised (feat. Linden Jay)
+  Artist: Supershy
+  Spotify ID: 67N1PtpuY7DgemawuzioIz
+  Spotify URI: spotify:track:67N1PtpuY7DgemawuzioIz
+  Extracted at scroll: 2500px
+
+Track # 64:
+  Title: Homerun 2021
+  Artist: Jonah Yano
+  Spotify ID: 4JZSfAfaOHxDOqVo76l2KL
+  Spotify URI: spotify:track:4JZSfAfaOHxDOqVo76l2KL
+  Extracted at scroll: 2500px
+
+Track # 65:
+  Title: Head Over Heels
+  Artist: Jenevieve
+  Spotify ID: 7zORXBKwO7ON5qp9EMoN9g
+  Spotify URI: spotify:track:7zORXBKwO7ON5qp9EMoN9g
+  Extracted at scroll: 2500px
+
+Track # 66:
+  Title: Miraverahí
+  Artist: Buscabulla
+  Spotify ID: 1SAXS6YuktTyNF39cADeU9
+  Spotify URI: spotify:track:1SAXS6YuktTyNF39cADeU9
+  Extracted at scroll: 2500px
+
+Track # 67:
+  Title: DEAD
+  Artist: Sudan Archives
+  Spotify ID: 6r2VHQDYBLFnuBqzE0V2Or
+  Spotify URI: spotify:track:6r2VHQDYBLFnuBqzE0V2Or
+  Extracted at scroll: 2500px
+
+Track # 68:
+  Title: Still Above
+  Artist: mark william lewis
+  Spotify ID: 2aOKR3QxNyOagxfB7V8ZVa
+  Spotify URI: spotify:track:2aOKR3QxNyOagxfB7V8ZVa
+  Extracted at scroll: 2500px
+
+Track # 69:
+  Title: hardheaded
+  Artist: Samara Cyn
+  Spotify ID: 40WLAegRTL6PuZexdJiCYI
+  Spotify URI: spotify:track:40WLAegRTL6PuZexdJiCYI
+  Extracted at scroll: 2500px
+
+Track # 70:
+  Title: Daydrinking in Springfield
+  Artist: Dana and Alden
+  Spotify ID: 1i62xypyX8sRHlyZEqiJ9F
+  Spotify URI: spotify:track:1i62xypyX8sRHlyZEqiJ9F
+  Extracted at scroll: 2500px
+
+Track # 71:
+  Title: Forever
+  Artist: George Riley
+  Spotify ID: 5l5RdEPD51LhlbdkAiHIqs
+  Spotify URI: spotify:track:5l5RdEPD51LhlbdkAiHIqs
+  Extracted at scroll: 3000px
+
+Track # 72:
+  Title: Geezer
+  Artist: Kevin Abstract
+  Spotify ID: 3KPN41U5Im8VH2ZuFl9PHT
+  Spotify URI: spotify:track:3KPN41U5Im8VH2ZuFl9PHT
+  Extracted at scroll: 3000px
+
+Track # 73:
+  Title: Two Step
+  Artist: DERBY
+  Spotify ID: 5GfjnLf8aMzfr7VuFiIB0H
+  Spotify URI: spotify:track:5GfjnLf8aMzfr7VuFiIB0H
+  Extracted at scroll: 3000px
+
+Track # 74:
+  Title: DEATH COMES FROM THE SKY
+  Artist: Unknown Mortal Orchestra
+  Spotify ID: 7xkyqFdogcqpGKkn3baJ6d
+  Spotify URI: spotify:track:7xkyqFdogcqpGKkn3baJ6d
+  Extracted at scroll: 3000px
+
+Track # 75:
+  Title: New Flower! (feat. Leon Thomas)
+  Artist: Aminé
+  Spotify ID: 3q8mXT1racKde1h8zHY1ko
+  Spotify URI: spotify:track:3q8mXT1racKde1h8zHY1ko
+  Extracted at scroll: 3000px
+
+Track # 76:
+  Title: flowers
+  Artist: dreamcastmoe
+  Spotify ID: 3wQLAVRHF0FcxbbKuCZtnT
+  Spotify URI: spotify:track:3wQLAVRHF0FcxbbKuCZtnT
+  Extracted at scroll: 3000px
+
+Track # 77:
+  Title: Send It Back
+  Artist: DON WEST
+  Spotify ID: 6FDYvTpaGaGjXqsnNhUPXm
+  Spotify URI: spotify:track:6FDYvTpaGaGjXqsnNhUPXm
+  Extracted at scroll: 3000px
+
+Track # 78:
+  Title: BABIECA!
+  Artist: Guitarricadelafuente
+  Spotify ID: 61pHHYNCngD1S2t0k7ew3e
+  Spotify URI: spotify:track:61pHHYNCngD1S2t0k7ew3e
+  Extracted at scroll: 3000px
+
+Track # 79:
+  Title: Believer
+  Artist: Annahstasia
+  Spotify ID: 6gLOkCljeiC4m4bJj6BT8l
+  Spotify URI: spotify:track:6gLOkCljeiC4m4bJj6BT8l
+  Extracted at scroll: 3000px
+
+Track # 80:
+  Title: Chalo Chalo
+  Artist: Anish Kumar
+  Spotify ID: 2SGstv7MXy37wAuK82jLmr
+  Spotify URI: spotify:track:2SGstv7MXy37wAuK82jLmr
+  Extracted at scroll: 3500px
+
+Track # 81:
+  Title: House Fire
+  Artist: Deki Alem
+  Spotify ID: 4wG5sRMJRvPsxSaUQzyKag
+  Spotify URI: spotify:track:4wG5sRMJRvPsxSaUQzyKag
+  Extracted at scroll: 3500px
+
+Track # 82:
+  Title: chica de cristal
+  Artist: Judeline
+  Spotify ID: 2JHx88v5T0EU3CGRLyZxZb
+  Spotify URI: spotify:track:2JHx88v5T0EU3CGRLyZxZb
+  Extracted at scroll: 3500px
+
+Track # 83:
+  Title: Older Than Me
+  Artist: Liim
+  Spotify ID: 1CenoAcrQD9sZFtlTgPimh
+  Spotify URI: spotify:track:1CenoAcrQD9sZFtlTgPimh
+  Extracted at scroll: 3500px
+
+Track # 84:
+  Title: Aftersun
+  Artist: Jessica Winter
+  Spotify ID: 6B2DPm1SLf66uCPrrp2meJ
+  Spotify URI: spotify:track:6B2DPm1SLf66uCPrrp2meJ
+  Extracted at scroll: 3500px
+
+Track # 85:
+  Title: CHROMA 010 BRILLO
+  Artist: BICEP
+  Spotify ID: 7kDzjUYcQ1Gi1u2zWeXwY0
+  Spotify URI: spotify:track:7kDzjUYcQ1Gi1u2zWeXwY0
+  Extracted at scroll: 3500px
+
+Track # 86:
+  Title: Cruel Love
+  Artist: Leon Vynehall
+  Spotify ID: 10NDK7nxUJzG4Csso2zxJM
+  Spotify URI: spotify:track:10NDK7nxUJzG4Csso2zxJM
+  Extracted at scroll: 3500px
+
+Track # 87:
+  Title: Where You Need To Be
+  Artist: Skin On Skin
+  Spotify ID: 5wAxcO9N89pLKRo68vMqJL
+  Spotify URI: spotify:track:5wAxcO9N89pLKRo68vMqJL
+  Extracted at scroll: 3500px
+
+Track # 88:
+  Title: Afterlife
+  Artist: Alex G
+  Spotify ID: 0yYQbFuqvXyZc46e2QEqI7
+  Spotify URI: spotify:track:0yYQbFuqvXyZc46e2QEqI7
+  Extracted at scroll: 3500px
+
+Track # 89:
+  Title: Delusional
+  Artist: Erika de Casier
+  Spotify ID: 6M5Y8sn5cXePK58bH1WKon
+  Spotify URI: spotify:track:6M5Y8sn5cXePK58bH1WKon
+  Extracted at scroll: 4000px
+
+Track # 90:
+  Title: Not In Surrender
+  Artist: Obongjayar
+  Spotify ID: 1RP8ezSFLQ3hIDQ3GqKbw7
+  Spotify URI: spotify:track:1RP8ezSFLQ3hIDQ3GqKbw7
+  Extracted at scroll: 4000px
+
+Track # 91:
+  Title: Mar
+  Artist: Maria Usbeck
+  Spotify ID: 2ajB55qQ0zekQ6xt6v3UAK
+  Spotify URI: spotify:track:2ajB55qQ0zekQ6xt6v3UAK
+  Extracted at scroll: 4000px
+
+Track # 92:
+  Title: Stranglers
+  Artist: Miynt
+  Spotify ID: 4VnMFlkMkhNa821NMvkTjE
+  Spotify URI: spotify:track:4VnMFlkMkhNa821NMvkTjE
+  Extracted at scroll: 4000px
+
+Track # 93:
+  Title: guapa - Fcukers Remix
+  Artist: Girl Ultra
+  Spotify ID: 0D9N14fy8z1AWC12c7V2Uf
+  Spotify URI: spotify:track:0D9N14fy8z1AWC12c7V2Uf
+  Extracted at scroll: 4000px
+
+Track # 94:
+  Title: Watchin' U
+  Artist: A. K. Paul
+  Spotify ID: 6fGSaSn3veQ0wNU8Q8cKhU
+  Spotify URI: spotify:track:6fGSaSn3veQ0wNU8Q8cKhU
+  Extracted at scroll: 4000px
+
+Track # 95:
+  Title: Petty Pete
+  Artist: Liim
+  Spotify ID: 3AoRetRPhYJ9dcBCXIXBD5
+  Spotify URI: spotify:track:3AoRetRPhYJ9dcBCXIXBD5
+  Extracted at scroll: 4000px
+
+Track # 96:
+  Title: N.U.M.T.E.
+  Artist: Lauren Duffus
+  Spotify ID: 4mOeDBDYPH5gXoqro372dT
+  Spotify URI: spotify:track:4mOeDBDYPH5gXoqro372dT
+  Extracted at scroll: 4000px
+
+Track # 97:
+  Title: Satellite (feat. Obi Franky)
+  Artist: HAAi
+  Spotify ID: 1ZujYf9faGjNWfb5kChIYY
+  Spotify URI: spotify:track:1ZujYf9faGjNWfb5kChIYY
+  Extracted at scroll: 4000px
+
+Track # 98:
+  Title: Tomás
+  Artist: Girl Ultra
+  Spotify ID: 0DYtqHz0Rav6PyIWbS1gFa
+  Spotify URI: spotify:track:0DYtqHz0Rav6PyIWbS1gFa
+  Extracted at scroll: 4500px
+
+Track # 99:
+  Title: With You in Mind
+  Artist: PSILK
+  Spotify ID: 7IbiKaKBeEC9226RizprKv
+  Spotify URI: spotify:track:7IbiKaKBeEC9226RizprKv
+  Extracted at scroll: 4500px
+
+Track #100:
+  Title: Transmuted Matter
+  Artist: Stereolab
+  Spotify ID: 7zURyQnzkBzFygOxIDdyTf
+  Spotify URI: spotify:track:7zURyQnzkBzFygOxIDdyTf
+  Extracted at scroll: 4500px
+
+Track #101:
+  Title: Feisty
+  Artist: Smerz
+  Spotify ID: 7Laa4tXNvO1QC63Qac53Gp
+  Spotify URI: spotify:track:7Laa4tXNvO1QC63Qac53Gp
+  Extracted at scroll: 4500px
+
+Track #102:
+  Title: Closer To Me - edit
+  Artist: Kokoroko
+  Spotify ID: 4E8hQ27gkecDsvl9sropEM
+  Spotify URI: spotify:track:4E8hQ27gkecDsvl9sropEM
+  Extracted at scroll: 4500px
+
+Track #103:
+  Title: Keep Hush
+  Artist: RUBII
+  Spotify ID: 3WHUp951VtACvbxstaob8u
+  Spotify URI: spotify:track:3WHUp951VtACvbxstaob8u
+  Extracted at scroll: 4500px
+
+Track #104:
+  Title: Carry-On Bag
+  Artist: Elias Rønnenfelt
+  Spotify ID: 2ljmp1g7ytAuiTGFBFsKs0
+  Spotify URI: spotify:track:2ljmp1g7ytAuiTGFBFsKs0
+  Extracted at scroll: 4500px
+
+Track #105:
+  Title: loves got a lot to give
+  Artist: Sughn
+  Spotify ID: 4ttwqUPAUHNaO4oyho7EWw
+  Spotify URI: spotify:track:4ttwqUPAUHNaO4oyho7EWw
+  Extracted at scroll: 4500px
+
+Track #106:
+  Title: with u
+  Artist: 2006WR
+  Spotify ID: 5bQDapqPmoCukx6ZgO4T1b
+  Spotify URI: spotify:track:5bQDapqPmoCukx6ZgO4T1b
+  Extracted at scroll: 4500px
+
+Track #107:
+  Title: american food
+  Artist: They Are Gutting a Body of Water
+  Spotify ID: 0qQkMMD6jByWT2ACkybK6C
+  Spotify URI: spotify:track:0qQkMMD6jByWT2ACkybK6C
+  Extracted at scroll: 5000px
+
+Track #108:
+  Title: Peléame!!!
+  Artist: AMORE
+  Spotify ID: 0E7iX4U9az6KNhtEmOBJTt
+  Spotify URI: spotify:track:0E7iX4U9az6KNhtEmOBJTt
+  Extracted at scroll: 5000px
+
+Track #109:
+  Title: Gorgeous
+  Artist: Isabella Lovestory
+  Spotify ID: 0J6Qq3DSRNoJKCSAjCnY9y
+  Spotify URI: spotify:track:0J6Qq3DSRNoJKCSAjCnY9y
+  Extracted at scroll: 5000px
+
+Track #110:
+  Title: Feels So Good
+  Artist: Aminé
+  Spotify ID: 3HA9JaK01wlePDQLnEVqTf
+  Spotify URI: spotify:track:3HA9JaK01wlePDQLnEVqTf
+  Extracted at scroll: 5000px
+
+Track #111:
+  Title: Honey i
+  Artist: Maiya Blaney
+  Spotify ID: 5XC0BOfy3Av2TVPPjegnPi
+  Spotify URI: spotify:track:5XC0BOfy3Av2TVPPjegnPi
+  Extracted at scroll: 5000px
+
+Track #112:
+  Title: All My Life (feat. lovetempo)
+  Artist: Sasha GiGi
+  Spotify ID: 5bL4NCBUhS9LRNfVjBlaKz
+  Spotify URI: spotify:track:5bL4NCBUhS9LRNfVjBlaKz
+  Extracted at scroll: 5000px
+
+Track #113:
+  Title: Ghost Orchid
+  Artist: Nick León
+  Spotify ID: 1FZyUmv3IbT974A6jZgqzX
+  Spotify URI: spotify:track:1FZyUmv3IbT974A6jZgqzX
+  Extracted at scroll: 5000px
+
+Track #114:
+  Title: Max Potential
+  Artist: Nourished by Time
+  Spotify ID: 0zzmjCGOlgAsErLtTIfZa6
+  Spotify URI: spotify:track:0zzmjCGOlgAsErLtTIfZa6
+  Extracted at scroll: 5000px
+
+Track #115:
+  Title: SINCERITY
+  Artist: SAILORR
+  Spotify ID: 6vsviYXBwZkX3LUdXcnxC1
+  Spotify URI: spotify:track:6vsviYXBwZkX3LUdXcnxC1
+  Extracted at scroll: 5000px
+
+Track #116:
+  Title: Shoulders
+  Artist: nickname jos
+  Spotify ID: 0oKyqh7SO6YSUQwfl970ut
+  Spotify URI: spotify:track:0oKyqh7SO6YSUQwfl970ut
+  Extracted at scroll: 5500px
+
+Track #117:
+  Title: Stars Above
+  Artist: Swoosh
+  Spotify ID: 36vtpWkQyA2wTxkH8taIHg
+  Spotify URI: spotify:track:36vtpWkQyA2wTxkH8taIHg
+  Extracted at scroll: 5500px
+
+Track #118:
+  Title: I Like It I Like It
+  Artist: Moses Sumney
+  Spotify ID: 27TdhKp1ytw90NS2Pf4WbO
+  Spotify URI: spotify:track:27TdhKp1ytw90NS2Pf4WbO
+  Extracted at scroll: 5500px
+
+Track #119:
+  Title: SEEIN’ STARS
+  Artist: Turnstile
+  Spotify ID: 0vbdCsYHg1by09QKOGO4PR
+  Spotify URI: spotify:track:0vbdCsYHg1by09QKOGO4PR
+  Extracted at scroll: 5500px
+
+Track #120:
+  Title: One In A Million
+  Artist: Bladee
+  Spotify ID: 0UkgsDVyTCy0naTEKwkDmu
+  Spotify URI: spotify:track:0UkgsDVyTCy0naTEKwkDmu
+  Extracted at scroll: 5500px
+
+Track #121:
+  Title: Vacay
+  Artist: Aminé
+  Spotify ID: 2Z94scAOu1QPc9JBy4x44S
+  Spotify URI: spotify:track:2Z94scAOu1QPc9JBy4x44S
+  Extracted at scroll: 5500px
+
+Track #122:
+  Title: Should've known better (choices)
+  Artist: Becky and the Birds
+  Spotify ID: 2HDjCwD2V4cpAvIvpwcmMF
+  Spotify URI: spotify:track:2HDjCwD2V4cpAvIvpwcmMF
+  Extracted at scroll: 5500px
+
+Track #123:
+  Title: Is It Real (feat. Ravyn Lenae)
+  Artist: Flume
+  Spotify ID: 3tYxKs4D1Xqyt9xR8soVdr
+  Spotify URI: spotify:track:3tYxKs4D1Xqyt9xR8soVdr
+  Extracted at scroll: 5500px
+
+Track #124:
+  Title: Mirror (feat. Jessy Lanza & Yaeji)
+  Artist: BAMBII
+  Spotify ID: 2m8ktFsorHvPZIHrlKxnGj
+  Spotify URI: spotify:track:2m8ktFsorHvPZIHrlKxnGj
+  Extracted at scroll: 5500px
+
+Track #125:
+  Title: I'm Your Dirt, I'm Your Love
+  Artist: Yung Lean
+  Spotify ID: 72CUf7pWNkykpZ5dUxdGlb
+  Spotify URI: spotify:track:72CUf7pWNkykpZ5dUxdGlb
+  Extracted at scroll: 6000px
+
+Track #126:
+  Title: words
+  Artist: Kaeto
+  Spotify ID: 26jHXGOE2EENKlCByolM1x
+  Spotify URI: spotify:track:26jHXGOE2EENKlCByolM1x
+  Extracted at scroll: 6000px
+
+Track #127:
+  Title: Adesso
+  Artist: Ceri Wax
+  Spotify ID: 3NfmRR0w6HyHfmOfsQ7QmH
+  Spotify URI: spotify:track:3NfmRR0w6HyHfmOfsQ7QmH
+  Extracted at scroll: 6000px
+
+Track #128:
+  Title: Collect 200
+  Artist: Collect 200
+  Spotify ID: 5wMhlHcon8U2WNA05QMUb6
+  Spotify URI: spotify:track:5wMhlHcon8U2WNA05QMUb6
+  Extracted at scroll: 6000px
+
+Track #129:
+  Title: The Ocean Is Fake
+  Artist: Flume
+  Spotify ID: 0CLhnyxjRUhM9bH1QyUZ17
+  Spotify URI: spotify:track:0CLhnyxjRUhM9bH1QyUZ17
+  Extracted at scroll: 6000px
+
+Track #130:
+  Title: Heaven
+  Artist: Nami
+  Spotify ID: 5ae9VNSeOiHO0HfPHlFQCH
+  Spotify URI: spotify:track:5ae9VNSeOiHO0HfPHlFQCH
+  Extracted at scroll: 6000px
+
+Track #131:
+  Title: Stateside
+  Artist: PinkPantheress
+  Spotify ID: 7Fr2Q6q3rAxFUcMkuvVrXO
+  Spotify URI: spotify:track:7Fr2Q6q3rAxFUcMkuvVrXO
+  Extracted at scroll: 6000px
+
+Track #132:
+  Title: T.H.
+  Artist: SAULT
+  Spotify ID: 7Cj2Buxud8yjgRCdRW6VUs
+  Spotify URI: spotify:track:7Cj2Buxud8yjgRCdRW6VUs
+  Extracted at scroll: 6000px
+
+Track #133:
+  Title: DRIVING ROUND LOOKING FOR UNKNOWN
+  Artist: Cero Ismael
+  Spotify ID: 3txBitwkcz82GCgYsAIPDn
+  Spotify URI: spotify:track:3txBitwkcz82GCgYsAIPDn
+  Extracted at scroll: 6000px
+
+Track #134:
+  Title: Fun
+  Artist: Deki Alem
+  Spotify ID: 7gsYaYvQHjW7x4UzLpCrVo
+  Spotify URI: spotify:track:7gsYaYvQHjW7x4UzLpCrVo
+  Extracted at scroll: 6500px
+
+Track #135:
+  Title: You Don’t Even Miss Me
+  Artist: Prof. Stranger
+  Spotify ID: 3KSpl46KfuW4dUeXgbNaZZ
+  Spotify URI: spotify:track:3KSpl46KfuW4dUeXgbNaZZ
+  Extracted at scroll: 6500px
+
+Track #136:
+  Title: Spirals On My Tongue
+  Artist: RIP Swirl
+  Spotify ID: 0I1oME61NvoZCIQxct99mP
+  Spotify URI: spotify:track:0I1oME61NvoZCIQxct99mP
+  Extracted at scroll: 6500px
+
+Track #137:
+  Title: Perfume
+  Artist: ALOT
+  Spotify ID: 4EaNaFmx33V6Satk0FJnBa
+  Spotify URI: spotify:track:4EaNaFmx33V6Satk0FJnBa
+  Extracted at scroll: 6500px
+
+Track #138:
+  Title: stick
+  Artist: Jim Legxacy
+  Spotify ID: 0BMiAWhG8u5JZ9GeDCFxu5
+  Spotify URI: spotify:track:0BMiAWhG8u5JZ9GeDCFxu5
+  Extracted at scroll: 6500px
+
+Track #139:
+  Title: all i need
+  Artist: Loyle Carner
+  Spotify ID: 449zwwLd5mT6AmRZMFJC96
+  Spotify URI: spotify:track:449zwwLd5mT6AmRZMFJC96
+  Extracted at scroll: 6500px
+
+Track #140:
+  Title: My Everything
+  Artist: Wet
+  Spotify ID: 7AnKq274KBoXdauPkKqKBk
+  Spotify URI: spotify:track:7AnKq274KBoXdauPkKqKBk
+  Extracted at scroll: 6500px
+
+Track #141:
+  Title: Mii MUSIC (feat. WHATMORE)
+  Artist: Yoshi T.
+  Spotify ID: 4yntwCLTR9Ng2sZHpSQWnY
+  Spotify URI: spotify:track:4yntwCLTR9Ng2sZHpSQWnY
+  Extracted at scroll: 6500px
+
+Track #142:
+  Title: Roll the dice
+  Artist: Smerz
+  Spotify ID: 1lg1XJk0XHBfeqT389cfcJ
+  Spotify URI: spotify:track:1lg1XJk0XHBfeqT389cfcJ
+  Extracted at scroll: 6500px
+
+Track #143:
+  Title: Mirror's Edge
+  Artist: Leon Vynehall
+  Spotify ID: 456tPmLLrNb6ZRTeyS2h80
+  Spotify URI: spotify:track:456tPmLLrNb6ZRTeyS2h80
+  Extracted at scroll: 7000px
+
+Track #144:
+  Title: IMAGINE
+  Artist: Boko Yout
+  Spotify ID: 4WTqC5TIHvLuixfQPBMYey
+  Spotify URI: spotify:track:4WTqC5TIHvLuixfQPBMYey
+  Extracted at scroll: 7000px
+
+Track #145:
+  Title: PROLLY US
+  Artist: Lou Phelps
+  Spotify ID: 0MrC4TPiI18N38Ga7Cl4qO
+  Spotify URI: spotify:track:0MrC4TPiI18N38Ga7Cl4qO
+  Extracted at scroll: 7000px
+
+Track #146:
+  Title: There's A Rhythmn
+  Artist: Bon Iver
+  Spotify ID: 7uWS4zoWMNU9fUPojMYilC
+  Spotify URI: spotify:track:7uWS4zoWMNU9fUPojMYilC
+  Extracted at scroll: 7000px
+
+Track #147:
+  Title: Sweetie
+  Artist: Kokoroko
+  Spotify ID: 5rffvBl5fCAGCW6hdTZ3q9
+  Spotify URI: spotify:track:5rffvBl5fCAGCW6hdTZ3q9
+  Extracted at scroll: 7000px
+
+Track #148:
+  Title: Sexy Boy - Vegyn Version
+  Artist: Vegyn
+  Spotify ID: 4LtgB8Rg2PJXqNuRs97rXl
+  Spotify URI: spotify:track:4LtgB8Rg2PJXqNuRs97rXl
+  Extracted at scroll: 7000px
+
+Track #149:
+  Title: everyone, outside
+  Artist: Cassia
+  Spotify ID: 2YitJnxCvlpZcjasyKqja5
+  Spotify URI: spotify:track:2YitJnxCvlpZcjasyKqja5
+  Extracted at scroll: 7000px
+
+Track #150:
+  Title: Free
+  Artist: Little Simz
+  Spotify ID: 05i0gnCc4Tj9Rshavrirfh
+  Spotify URI: spotify:track:05i0gnCc4Tj9Rshavrirfh
+  Extracted at scroll: 7000px
+
+Track #151:
+  Title: Siesta Freestyle
+  Artist: Lewis OfMan
+  Spotify ID: 6ZHKeoIOkvmYUIfxHLtE2Z
+  Spotify URI: spotify:track:6ZHKeoIOkvmYUIfxHLtE2Z
+  Extracted at scroll: 7000px
+
+Track #152:
+  Title: Caught by a wind - BFF Remix
+  Artist: DJ Suzy
+  Spotify ID: 3rWhcc83PqPmQhQdYnysW8
+  Spotify URI: spotify:track:3rWhcc83PqPmQhQdYnysW8
+  Extracted at scroll: 7500px
+
+Track #153:
+  Title: The artist is absent - 89 seconds rewrite
+  Artist: Jenny Hval
+  Spotify ID: 2ukYn5UsXjyaTskqf8x9Xe
+  Spotify URI: spotify:track:2ukYn5UsXjyaTskqf8x9Xe
+  Extracted at scroll: 7500px
+
+Track #154:
+  Title: Monday, Monday
+  Artist: TV Girl
+  Spotify ID: 14joz9oqnhYORgpKOmE0Aj
+  Spotify URI: spotify:track:14joz9oqnhYORgpKOmE0Aj
+  Extracted at scroll: 7500px
+
+Track #155:
+  Title: Sunshine & Rain...
+  Artist: Kali Uchis
+  Spotify ID: 0XNZ6zY9qwJVu9JypWUcvo
+  Spotify URI: spotify:track:0XNZ6zY9qwJVu9JypWUcvo
+  Extracted at scroll: 7500px
+
+Track #156:
+  Title: On My Way (feat. Children of Zeus)
+  Artist: SHY FX
+  Spotify ID: 3hwCsbpzgjOXlE4gdnkjbg
+  Spotify URI: spotify:track:3hwCsbpzgjOXlE4gdnkjbg
+  Extracted at scroll: 7500px
+
+Track #157:
+  Title: ..THUS IS WHY ( I DON’T SPRING 4 LOVE )
+  Artist: Saya Gray
+  Spotify ID: 29UD619bhwDjNXvuSh6cDz
+  Spotify URI: spotify:track:29UD619bhwDjNXvuSh6cDz
+  Extracted at scroll: 7500px
+
+Track #158:
+  Title: Pura
+  Artist: Ceri Wax
+  Spotify ID: 4h0ahxYxMcgg6rmwVTr9AA
+  Spotify URI: spotify:track:4h0ahxYxMcgg6rmwVTr9AA
+  Extracted at scroll: 7500px
+
+Track #159:
+  Title: Mermaid Dust
+  Artist: Aux Mirari
+  Spotify ID: 3uqqRRbVy9CFyZuh4F3xK7
+  Spotify URI: spotify:track:3uqqRRbVy9CFyZuh4F3xK7
+  Extracted at scroll: 7500px
+
+Track #160:
+  Title: Show the Way
+  Artist: Gerry Read
+  Spotify ID: 6TTzOzCtZlUXhouvx2mlgy
+  Spotify URI: spotify:track:6TTzOzCtZlUXhouvx2mlgy
+  Extracted at scroll: 7500px
+
+Track #161:
+  Title: Dai Buki
+  Artist: DJ Python
+  Spotify ID: 5Sk2OqwOCNKUuTe2u3WCeB
+  Spotify URI: spotify:track:5Sk2OqwOCNKUuTe2u3WCeB
+  Extracted at scroll: 8000px
+
+Track #162:
+  Title: Close Range
+  Artist: Wet
+  Spotify ID: 7cHlNnLJD0RPhALmesnneD
+  Spotify URI: spotify:track:7cHlNnLJD0RPhALmesnneD
+  Extracted at scroll: 8000px
+
+Track #163:
+  Title: Crash (feat. Raphael Saadiq and Kelly Rowland)
+  Artist: Saba
+  Spotify ID: 4BWd7seTOURluar6C8RqYG
+  Spotify URI: spotify:track:4BWd7seTOURluar6C8RqYG
+  Extracted at scroll: 8000px
+
+Track #164:
+  Title: Needless
+  Artist: Sweatson Klank
+  Spotify ID: 61oB8XLJgOs6b1RIhL4f6Y
+  Spotify URI: spotify:track:61oB8XLJgOs6b1RIhL4f6Y
+  Extracted at scroll: 8000px
+
+Track #165:
+  Title: father
+  Artist: Jim Legxacy
+  Spotify ID: 0PQ33KiYJD1XPsP6oA1GYn
+  Spotify URI: spotify:track:0PQ33KiYJD1XPsP6oA1GYn
+  Extracted at scroll: 8000px
+
+Track #166:
+  Title: If Only I Could Wait
+  Artist: Bon Iver
+  Spotify ID: 06o2hgwnRJN0HYelhyVsLm
+  Spotify URI: spotify:track:06o2hgwnRJN0HYelhyVsLm
+  Extracted at scroll: 8000px
+
+Track #167:
+  Title: Babylon
+  Artist: Cola Boyy
+  Spotify ID: 40dyQB7OvOTRlMi3Q2lsPe
+  Spotify URI: spotify:track:40dyQB7OvOTRlMi3Q2lsPe
+  Extracted at scroll: 8000px
+
+Track #168:
+  Title: The Person You’d Like To Be
+  Artist: Barry Can't Swim
+  Spotify ID: 7645Cs9rO3J1OD2O3CQ10P
+  Spotify URI: spotify:track:7645Cs9rO3J1OD2O3CQ10P
+  Extracted at scroll: 8000px
+
+Track #169:
+  Title: reprogram
+  Artist: Kilo Kish
+  Spotify ID: 3rnu806sQS4sNydAjQRhdO
+  Spotify URI: spotify:track:3rnu806sQS4sNydAjQRhdO
+  Extracted at scroll: 8000px
+
+Track #170:
+  Title: Do You Wrong
+  Artist: Desmond
+  Spotify ID: 1fVMPkM0jXEZQj9s9GXWzw
+  Spotify URI: spotify:track:1fVMPkM0jXEZQj9s9GXWzw
+  Extracted at scroll: 8500px
+
+Track #171:
+  Title: scs - edit
+  Artist: Crookers
+  Spotify ID: 5xZTWcerOkechTLwXzh8uI
+  Spotify URI: spotify:track:5xZTWcerOkechTLwXzh8uI
+  Extracted at scroll: 8500px
+
+Track #172:
+  Title: Close - The Dare Remix
+  Artist: Elias Rønnenfelt
+  Spotify ID: 0DDd0hDnpVNO94wWoyYZ4M
+  Spotify URI: spotify:track:0DDd0hDnpVNO94wWoyYZ4M
+  Extracted at scroll: 8500px
+
+Track #173:
+  Title: Hell suite, Pt. II
+  Artist: DARKSIDE
+  Spotify ID: 1rQz1sbJCB2m2M6BUiQqB7
+  Spotify URI: spotify:track:1rQz1sbJCB2m2M6BUiQqB7
+  Extracted at scroll: 8500px
+
+Track #174:
+  Title: I don't wanna lose your love
+  Artist: Safario
+  Spotify ID: 7CoNwzd3uPoyiZ95LFbFL8
+  Spotify URI: spotify:track:7CoNwzd3uPoyiZ95LFbFL8
+  Extracted at scroll: 8500px
+
+Track #175:
+  Title: RIGIO (fall 4 u)
+  Artist: Samant
+  Spotify ID: 1IFZwCYqLH5tGfp0V9YP4L
+  Spotify URI: spotify:track:1IFZwCYqLH5tGfp0V9YP4L
+  Extracted at scroll: 8500px
+
+Track #176:
+  Title: FLY
+  Artist: Yetsuby
+  Spotify ID: 7MgHLgxnqVeu8bNAPX1KzA
+  Spotify URI: spotify:track:7MgHLgxnqVeu8bNAPX1KzA
+  Extracted at scroll: 8500px
+
+Track #177:
+  Title: Woes of The World
+  Artist: Saba
+  Spotify ID: 28swS5VUlel9BLsOmgcuxj
+  Spotify URI: spotify:track:28swS5VUlel9BLsOmgcuxj
+  Extracted at scroll: 8500px
+
+Track #178:
+  Title: 5
+  Artist: Dean Blunt
+  Spotify ID: 7CK4bpTIiYWYp478jgSlgp
+  Spotify URI: spotify:track:7CK4bpTIiYWYp478jgSlgp
+  Extracted at scroll: 8500px
+
+Track #179:
+  Title: hell888
+  Artist: SAIAH
+  Spotify ID: 2sdMQJyjky1sWpPZQstIwF
+  Spotify URI: spotify:track:2sdMQJyjky1sWpPZQstIwF
+  Extracted at scroll: 9000px
+
+Track #180:
+  Title: Don't Be Seen With Me
+  Artist: Avalon Emerson
+  Spotify ID: 1jNFU8ildH4gY9q4mbfjr3
+  Spotify URI: spotify:track:1jNFU8ildH4gY9q4mbfjr3
+  Extracted at scroll: 9000px
+
+Track #181:
+  Title: <<<<3333
+  Artist: Hadren
+  Spotify ID: 0B6m0N0hRcBbQUtOcfsJh7
+  Spotify URI: spotify:track:0B6m0N0hRcBbQUtOcfsJh7
+  Extracted at scroll: 9000px
+
+Track #182:
+  Title: Daria
+  Artist: Toro y Moi
+  Spotify ID: 2tkgYtgyl5CVafEr8ev25S
+  Spotify URI: spotify:track:2tkgYtgyl5CVafEr8ev25S
+  Extracted at scroll: 9000px
+
+Track #183:
+  Title: Stones Throw
+  Artist: Greentea Peng
+  Spotify ID: 1RsbQnbk4ZFYDhfgp3IAYY
+  Spotify URI: spotify:track:1RsbQnbk4ZFYDhfgp3IAYY
+  Extracted at scroll: 9000px
+
+Track #184:
+  Title: Armani Section
+  Artist: DJ Premier
+  Spotify ID: 7pgwaq8Kcrjaefu8sMHqvO
+  Spotify URI: spotify:track:7pgwaq8Kcrjaefu8sMHqvO
+  Extracted at scroll: 9000px
+
+Track #185:
+  Title: Omorfo Mou
+  Artist: Σtella
+  Spotify ID: 4KOhnlI6HqciJJYZILjylB
+  Spotify URI: spotify:track:4KOhnlI6HqciJJYZILjylB
+  Extracted at scroll: 9000px
+
+==================================================
+EXTRACTION SUMMARY:
+==================================================
+Positions found: 1 to 185
+Total tracks: 185
+Success rate: 100.0%
+Missing positions: None! ✅

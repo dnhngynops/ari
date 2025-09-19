@@ -24,16 +24,16 @@ https://open.spotify.com/playlist/1vKyneFOmvbWiB229jiPd0  # Rap Caviar 5/30/25 �
 # ===================================================================
 # 📊 CHARTS FOLDER
 # ===================================================================
-https://open.spotify.com/playlist/7BSMZt3wQyox87JmmFCbBF  # Billboard Hot 100 5/30/25 ✅
-https://open.spotify.com/playlist/6jbQmcdJpor6H1VnuDPsvN  # Todays Top Hits 5/30/25 ✅
-https://open.spotify.com/playlist/68q0MvEM2hTAfeIWTM1l6t  # Viral Hits 5/30/25 ✅
-https://open.spotify.com/playlist/71AG9IidPT5ncH772RJlF1  # Top 50 - Global ✅
+https://open.spotify.com/playlist/0LcdYl5suJyMcsuBtearEn  # Billboard Hot 100 5/30/25 ✅
+https://open.spotify.com/playlist/68q0MvEM2hTAfeIWTM1l6t  # Todays Top Hits 5/30/25 ✅
+https://open.spotify.com/playlist/47SxWTQvIzlxSsr0PWyYBR  # Viral Hits 5/30/25 ✅
+https://open.spotify.com/playlist/3cS7jw5qz9kNc2Bs0q4MAD  # Top 50 - Global ✅
 https://open.spotify.com/playlist/3z3bkxGyNnHfM5446446V6 # Top 50 - USA
 https://open.spotify.com/playlist/3RzGOPp7JZB5IJow8OPBBC  # Viral 50 - Global
 https://open.spotify.com/playlist/7fDTy5aeR5qxokuDtCJLZR # Viral 50 - USA
 
 # ===================================================================
-# 🌟 NEW MUSIC FRIDAY & MORE FOLDER
+# 🌟 NEW MUSIC FRIDAY & MORE FOLDER (ordered as they appear in your Spotify)
 # ===================================================================
 https://open.spotify.com/playlist/5qq8EzDcTjomKYvcxyY2bI  # New Music Friday
 https://open.spotify.com/playlist/6jbQmcdJpor6H1VnuDPsvN  # New Noise
@@ -43,20 +43,5 @@ https://open.spotify.com/playlist/71AG9IidPT5ncH772RJlF1  # Pop Rising
 # 🎵 OTHER GENRES (KEEPING FOR REFERENCE)
 # ===================================================================
 # 🤠 COUNTRY (from previous scraping)
-https://open.spotify.com/playlist/0LcdYl5suJyMcsuBtearEn  # Hot Country 5/30/25 ✅
-https://open.spotify.com/playlist/3cS7jw5qz9kNc2Bs0q4MAD  # New Boots 5/30/25 ✅
-
-# 🎵 POP (removed duplicate Pop Rising - now in New Music section above)
-
-# ===================================================================
-# 📊 SCRAPING STRATEGY
-# ===================================================================
-# PHASE 1: Rap focus (test all systems) = ~7 playlists
-# PHASE 2: Add Charts playlists = ~10 playlists total  
-# PHASE 3: Add New Music Friday & more = ~13 playlists total
-#
-# Expected data growth per phase:
-# - Phase 1: 350+ songs, 700+ songwriters (rap focus)
-# - Phase 2: 500+ songs, 1000+ songwriters (+ charts)
-# - Phase 3: 650+ songs, 1300+ songwriters (+ emerging)
-# =================================================================== 
+https://open.spotify.com/playlist/78aOOjpZRzZb8Mm6Jdp0Er  # Hot Country 5/30/25 ✅
+https://open.spotify.com/playlist/7BSMZt3wQyox87JmmFCbBF  # New Boots 5/30/25 ✅

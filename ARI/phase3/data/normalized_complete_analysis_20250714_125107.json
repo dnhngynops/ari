@@ -1,0 +1,79 @@
+{
+  "analysis": {
+    "summary": {
+      "total_artists": 914,
+      "successful_classifications": 876,
+      "failed_classifications": 38,
+      "success_rate": 95.84245076586433,
+      "avg_confidence": 0.7971755678866171,
+      "avg_songs_per_artist": 1.6783369803063457,
+      "avg_popularity": 65.44751086426702
+    },
+    "genre_distribution": {
+      "hip-hop": 279,
+      "alternative": 154,
+      "country": 119,
+      "other": 95,
+      "pop": 77,
+      "electronic": 55,
+      "UNKNOWN": 38,
+      "latin": 33,
+      "r&b": 32,
+      "rock": 24,
+      "folk": 7,
+      "jazz": 1
+    },
+    "market_segments": {
+      "Unknown": 914
+    },
+    "top_tags": {
+      "hip-hop/rap": 326,
+      "us hip-hop/rap": 284,
+      "us pop": 281,
+      "us country": 114,
+      "us rock": 109,
+      "chicago drill": 60,
+      "folk pop": 59,
+      "us r&b/soul": 54,
+      "us folk": 51,
+      "us dance": 42,
+      "uk pop": 41,
+      "us electronic": 39,
+      "punk": 35,
+      "us alternative": 34,
+      "dance": 34
+    },
+    "confidence_distribution": {
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "very_low": 876
+    },
+    "timestamp": "2025-07-14 12:51:07"
+  },
+  "results": [
+    {
+      "artist_name": "Morgan Wallen",
+      "genre": "country",
+      "confidence": 1.0,
+      "tags": [
+        "us country",
+        "us pop"
+      ],
+      "market_segment": "Unknown",
+      "song_count": 26,
+      "avg_popularity": 74.60714285714286,
+      "max_popularity": 92,
+      "min_popularity": 57,
+      "playlist_count": 4,
+      "playlists": [
+        "New Boots",
+        "Todays Top Hits",
+        "Top 50 - USA",
+        "Billboard Hot 100"
+      ],
+      "full_profile": {
+        "artist_name": "Morgan Wallen",
+        "artist_id": 212715,
+        "classifications": [
+          

@@ -45,7 +45,7 @@ def test_chrome_driver_creation():
     print(f"📊 Initial Chrome processes: {initial_chrome_count}")
     
     try:
-        from src.utils.chrome_driver_manager import ChromeDriverManager, test_driver_health
+        from core.utils.chrome_driver_manager import ChromeDriverManager, test_driver_health
         
         print("\n🔧 Creating ChromeDriverManager...")
         manager = ChromeDriverManager(use_project_profile=True)  # Use project profile (this works!)

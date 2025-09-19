@@ -1,0 +1,713 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250814_144731",
+    "extraction_timestamp": "2025-08-14T15:05:01.947156",
+    "category": "OTHER GENRES - EDITORIAL URLS",
+    "source_comment": "New Boots (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "New Boots",
+    "spotify_playlist_id": "37i9dQZF1DX8S0uQvJ4gaa",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX8S0uQvJ4gaa",
+    "category": "OTHER GENRES - EDITORIAL URLS",
+    "total_tracks": 99,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Holy Water",
+      "artist": "Marshmello",
+      "spotify_id": "5Xnkr4b6swk6BA5IinCIlU",
+      "spotify_uri": "spotify:track:5Xnkr4b6swk6BA5IinCIlU"
+    },
+    {
+      "position": 2,
+      "name": "Ain't A Bad Life",
+      "artist": "Thomas Rhett",
+      "spotify_id": "0tKsXVJc0aqLQ2NYOIOTPt",
+      "spotify_uri": "spotify:track:0tKsXVJc0aqLQ2NYOIOTPt"
+    },
+    {
+      "position": 3,
+      "name": "Hell At Night (feat. Ella Langley)",
+      "artist": "BigXthaPlug",
+      "spotify_id": "0U1nO2frLx8w2dIsfvlP1d",
+      "spotify_uri": "spotify:track:0U1nO2frLx8w2dIsfvlP1d"
+    },
+    {
+      "position": 4,
+      "name": "Ashes",
+      "artist": "Diplo",
+      "spotify_id": "0woFVeQqieB6EIH2Lm2lrQ",
+      "spotify_uri": "spotify:track:0woFVeQqieB6EIH2Lm2lrQ"
+    },
+    {
+      "position": 5,
+      "name": "Snakeskin",
+      "artist": "Tanner Adell",
+      "spotify_id": "199g0lSljCpMXZEhNPeX0w",
+      "spotify_uri": "spotify:track:199g0lSljCpMXZEhNPeX0w"
+    },
+    {
+      "position": 6,
+      "name": "Turn This Truck Around",
+      "artist": "Jordan Davis",
+      "spotify_id": "6Yvrv046xNsQXX3MirnO8l",
+      "spotify_uri": "spotify:track:6Yvrv046xNsQXX3MirnO8l"
+    },
+    {
+      "position": 7,
+      "name": "Funny Seeing You Here",
+      "artist": "Hudson Westbrook",
+      "spotify_id": "7BVzUgIqxwiwPbMz35z3ZE",
+      "spotify_uri": "spotify:track:7BVzUgIqxwiwPbMz35z3ZE"
+    },
+    {
+      "position": 8,
+      "name": "Home Tonight",
+      "artist": "Sam Barber",
+      "spotify_id": "7DzKcNfTSISDA9uBPavuaG",
+      "spotify_uri": "spotify:track:7DzKcNfTSISDA9uBPavuaG"
+    },
+    {
+      "position": 9,
+      "name": "Bowery (feat. Kings of Leon)",
+      "artist": "Zach Bryan",
+      "spotify_id": "0q3jlKYRjRw24PjrAwow1H",
+      "spotify_uri": "spotify:track:0q3jlKYRjRw24PjrAwow1H"
+    },
+    {
+      "position": 10,
+      "name": "Seventeen",
+      "artist": "Kameron Marlowe",
+      "spotify_id": "3Y86mi6er0gPd1iWSCZgow",
+      "spotify_uri": "spotify:track:3Y86mi6er0gPd1iWSCZgow"
+    },
+    {
+      "position": 11,
+      "name": "Cowboy Sh!t",
+      "artist": "Karley Scott Collins",
+      "spotify_id": "6JtXOrme67AbN3NAPNXpBs",
+      "spotify_uri": "spotify:track:6JtXOrme67AbN3NAPNXpBs"
+    },
+    {
+      "position": 12,
+      "name": "Forever Ain't Long Enough",
+      "artist": "Max McNown",
+      "spotify_id": "5bKXRRnFPZfKWP1iIzq0FV",
+      "spotify_uri": "spotify:track:5bKXRRnFPZfKWP1iIzq0FV"
+    },
+    {
+      "position": 13,
+      "name": "Little Things",
+      "artist": "Lauren Alaina",
+      "spotify_id": "1vQtS9oKsjY6tWr3CizNAl",
+      "spotify_uri": "spotify:track:1vQtS9oKsjY6tWr3CizNAl"
+    },
+    {
+      "position": 14,
+      "name": "How To Get Her",
+      "artist": "John Morgan",
+      "spotify_id": "2gyS1NY8ThGPxgQE08U6ea",
+      "spotify_uri": "spotify:track:2gyS1NY8ThGPxgQE08U6ea"
+    },
+    {
+      "position": 15,
+      "name": "Later Tonight",
+      "artist": "Josh Ross",
+      "spotify_id": "0y1ck7CTQGlC2pLz8GM0S7",
+      "spotify_uri": "spotify:track:0y1ck7CTQGlC2pLz8GM0S7"
+    },
+    {
+      "position": 16,
+      "name": "Really Wanna Know",
+      "artist": "Ole 60",
+      "spotify_id": "0XKCfmkCDYwYdd93H5vKre",
+      "spotify_uri": "spotify:track:0XKCfmkCDYwYdd93H5vKre"
+    },
+    {
+      "position": 17,
+      "name": "Faded Polaroids",
+      "artist": "Lanie Gardner",
+      "spotify_id": "6QReiqzyZkC0sgjiqTV5xk",
+      "spotify_uri": "spotify:track:6QReiqzyZkC0sgjiqTV5xk"
+    },
+    {
+      "position": 18,
+      "name": "Never Call Again",
+      "artist": "Gavin Adcock",
+      "spotify_id": "6cEckA5rG2RkkXKaqNMrt9",
+      "spotify_uri": "spotify:track:6cEckA5rG2RkkXKaqNMrt9"
+    },
+    {
+      "position": 19,
+      "name": "HEART HALF EMPTY (FEAT. LAUREN ALAINA)",
+      "artist": "Chase Matthew",
+      "spotify_id": "58fTwT5KI81Ktoi6Mjp1ZP",
+      "spotify_uri": "spotify:track:58fTwT5KI81Ktoi6Mjp1ZP"
+    },
+    {
+      "position": 20,
+      "name": "Spend Some Time There",
+      "artist": "Brian Kelley",
+      "spotify_id": "3QJEfLbiThKdtoGm0Yy89u",
+      "spotify_uri": "spotify:track:3QJEfLbiThKdtoGm0Yy89u"
+    },
+    {
+      "position": 21,
+      "name": "Made for Goodbyes",
+      "artist": "Blake Whiten",
+      "spotify_id": "3ZwblzGobTgNPuvAhgrBsr",
+      "spotify_uri": "spotify:track:3ZwblzGobTgNPuvAhgrBsr"
+    },
+    {
+      "position": 22,
+      "name": "the hell you are",
+      "artist": "Ashley Cooke",
+      "spotify_id": "6E02wi9oGn2EvKiLc2cuMv",
+      "spotify_uri": "spotify:track:6E02wi9oGn2EvKiLc2cuMv"
+    },
+    {
+      "position": 23,
+      "name": "Small Forever (feat. Brantley Gilbert)",
+      "artist": "George Birge",
+      "spotify_id": "5F8jWvnt5d8FDrA23u7bR3",
+      "spotify_uri": "spotify:track:5F8jWvnt5d8FDrA23u7bR3"
+    },
+    {
+      "position": 24,
+      "name": "Shooting Star (with Restless Road)",
+      "artist": "Sacha",
+      "spotify_id": "1oHguc7We32lsbkTqHIbaI",
+      "spotify_uri": "spotify:track:1oHguc7We32lsbkTqHIbaI"
+    },
+    {
+      "position": 25,
+      "name": "Making Good Time",
+      "artist": "Old Dominion",
+      "spotify_id": "4jh5v2PmmcryAzPnuEQjUG",
+      "spotify_uri": "spotify:track:4jh5v2PmmcryAzPnuEQjUG"
+    },
+    {
+      "position": 26,
+      "name": "I Mean It",
+      "artist": "Austin Snell",
+      "spotify_id": "7ppYbpPqxoNdyxm6117MVK",
+      "spotify_uri": "spotify:track:7ppYbpPqxoNdyxm6117MVK"
+    },
+    {
+      "position": 27,
+      "name": "Then You Happened",
+      "artist": "Kylie Morgan",
+      "spotify_id": "6ecMgHh6mgKLjBTM1BynhM",
+      "spotify_uri": "spotify:track:6ecMgHh6mgKLjBTM1BynhM"
+    },
+    {
+      "position": 28,
+      "name": "Sippin' On Top Of The World",
+      "artist": "Russell Dickerson",
+      "spotify_id": "1pEuPKfrpUPT5yYkPz2oHB",
+      "spotify_uri": "spotify:track:1pEuPKfrpUPT5yYkPz2oHB"
+    },
+    {
+      "position": 29,
+      "name": "MIGHT BE DANGEROUS",
+      "artist": "Tyler Braden",
+      "spotify_id": "7FdWBc0RRt4joQxSSJUnG0",
+      "spotify_uri": "spotify:track:7FdWBc0RRt4joQxSSJUnG0"
+    },
+    {
+      "position": 30,
+      "name": "Easy To Love",
+      "artist": "Dustin Lynch",
+      "spotify_id": "3yG18Ue8wjrlcHfCiKYgjs",
+      "spotify_uri": "spotify:track:3yG18Ue8wjrlcHfCiKYgjs"
+    },
+    {
+      "position": 31,
+      "name": "Straight For The Heart",
+      "artist": "Alexandra Kay",
+      "spotify_id": "7DsAMVDun1bm7bCowUCJ22",
+      "spotify_uri": "spotify:track:7DsAMVDun1bm7bCowUCJ22"
+    },
+    {
+      "position": 32,
+      "name": "Did It Anyway",
+      "artist": "ERNEST",
+      "spotify_id": "23sot0mxmxT3nhmxS4cNbb",
+      "spotify_uri": "spotify:track:23sot0mxmxT3nhmxS4cNbb"
+    },
+    {
+      "position": 33,
+      "name": "Of Course I Do",
+      "artist": "Lily Rose",
+      "spotify_id": "4AJklbk9XuVPBmf6Z80JVu",
+      "spotify_uri": "spotify:track:4AJklbk9XuVPBmf6Z80JVu"
+    },
+    {
+      "position": 34,
+      "name": "Forget Tonight (ft. Tyler Hubbard)",
+      "artist": "Steve Aoki",
+      "spotify_id": "31dKu1hasoYuOq0ycWL0QF",
+      "spotify_uri": "spotify:track:31dKu1hasoYuOq0ycWL0QF"
+    },
+    {
+      "position": 35,
+      "name": "New Country (feat. Blake Shelton)",
+      "artist": "Noah Cyrus",
+      "spotify_id": "3zgZgaTkhrEhP8isvTw4Fr",
+      "spotify_uri": "spotify:track:3zgZgaTkhrEhP8isvTw4Fr"
+    },
+    {
+      "position": 36,
+      "name": "Love Me Tonight",
+      "artist": "Jay Webb",
+      "spotify_id": "2xtJzZk0TkqB3wD6qaNKuw",
+      "spotify_uri": "spotify:track:2xtJzZk0TkqB3wD6qaNKuw"
+    },
+    {
+      "position": 37,
+      "name": "Tailspin",
+      "artist": "Whiskey Myers",
+      "spotify_id": "74ouav2arWYgDA656JHLzJ",
+      "spotify_uri": "spotify:track:74ouav2arWYgDA656JHLzJ"
+    },
+    {
+      "position": 38,
+      "name": "Water My Flowers",
+      "artist": "Old Dominion",
+      "spotify_id": "2sGoCU8KBOBlxWaAok6XWs",
+      "spotify_uri": "spotify:track:2sGoCU8KBOBlxWaAok6XWs"
+    },
+    {
+      "position": 39,
+      "name": "Back On Deseret",
+      "artist": "Brendan Walter",
+      "spotify_id": "65UW5vb1j5Z3oiOAnDRBqW",
+      "spotify_uri": "spotify:track:65UW5vb1j5Z3oiOAnDRBqW"
+    },
+    {
+      "position": 40,
+      "name": "Ain't Country",
+      "artist": "Elizabeth Nichols",
+      "spotify_id": "6fjJaCurUYhcMp9ZZ94u04",
+      "spotify_uri": "spotify:track:6fjJaCurUYhcMp9ZZ94u04"
+    },
+    {
+      "position": 41,
+      "name": "Stay Country or Die Tryin’",
+      "artist": "Blake Shelton",
+      "spotify_id": "2OVJMopnpJFev3n1NxDJ92",
+      "spotify_uri": "spotify:track:2OVJMopnpJFev3n1NxDJ92"
+    },
+    {
+      "position": 42,
+      "name": "Might Just Love You",
+      "artist": "Dalton Dover",
+      "spotify_id": "7zxSFHVLUGBqr1quBwzwjr",
+      "spotify_uri": "spotify:track:7zxSFHVLUGBqr1quBwzwjr"
+    },
+    {
+      "position": 43,
+      "name": "99",
+      "artist": "Noah Rinker",
+      "spotify_id": "22CKFavEurPuJJsOFaobac",
+      "spotify_uri": "spotify:track:22CKFavEurPuJJsOFaobac"
+    },
+    {
+      "position": 44,
+      "name": "Marlboro Man",
+      "artist": "Lauren Watkins",
+      "spotify_id": "6Wzl4TwDZLRDmFmv1KHyp5",
+      "spotify_uri": "spotify:track:6Wzl4TwDZLRDmFmv1KHyp5"
+    },
+    {
+      "position": 45,
+      "name": "Drink With You",
+      "artist": "Brett Young",
+      "spotify_id": "4vcPGltxw8ux0LOzcUnN0p",
+      "spotify_uri": "spotify:track:4vcPGltxw8ux0LOzcUnN0p"
+    },
+    {
+      "position": 46,
+      "name": "King Of The World",
+      "artist": "Billy Currington",
+      "spotify_id": "4Fsysn6VlEsrVUQVo8oKwD",
+      "spotify_uri": "spotify:track:4Fsysn6VlEsrVUQVo8oKwD"
+    },
+    {
+      "position": 47,
+      "name": "Bad As I Used To Be (From F1® The Movie)",
+      "artist": "Chris Stapleton",
+      "spotify_id": "5r2PhhTusIuX91ZGLqtzvk",
+      "spotify_uri": "spotify:track:5r2PhhTusIuX91ZGLqtzvk"
+    },
+    {
+      "position": 48,
+      "name": "20 Cigarettes",
+      "artist": "Morgan Wallen",
+      "spotify_id": "0YsIYFRoxkmEvbKCwTp0Tg",
+      "spotify_uri": "spotify:track:0YsIYFRoxkmEvbKCwTp0Tg"
+    },
+    {
+      "position": 49,
+      "name": "The Easy Part",
+      "artist": "Gabby Barrett",
+      "spotify_id": "4jXhn6VdZJ9Em2oQoBCRdL",
+      "spotify_uri": "spotify:track:4jXhn6VdZJ9Em2oQoBCRdL"
+    },
+    {
+      "position": 50,
+      "name": "Somebody Single",
+      "artist": "Austin Williams",
+      "spotify_id": "0o9GNazjKvX09AIwKM8Td0",
+      "spotify_uri": "spotify:track:0o9GNazjKvX09AIwKM8Td0"
+    },
+    {
+      "position": 51,
+      "name": "Glass Half Empty",
+      "artist": "Midland",
+      "spotify_id": "0cwo2CCBN8M8HuFm2pVvL0",
+      "spotify_uri": "spotify:track:0cwo2CCBN8M8HuFm2pVvL0"
+    },
+    {
+      "position": 52,
+      "name": "Sex, Drugs, & Country Music",
+      "artist": "Carter Faith",
+      "spotify_id": "7FzbROJvb1vzrwnmkK5EC5",
+      "spotify_uri": "spotify:track:7FzbROJvb1vzrwnmkK5EC5"
+    },
+    {
+      "position": 53,
+      "name": "She Hates Me",
+      "artist": "Dierks Bentley",
+      "spotify_id": "1WC0EjP2RnxCeKAQ1STsSM",
+      "spotify_uri": "spotify:track:1WC0EjP2RnxCeKAQ1STsSM"
+    },
+    {
+      "position": 54,
+      "name": "Whiskey Said (feat. Lee Brice)",
+      "artist": "Scotty McCreery",
+      "spotify_id": "22BDV3A4NvKIj3bZNufyIP",
+      "spotify_uri": "spotify:track:22BDV3A4NvKIj3bZNufyIP"
+    },
+    {
+      "position": 55,
+      "name": "Leaving Carolina",
+      "artist": "Ty Myers",
+      "spotify_id": "5smjahcnDCjHK53UeG4YRt",
+      "spotify_uri": "spotify:track:5smjahcnDCjHK53UeG4YRt"
+    },
+    {
+      "position": 56,
+      "name": "Chainsmokin Memories",
+      "artist": "Thelma & James",
+      "spotify_id": "7wOSFDy8zijPSlA3y064Oz",
+      "spotify_uri": "spotify:track:7wOSFDy8zijPSlA3y064Oz"
+    },
+    {
+      "position": 57,
+      "name": "Till I Can't, I Will",
+      "artist": "Dylan Scott",
+      "spotify_id": "3GLjg6Zmjw3gPrKUheQZfR",
+      "spotify_uri": "spotify:track:3GLjg6Zmjw3gPrKUheQZfR"
+    },
+    {
+      "position": 58,
+      "name": "Bartender In Destin - Acoustic",
+      "artist": "Riley Green",
+      "spotify_id": "4kXx6CEEqO47DWccKO4KBQ",
+      "spotify_uri": "spotify:track:4kXx6CEEqO47DWccKO4KBQ"
+    },
+    {
+      "position": 59,
+      "name": "Sorryville",
+      "artist": "Dylan Marlowe",
+      "spotify_id": "2Ri6KgtAyWJwJNc8ooQcGs",
+      "spotify_uri": "spotify:track:2Ri6KgtAyWJwJNc8ooQcGs"
+    },
+    {
+      "position": 60,
+      "name": "Oh, Anna!",
+      "artist": "Dasha",
+      "spotify_id": "6VyrfS9m8W5TrLBzv0SlrY",
+      "spotify_uri": "spotify:track:6VyrfS9m8W5TrLBzv0SlrY"
+    },
+    {
+      "position": 61,
+      "name": "Lasso",
+      "artist": "Jake Banfield",
+      "spotify_id": "3avjQYeEgR9ko93lnMy2m9",
+      "spotify_uri": "spotify:track:3avjQYeEgR9ko93lnMy2m9"
+    },
+    {
+      "position": 62,
+      "name": "Old Habits",
+      "artist": "Waylon Wyatt",
+      "spotify_id": "4uIU4x2TFZCVLM4bFDIyF5",
+      "spotify_uri": "spotify:track:4uIU4x2TFZCVLM4bFDIyF5"
+    },
+    {
+      "position": 63,
+      "name": "Life Behind Bars",
+      "artist": "Zach John King",
+      "spotify_id": "2xa6tkIvKAtbjIirdxJXcd",
+      "spotify_uri": "spotify:track:2xa6tkIvKAtbjIirdxJXcd"
+    },
+    {
+      "position": 64,
+      "name": "Wish You Well",
+      "artist": "Avery Anna",
+      "spotify_id": "5X6S88RJgbrKIUwVFfRCaT",
+      "spotify_uri": "spotify:track:5X6S88RJgbrKIUwVFfRCaT"
+    },
+    {
+      "position": 65,
+      "name": "Washed",
+      "artist": "The Jack Wharff Band",
+      "spotify_id": "0bgijbvBSiTi4slIRi1OwC",
+      "spotify_uri": "spotify:track:0bgijbvBSiTi4slIRi1OwC"
+    },
+    {
+      "position": 66,
+      "name": "Get Me Gone",
+      "artist": "Drew Baldridge",
+      "spotify_id": "4v6zAvvrFmfGjKRlPgJEKp",
+      "spotify_uri": "spotify:track:4v6zAvvrFmfGjKRlPgJEKp"
+    },
+    {
+      "position": 67,
+      "name": "Water At A Wedding",
+      "artist": "Greylan James",
+      "spotify_id": "6h1vhmOA7RdRQACZ0yjGDq",
+      "spotify_uri": "spotify:track:6h1vhmOA7RdRQACZ0yjGDq"
+    },
+    {
+      "position": 68,
+      "name": "Live Without (feat. Maddie & Tae)",
+      "artist": "Colbie Caillat",
+      "spotify_id": "03WVsDa37QrOoZFmT64ngQ",
+      "spotify_uri": "spotify:track:03WVsDa37QrOoZFmT64ngQ"
+    },
+    {
+      "position": 69,
+      "name": "It Ain’t The Whiskey",
+      "artist": "Jake Worthington",
+      "spotify_id": "0AsrOS8HktHe9TaB1i9W3v",
+      "spotify_uri": "spotify:track:0AsrOS8HktHe9TaB1i9W3v"
+    },
+    {
+      "position": 70,
+      "name": "I Ain't Worried About It",
+      "artist": "Zac Brown Band",
+      "spotify_id": "1Oy43PnF4oNGIZhDr6h93z",
+      "spotify_uri": "spotify:track:1Oy43PnF4oNGIZhDr6h93z"
+    },
+    {
+      "position": 71,
+      "name": "BAD NIGHT (KARMA)",
+      "artist": "Graham Barham",
+      "spotify_id": "6Zg5qaK9R5b3bVOsCcC0nt",
+      "spotify_uri": "spotify:track:6Zg5qaK9R5b3bVOsCcC0nt"
+    },
+    {
+      "position": 72,
+      "name": "Sippin Country",
+      "artist": "Lil Man J",
+      "spotify_id": "04uX1QLFvK4AnJTiPsh2Jq",
+      "spotify_uri": "spotify:track:04uX1QLFvK4AnJTiPsh2Jq"
+    },
+    {
+      "position": 73,
+      "name": "WILD",
+      "artist": "Adrien Nunez",
+      "spotify_id": "3i8oDYGM4XsYc8Gyu0OVmq",
+      "spotify_uri": "spotify:track:3i8oDYGM4XsYc8Gyu0OVmq"
+    },
+    {
+      "position": 74,
+      "name": "Bottomland",
+      "artist": "HARDY",
+      "spotify_id": "22OpfWDEjI9AknQur5IdNZ",
+      "spotify_uri": "spotify:track:22OpfWDEjI9AknQur5IdNZ"
+    },
+    {
+      "position": 75,
+      "name": "White Limousine",
+      "artist": "Hailey Whitters",
+      "spotify_id": "1Jb4Vy5d4iYSr2PWDxvzOo",
+      "spotify_uri": "spotify:track:1Jb4Vy5d4iYSr2PWDxvzOo"
+    },
+    {
+      "position": 76,
+      "name": "Music for the Soul",
+      "artist": "Sam Barber",
+      "spotify_id": "2CkZIsVGVK7vOpWlPjJ2SE",
+      "spotify_uri": "spotify:track:2CkZIsVGVK7vOpWlPjJ2SE"
+    },
+    {
+      "position": 77,
+      "name": "Two Tone Trippin'",
+      "artist": "Chase Rice",
+      "spotify_id": "58JH7sFoz0CBYQymsE3KXL",
+      "spotify_uri": "spotify:track:58JH7sFoz0CBYQymsE3KXL"
+    },
+    {
+      "position": 78,
+      "name": "Let You Down",
+      "artist": "Matt Schuster",
+      "spotify_id": "3NgFlvOUSPL6wxRS1IjlGK",
+      "spotify_uri": "spotify:track:3NgFlvOUSPL6wxRS1IjlGK"
+    },
+    {
+      "position": 79,
+      "name": "You’re Breaking My Heart (Cecilia)",
+      "artist": "Priscilla Block",
+      "spotify_id": "4eQ9tFefGRZ4oE9leQT4di",
+      "spotify_uri": "spotify:track:4eQ9tFefGRZ4oE9leQT4di"
+    },
+    {
+      "position": 80,
+      "name": "Gasoline & Matches",
+      "artist": "Cameron Whitcomb",
+      "spotify_id": "0xii687ClH6fEvkLJfFAgQ",
+      "spotify_uri": "spotify:track:0xii687ClH6fEvkLJfFAgQ"
+    },
+    {
+      "position": 81,
+      "name": "Hangin’ On",
+      "artist": "Dylan Gossett",
+      "spotify_id": "4H1lx071cGLnZ3Ct8q2mmd",
+      "spotify_uri": "spotify:track:4H1lx071cGLnZ3Ct8q2mmd"
+    },
+    {
+      "position": 82,
+      "name": "My Truck, Some Weed, and a Guitar",
+      "artist": "Bayker Blankenship",
+      "spotify_id": "3fz8uYbzhg08cYe7KraTWD",
+      "spotify_uri": "spotify:track:3fz8uYbzhg08cYe7KraTWD"
+    },
+    {
+      "position": 83,
+      "name": "Chevy Silverado",
+      "artist": "Bailey Zimmerman",
+      "spotify_id": "4d7xkIulyiI53l1n4K2Nor",
+      "spotify_uri": "spotify:track:4d7xkIulyiI53l1n4K2Nor"
+    },
+    {
+      "position": 84,
+      "name": "Thinkin' Bout That",
+      "artist": "Tigirlily Gold",
+      "spotify_id": "1qF4gsQbJQiUHToLcg3MaE",
+      "spotify_uri": "spotify:track:1qF4gsQbJQiUHToLcg3MaE"
+    },
+    {
+      "position": 85,
+      "name": "Darlin'",
+      "artist": "Hudson Westbrook",
+      "spotify_id": "69nGnXCmSpxnlY2L0RJ5id",
+      "spotify_uri": "spotify:track:69nGnXCmSpxnlY2L0RJ5id"
+    },
+    {
+      "position": 86,
+      "name": "South Of Sanity",
+      "artist": "Zach Top",
+      "spotify_id": "0pwAGmv0r5LeEWaIIAK384",
+      "spotify_uri": "spotify:track:0pwAGmv0r5LeEWaIIAK384"
+    },
+    {
+      "position": 87,
+      "name": "Broken Wing Bird (feat. Sierra Ferrell)",
+      "artist": "Kashus Culpepper",
+      "spotify_id": "3PJffkCcfVxEs4ciUHKo8R",
+      "spotify_uri": "spotify:track:3PJffkCcfVxEs4ciUHKo8R"
+    },
+    {
+      "position": 88,
+      "name": "Scornful Woman",
+      "artist": "Oliver Anthony Music",
+      "spotify_id": "5oEM9EDKL9y4XLTJzi0g96",
+      "spotify_uri": "spotify:track:5oEM9EDKL9y4XLTJzi0g96"
+    },
+    {
+      "position": 89,
+      "name": "17 Year Old Problems",
+      "artist": "Walker Hayes",
+      "spotify_id": "3s2n8ZRczRqkwRlfq9LKdd",
+      "spotify_uri": "spotify:track:3s2n8ZRczRqkwRlfq9LKdd"
+    },
+    {
+      "position": 90,
+      "name": "Killin’ Me",
+      "artist": "Parker McCollum",
+      "spotify_id": "6rznVDgylyz2uq9MxJNsnV",
+      "spotify_uri": "spotify:track:6rznVDgylyz2uq9MxJNsnV"
+    },
+    {
+      "position": 91,
+      "name": "Strangers",
+      "artist": "Erin Kinsey",
+      "spotify_id": "71VQ7S0q1Nyjv0DeY2xhqI",
+      "spotify_uri": "spotify:track:71VQ7S0q1Nyjv0DeY2xhqI"
+    },
+    {
+      "position": 92,
+      "name": "Here Today (feat. Jamey Johnson & Kaitlin Butts)",
+      "artist": "Marcus King",
+      "spotify_id": "1ybGM7mWi2HE2mBlfTPaMb",
+      "spotify_uri": "spotify:track:1ybGM7mWi2HE2mBlfTPaMb"
+    },
+    {
+      "position": 93,
+      "name": "I Didn't Come Here To Leave",
+      "artist": "Chris Young",
+      "spotify_id": "447tgGkTJH8szI0kxbFy9q",
+      "spotify_uri": "spotify:track:447tgGkTJH8szI0kxbFy9q"
+    },
+    {
+      "position": 94,
+      "name": "Long Live Country",
+      "artist": "Shane Profitt",
+      "spotify_id": "5cazx84JWJXHE8ASMXTCtE",
+      "spotify_uri": "spotify:track:5cazx84JWJXHE8ASMXTCtE"
+    },
+    {
+      "position": 95,
+      "name": "Heart of Stone",
+      "artist": "Jelly Roll",
+      "spotify_id": "6kMhR33cCmIieswEFhgNjr",
+      "spotify_uri": "spotify:track:6kMhR33cCmIieswEFhgNjr"
+    },
+    {
+      "position": 96,
+      "name": "Rattlesnake Preacher",
+      "artist": "Ashley McBryde",
+      "spotify_id": "0SWHS54IqnYyLSYifmhXI7",
+      "spotify_uri": "spotify:track:0SWHS54IqnYyLSYifmhXI7"
+    },
+    {
+      "position": 97,
+      "name": "Dodge a Bullet",
+      "artist": "Corey Kent",
+      "spotify_id": "2jzinvUUX94JyPd29xxepc",
+      "spotify_uri": "spotify:track:2jzinvUUX94JyPd29xxepc"
+    },
+    {
+      "position": 98,
+      "name": "Dreams to Dream",
+      "artist": "Jake Owen",
+      "spotify_id": "1JgWKoJDSOzwYnEtBvHENv",
+      "spotify_uri": "spotify:track:1JgWKoJDSOzwYnEtBvHENv"
+    },
+    {
+      "position": 99,
+      "name": "We Can Always Move On",
+      "artist": "Cole Swindell",
+      "spotify_id": "616Xu0RK8RbTkYSDIkB60B",
+      "spotify_uri": "spotify:track:616Xu0RK8RbTkYSDIkB60B"
+    }
+  ]
+}

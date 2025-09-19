@@ -1,0 +1,156 @@
+{
+  "Metro Boomin": {
+    "publishers": [
+      {
+        "publisher": "Universal Music Publishing Group",
+        "confidence": 1.5,
+        "occurrences": 4,
+        "date": null,
+        "url": "https://www.universalmusic.com/metro-boomin-announces-boominati-worldwide-label-partnership-republic-records-universal-music-group/",
+        "source": "General page"
+      },
+      {
+        "publisher": "Sony Music Publishing",
+        "confidence": 0.9,
+        "occurrences": 1,
+        "date": null,
+        "url": "https://variety.com/2023/music/news/metro-boomin-shamrock-capital-catalog-1235544096/",
+        "source": "Music Publication"
+      }
+    ],
+    "captured_urls": {
+      "wikipedia": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metro_Boomin",
+          "title": "Metro Boomin",
+          "snippet": "Metro BoominWikipediahttps://en.wikipedia.org \u203a wiki \u203a Metro_Boomin",
+          "type": "wikipedia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Metro_Boomin",
+          "title": "Metro Boomin",
+          "snippet": "Metro BoominWikipediahttps://en.wikipedia.org \u203a wiki \u203a Metro_Boomin",
+          "type": "wikipedia"
+        }
+      ],
+      "official_website": [],
+      "roster_page": [],
+      "spotify_songwriter": [],
+      "instagram": [
+        {
+          "url": "https://www.instagram.com/metroboomin/",
+          "title": "Young Metro 3 Times \ud83d\udc94 (@metroboomin)",
+          "snippet": "Young Metro 3 Times \ud83d\udc94 (@metroboomin)Instagram\u00a0\u00b7\u00a0metroboomin11M+ followers",
+          "type": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/metroboomin/",
+          "title": "Young Metro 3 Times \ud83d\udc94 (@metroboomin)",
+          "snippet": "Young Metro 3 Times \ud83d\udc94 (@metroboomin)Instagram\u00a0\u00b7\u00a0metroboomin11M+ followers",
+          "type": "instagram"
+        }
+      ],
+      "genius": [],
+      "other_valuable": [
+        {
+          "url": "https://variety.com/2023/music/news/metro-boomin-shamrock-capital-catalog-1235544096/",
+          "title": "Shamrock Capital Acquires Metro Boomin's Publishing ...",
+          "snippet": "Shamrock Capital Acquires Metro Boomin's Publishing ...Varietyhttps://variety.com \u203a music \u203a news \u203a metro-boomin-sha...",
+          "type": "industry_publication"
+        },
+        {
+          "url": "https://www.musicbusinessworldwide.com/shamrock-buys-portion-of-metro-boomins-publishing-catalog-for-nearly-70m-report/",
+          "title": "Shamrock buys portion of Metro Boomin's publishing ...",
+          "snippet": "Shamrock buys portion of Metro Boomin's publishing ...Music Business Worldwidehttps://www.musicbusinessworldwide.com \u203a shamrock-...",
+          "type": "industry_publication"
+        },
+        {
+          "url": "https://www.billboard.com/pro/metro-boomin-sold-publishing-catalog-shamrock-price/",
+          "title": "Metro Boomin Sells Publishing Catalog to Shamrock for ...",
+          "snippet": "Metro Boomin Sells Publishing Catalog to Shamrock for ...Billboardhttps://www.billboard.com \u203a Business \u203a Publishing",
+          "type": "industry_publication"
+        }
+      ]
+    },
+    "url_summary": {
+      "wikipedia": 2,
+      "official_website": 0,
+      "roster_page": 0,
+      "spotify_songwriter": 0,
+      "instagram": 2,
+      "genius": 0,
+      "other_valuable": 3,
+      "total_captured": 7
+    }
+  },
+  "Hit-Boy": {
+    "publishers": [
+      {
+        "publisher": "Universal Music Publishing Group",
+        "confidence": 1.5,
+        "occurrences": 5,
+        "date": null,
+        "url": "https://afrotech.com/hit-boy-music-deal-universal-explained",
+        "source": "General page"
+      }
+    ],
+    "captured_urls": {
+      "wikipedia": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hit-Boy",
+          "title": "Hit-Boy",
+          "snippet": "Hit-BoyWikipediahttps://en.wikipedia.org \u203a wiki \u203a Hit-Boy",
+          "type": "wikipedia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hit-Boy",
+          "title": "Hit-Boy",
+          "snippet": "Hit-BoyWikipediahttps://en.wikipedia.org \u203a wiki \u203a Hit-Boy",
+          "type": "wikipedia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hit-Boy_production_discography",
+          "title": "Hit-Boy production discography",
+          "snippet": "Hit-Boy production discographyWikipediahttps://en.wikipedia.org \u203a wiki \u203a Hit-Boy_production_d...",
+          "type": "wikipedia"
+        }
+      ],
+      "official_website": [
+        {
+          "url": "https://www.hit-boy.com/",
+          "title": "Hit Boy: Home",
+          "snippet": "Hit Boy: Homehit-boy.comhttps://www.hit-boy.com",
+          "type": "official_website"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/hit-boy-the-producers/pl.b77b554ce0df4e609e7bc2715ffce05b",
+          "title": "Hit-Boy: The Producers - Playlist",
+          "snippet": "Hit-Boy: The Producers - PlaylistApple Musichttps://music.apple.com \u203a playlist \u203a hit-boy-the-producers",
+          "type": "official_website"
+        }
+      ],
+      "roster_page": [],
+      "spotify_songwriter": [],
+      "instagram": [],
+      "genius": [
+        {
+          "url": "https://genius.com/artists/Hit-boy",
+          "title": "Hit-Boy Lyrics, Songs, and Albums",
+          "snippet": "Hit-Boy Lyrics, Songs, and AlbumsGeniushttps://genius.com \u203a artists \u203a Hit-boy",
+          "type": "genius"
+        }
+      ],
+      "other_valuable": []
+    },
+    "url_summary": {
+      "wikipedia": 3,
+      "official_website": 2,
+      "roster_page": 0,
+      "spotify_songwriter": 0,
+      "instagram": 0,
+      "genius": 1,
+      "other_valuable": 0,
+      "total_captured": 6
+    }
+  }
+}

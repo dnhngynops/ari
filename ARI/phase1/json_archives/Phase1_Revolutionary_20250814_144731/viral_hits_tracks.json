@@ -1,0 +1,370 @@
+{
+  "extraction_session": {
+    "session_name": "Phase1_Revolutionary_20250814_144731",
+    "extraction_timestamp": "2025-08-14T14:57:13.400968",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "source_comment": "Viral Hits (EDITORIAL)",
+    "method": "Phase 1 Revolutionary Extractor"
+  },
+  "playlist_info": {
+    "name": "Viral Hits",
+    "spotify_playlist_id": "37i9dQZF1DX2L0iB23Enbq",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX2L0iB23Enbq",
+    "category": "CHARTS FOLDER - EDITORIAL URLS",
+    "total_tracks": 50,
+    "extraction_method": "Progressive Virtual Window Capture",
+    "success_rate": "100.0%"
+  },
+  "tracks": [
+    {
+      "position": 1,
+      "name": "Illegal",
+      "artist": "PinkPantheress",
+      "spotify_id": "1WmBVbFmLt0w6zPP37TeCG",
+      "spotify_uri": "spotify:track:1WmBVbFmLt0w6zPP37TeCG"
+    },
+    {
+      "position": 2,
+      "name": "Hold My Hand",
+      "artist": "Jess Glynne",
+      "spotify_id": "1i1rNVtxbE7rdFfpHuNq2j",
+      "spotify_uri": "spotify:track:1i1rNVtxbE7rdFfpHuNq2j"
+    },
+    {
+      "position": 3,
+      "name": "Shake It To The Max (FLY) - Remix",
+      "artist": "MOLIY",
+      "spotify_id": "0QCIpQV3twfqo9kh0t8Zza",
+      "spotify_uri": "spotify:track:0QCIpQV3twfqo9kh0t8Zza"
+    },
+    {
+      "position": 4,
+      "name": "Golden",
+      "artist": "HUNTR/X",
+      "spotify_id": "1CPZ5BxNNd0n0nF4Orb9JS",
+      "spotify_uri": "spotify:track:1CPZ5BxNNd0n0nF4Orb9JS"
+    },
+    {
+      "position": 5,
+      "name": "party 4 u",
+      "artist": "Charli xcx",
+      "spotify_id": "2RdEC8Ff83WkX7kDVCHseE",
+      "spotify_uri": "spotify:track:2RdEC8Ff83WkX7kDVCHseE"
+    },
+    {
+      "position": 6,
+      "name": "Someone To Call My Lover",
+      "artist": "Janet Jackson",
+      "spotify_id": "43zr9kKkeiQrshvYuvNtfM",
+      "spotify_uri": "spotify:track:43zr9kKkeiQrshvYuvNtfM"
+    },
+    {
+      "position": 7,
+      "name": "My Bubble Gum",
+      "artist": "Rasheeda",
+      "spotify_id": "5HisZG8bEnzEW20qdq2wn8",
+      "spotify_uri": "spotify:track:5HisZG8bEnzEW20qdq2wn8"
+    },
+    {
+      "position": 8,
+      "name": "Chest Pain (I Love)",
+      "artist": "Malcolm Todd",
+      "spotify_id": "3gPYoFtn70aTgl546XVSET",
+      "spotify_uri": "spotify:track:3gPYoFtn70aTgl546XVSET"
+    },
+    {
+      "position": 9,
+      "name": "Good People Do Bad Things",
+      "artist": "The Ting Tings",
+      "spotify_id": "493EqYnNogT9DZcEyq4cXS",
+      "spotify_uri": "spotify:track:493EqYnNogT9DZcEyq4cXS"
+    },
+    {
+      "position": 10,
+      "name": "Anxiety",
+      "artist": "Doechii",
+      "spotify_id": "1musbempyJAw5gfSKZHXP9",
+      "spotify_uri": "spotify:track:1musbempyJAw5gfSKZHXP9"
+    },
+    {
+      "position": 11,
+      "name": "Hometown Glory",
+      "artist": "Adele",
+      "spotify_id": "19QzuPTNZHJ2SEu5LCQTGI",
+      "spotify_uri": "spotify:track:19QzuPTNZHJ2SEu5LCQTGI"
+    },
+    {
+      "position": 12,
+      "name": "Father Figure - Remastered - featured in 'Babygirl'",
+      "artist": "George Michael",
+      "spotify_id": "6eL7t6s1AL4l982wfAU8pv",
+      "spotify_uri": "spotify:track:6eL7t6s1AL4l982wfAU8pv"
+    },
+    {
+      "position": 13,
+      "name": "Headphones On",
+      "artist": "Addison Rae",
+      "spotify_id": "1efXUbx5gsLd2sqjszBtx1",
+      "spotify_uri": "spotify:track:1efXUbx5gsLd2sqjszBtx1"
+    },
+    {
+      "position": 14,
+      "name": "Spring Into Summer",
+      "artist": "Lizzy McAlpine",
+      "spotify_id": "6oCXDaFZYL7sHnowv6pdXb",
+      "spotify_uri": "spotify:track:6oCXDaFZYL7sHnowv6pdXb"
+    },
+    {
+      "position": 15,
+      "name": "IN YOUR EYES",
+      "artist": "Snoh Aalegra",
+      "spotify_id": "1wjDFBUOMuZKm1eJ8GzRBX",
+      "spotify_uri": "spotify:track:1wjDFBUOMuZKm1eJ8GzRBX"
+    },
+    {
+      "position": 16,
+      "name": "Messy",
+      "artist": "Lola Young",
+      "spotify_id": "3SKH53SPQbEnZR4cJPVaz2",
+      "spotify_uri": "spotify:track:3SKH53SPQbEnZR4cJPVaz2"
+    },
+    {
+      "position": 17,
+      "name": "Spin Again",
+      "artist": "Lil Uzi Vert",
+      "spotify_id": "1pDbGAAH5GQ8U0KG4fI77H",
+      "spotify_uri": "spotify:track:1pDbGAAH5GQ8U0KG4fI77H"
+    },
+    {
+      "position": 18,
+      "name": "All The Way (feat. Bailey Zimmerman)",
+      "artist": "BigXthaPlug",
+      "spotify_id": "73kIKvg65QWieOKXIwyLJP",
+      "spotify_uri": "spotify:track:73kIKvg65QWieOKXIwyLJP"
+    },
+    {
+      "position": 19,
+      "name": "WTHELLY",
+      "artist": "Rob49",
+      "spotify_id": "03gyVoP8A8A3mdcGMxcHqD",
+      "spotify_uri": "spotify:track:03gyVoP8A8A3mdcGMxcHqD"
+    },
+    {
+      "position": 20,
+      "name": "Dark Thoughts",
+      "artist": "Lil Tecca",
+      "spotify_id": "7EW7Yivb93qKAtp5qEm5of",
+      "spotify_uri": "spotify:track:7EW7Yivb93qKAtp5qEm5of"
+    },
+    {
+      "position": 21,
+      "name": "NOKIA",
+      "artist": "Drake",
+      "spotify_id": "2u9S9JJ6hTZS3Vf22HOZKg",
+      "spotify_uri": "spotify:track:2u9S9JJ6hTZS3Vf22HOZKg"
+    },
+    {
+      "position": 22,
+      "name": "We Hug Now",
+      "artist": "Sydney Rose",
+      "spotify_id": "7zFio8WT0tTBqLs1pXYKqy",
+      "spotify_uri": "spotify:track:7zFio8WT0tTBqLs1pXYKqy"
+    },
+    {
+      "position": 23,
+      "name": "DtMF",
+      "artist": "Bad Bunny",
+      "spotify_id": "3sK8wGT43QFpWrvNQsrQya",
+      "spotify_uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+    },
+    {
+      "position": 24,
+      "name": "undressed",
+      "artist": "sombr",
+      "spotify_id": "4AajxCEwGEsmHmT4H1TwjY",
+      "spotify_uri": "spotify:track:4AajxCEwGEsmHmT4H1TwjY"
+    },
+    {
+      "position": 25,
+      "name": "Real Man",
+      "artist": "beabadoobee",
+      "spotify_id": "0OpC8hRrbsh24taKOsQBEX",
+      "spotify_uri": "spotify:track:0OpC8hRrbsh24taKOsQBEX"
+    },
+    {
+      "position": 26,
+      "name": "Tweaker",
+      "artist": "GELO",
+      "spotify_id": "7HDq8aEtkBeZq7gfzYjW28",
+      "spotify_uri": "spotify:track:7HDq8aEtkBeZq7gfzYjW28"
+    },
+    {
+      "position": 27,
+      "name": "Sticky (feat. GloRilla, Sexyy Red & Lil Wayne)",
+      "artist": "Tyler, The Creator",
+      "spotify_id": "3tFed7YsjGnIfxeLEQwx3R",
+      "spotify_uri": "spotify:track:3tFed7YsjGnIfxeLEQwx3R"
+    },
+    {
+      "position": 28,
+      "name": "Sports car",
+      "artist": "Tate McRae",
+      "spotify_id": "2zOmS55knKWSgScYPTNmGQ",
+      "spotify_uri": "spotify:track:2zOmS55knKWSgScYPTNmGQ"
+    },
+    {
+      "position": 29,
+      "name": "MUTT",
+      "artist": "Leon Thomas",
+      "spotify_id": "1mh9eHVRdNhzryG43PXdW1",
+      "spotify_uri": "spotify:track:1mh9eHVRdNhzryG43PXdW1"
+    },
+    {
+      "position": 30,
+      "name": "No One Noticed",
+      "artist": "The Marías",
+      "spotify_id": "3siwsiaEoU4Kuuc9WKMUy5",
+      "spotify_uri": "spotify:track:3siwsiaEoU4Kuuc9WKMUy5"
+    },
+    {
+      "position": 31,
+      "name": "Pasaporte",
+      "artist": "Rauw Alejandro",
+      "spotify_id": "3LkVlYZK41uDwBHX26m8mi",
+      "spotify_uri": "spotify:track:3LkVlYZK41uDwBHX26m8mi"
+    },
+    {
+      "position": 32,
+      "name": "Cant Go Broke - Remix",
+      "artist": "ZEDDY WILL",
+      "spotify_id": "7AoojPsB5RqnlgmAbBTelz",
+      "spotify_uri": "spotify:track:7AoojPsB5RqnlgmAbBTelz"
+    },
+    {
+      "position": 33,
+      "name": "Seasons",
+      "artist": "Sam Austins",
+      "spotify_id": "0GzqA980TSsNnqKQbIQyHn",
+      "spotify_uri": "spotify:track:0GzqA980TSsNnqKQbIQyHn"
+    },
+    {
+      "position": 34,
+      "name": "POOKIE'S REQUIEM",
+      "artist": "SAILORR",
+      "spotify_id": "2rasIBA2SkmO7QC2aqakw4",
+      "spotify_uri": "spotify:track:2rasIBA2SkmO7QC2aqakw4"
+    },
+    {
+      "position": 35,
+      "name": "Maps",
+      "artist": "Yeah Yeah Yeahs",
+      "spotify_id": "0hDQV9X1Da5JrwhK8gu86p",
+      "spotify_uri": "spotify:track:0hDQV9X1Da5JrwhK8gu86p"
+    },
+    {
+      "position": 36,
+      "name": "Pop Out",
+      "artist": "Big Boogie",
+      "spotify_id": "6mSJEqkgiBMtqZSXSMvb4s",
+      "spotify_uri": "spotify:track:6mSJEqkgiBMtqZSXSMvb4s"
+    },
+    {
+      "position": 37,
+      "name": "WHIM WHAMIEE",
+      "artist": "PLUTO",
+      "spotify_id": "4eULTkHVLAhn5J5DOSNbdP",
+      "spotify_uri": "spotify:track:4eULTkHVLAhn5J5DOSNbdP"
+    },
+    {
+      "position": 38,
+      "name": "PELIGROSA",
+      "artist": "FloyyMenor",
+      "spotify_id": "5PCGEfALcpGtURIuTqvX0R",
+      "spotify_uri": "spotify:track:5PCGEfALcpGtURIuTqvX0R"
+    },
+    {
+      "position": 39,
+      "name": "Gas Pedal",
+      "artist": "Sage The Gemini",
+      "spotify_id": "1UMKquW1olreYO1LlLmTqi",
+      "spotify_uri": "spotify:track:1UMKquW1olreYO1LlLmTqi"
+    },
+    {
+      "position": 40,
+      "name": "Paper Planes",
+      "artist": "M.I.A.",
+      "spotify_id": "1ixbwbeBi5ufN4noUKmW5a",
+      "spotify_uri": "spotify:track:1ixbwbeBi5ufN4noUKmW5a"
+    },
+    {
+      "position": 41,
+      "name": "No Pole",
+      "artist": "Don Toliver",
+      "spotify_id": "0eaVIYo2zeOaGJeqZ5TwYz",
+      "spotify_uri": "spotify:track:0eaVIYo2zeOaGJeqZ5TwYz"
+    },
+    {
+      "position": 42,
+      "name": "Rock",
+      "artist": "Stepz",
+      "spotify_id": "6dXjUMjFxfAX4F2dHKqQzf",
+      "spotify_uri": "spotify:track:6dXjUMjFxfAX4F2dHKqQzf"
+    },
+    {
+      "position": 43,
+      "name": "Headlock",
+      "artist": "Imogen Heap",
+      "spotify_id": "63Pi2NAx5yCgeLhCTOrEou",
+      "spotify_uri": "spotify:track:63Pi2NAx5yCgeLhCTOrEou"
+    },
+    {
+      "position": 44,
+      "name": "Sailor Song",
+      "artist": "Gigi Perez",
+      "spotify_id": "2262bWmqomIaJXwCRHr13j",
+      "spotify_uri": "spotify:track:2262bWmqomIaJXwCRHr13j"
+    },
+    {
+      "position": 45,
+      "name": "NEW DROP",
+      "artist": "Don Toliver",
+      "spotify_id": "2c7z5oRcPBbqRaBY2mLWcf",
+      "spotify_uri": "spotify:track:2c7z5oRcPBbqRaBY2mLWcf"
+    },
+    {
+      "position": 46,
+      "name": "La La La",
+      "artist": "Naughty Boy",
+      "spotify_id": "36pLU2ywVeBKEF0rrKtmCB",
+      "spotify_uri": "spotify:track:36pLU2ywVeBKEF0rrKtmCB"
+    },
+    {
+      "position": 47,
+      "name": "Harpy Hare",
+      "artist": "Yaelokre",
+      "spotify_id": "6pWlv50Lthad8jyd6f1TlC",
+      "spotify_uri": "spotify:track:6pWlv50Lthad8jyd6f1TlC"
+    },
+    {
+      "position": 48,
+      "name": "Dreamin",
+      "artist": "PARTYNEXTDOOR",
+      "spotify_id": "35sZOqVnTQNIGWGURrFdLh",
+      "spotify_uri": "spotify:track:35sZOqVnTQNIGWGURrFdLh"
+    },
+    {
+      "position": 49,
+      "name": "Stuck In The Middle",
+      "artist": "Tai Verdes",
+      "spotify_id": "4y3BUo2hp0MxylfbUaqRyJ",
+      "spotify_uri": "spotify:track:4y3BUo2hp0MxylfbUaqRyJ"
+    },
+    {
+      "position": 50,
+      "name": "WHATCHU KNO ABOUT ME (with Sexyy Red)",
+      "artist": "GloRilla",
+      "spotify_id": "4VI2Y5xg4gYynQqNQNQbTN",
+      "spotify_uri": "spotify:track:4VI2Y5xg4gYynQqNQNQbTN"
+    }
+  ]
+}
